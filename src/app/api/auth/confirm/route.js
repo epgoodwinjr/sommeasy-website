@@ -3,6 +3,9 @@ import { createRouteClient } from "@/lib/supabaseRoute";
 import { sanitizeNext, isValidOtpType } from "@/lib/authFlow";
 
 export const dynamic = "force-dynamic";
+// GET-only route handlers cache their fetches in Next 14.2 unless told not
+// to; force-dynamic alone doesn't (routeCache.test.js says why).
+export const fetchCache = "force-no-store";
 
 /**
  * Email-link landing: verifies a token_hash minted by the Supabase email
