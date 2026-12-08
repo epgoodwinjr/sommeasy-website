@@ -3,6 +3,9 @@ import { createRouteClient } from "@/lib/supabaseRoute";
 import { sanitizeNext } from "@/lib/authFlow";
 
 export const dynamic = "force-dynamic";
+// GET-only route handlers cache their fetches in Next 14.2 unless told not
+// to; force-dynamic alone doesn't (routeCache.test.js says why).
+export const fetchCache = "force-no-store";
 
 /**
  * PKCE exchange landing: OAuth returns, and the current-era email links
