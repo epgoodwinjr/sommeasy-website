@@ -1,0 +1,96 @@
+{
+ "setup": "A3",
+ "keyFile": "key-corrected.json",
+ "bySize": {
+  "2576px": {
+   "right": 131,
+   "tag not in the photo": 26,
+   "tag too small to read": 3,
+   "not read": 11,
+   "paired with wrong wine": 10,
+   "left blank": 6,
+   "misread": 0
+  },
+  "1280px": {
+   "right": 23,
+   "tag not in the photo": 27,
+   "tag too small to read": 0,
+   "not read": 9,
+   "paired with wrong wine": 4,
+   "left blank": 13,
+   "misread": 4
+  },
+  "1024px": {
+   "right": 0,
+   "tag not in the photo": 42,
+   "tag too small to read": 0,
+   "not read": 1,
+   "paired with wrong wine": 0,
+   "left blank": 0,
+   "misread": 0
+  }
+ },
+ "all": {
+  "right": 154,
+  "tag not in the photo": 95,
+  "tag too small to read": 3,
+  "not read": 21,
+  "paired with wrong wine": 14,
+  "left blank": 19,
+  "misread": 4
+ },
+ "examples": {
+  "right": [],
+  "tag not in the photo": [
+   "IMG_5608: Domaine de la Rémejeanne Les Terrasses Côtes du Rhône — read \"Domaine Remejeanne Les Terrasses Côtes du Rhône\" no price",
+   "IMG_5608: Produttori del Barbaresco",
+   "IMG_5608: Château Mont-Redon Châteauneuf-du-Pape 2022 — read \"Château Mont-Redon Châteauneuf-du-Pape 2022\" no price",
+   "IMG_5608: Borgo Scopeto (partial label)",
+   "IMG_5607: Unidentified wine (partial bottle at left edge)",
+   "IMG_5607: Unidentified Burgundy (label partly reads 'Chablis ... Champréal'?)",
+   "IMG_5607: Unknown wine (tag only)",
+   "IMG_5607: Unidentified white (label ends '...Village')"
+  ],
+  "tag too small to read": [
+   "IMG_5608: Poggio... Sangiovese",
+   "IMG_5611: Elizabeth Spencer Cabernet Sauvignon Napa",
+   "IMG_5612: Ferrari-Carano Chardonnay 2023 — read \"Ferrari-Carano Chardonnay 2023\" no price"
+  ],
+  "not read": [
+   "IMG_5608: Chiara Condello Romagna Sangiovese Predappio $24.99",
+   "IMG_5608: M. Chapoutier Belleruche Côtes du Rhône $17.99",
+   "IMG_5607: Laroche Chablis $34.99",
+   "IMG_5607: Unidentified wine ($10.99 tag) $10.99",
+   "IMG_5607: Côtes du Rhône Villages (producer unreadable) $18.99",
+   "IMG_5611: Ancient Peaks Cabernet Sauvignon Paso Robles $22.99",
+   "IMG_5611: Unknown Cabernet Sauvignon (bottles with partly hidden white labels) $24.99",
+   "IMG_5615: Curator (red blend) $10.99"
+  ],
+  "paired with wrong wine": [
+   "IMG_5608: Araldica Albera Barbera d'Asti $18.49 — read \"Araldica Barbera d'Asti\" $18.99",
+   "IMG_5607: Mary Taylor Anjou Blanc $17.99 — read \"Anjou Blanc\" $10.99",
+   "IMG_5611: SIMI Cabernet Sauvignon $19.99 — read \"Simi Cabernet Sauvignon\" $24.99",
+   "IMG_5611: Alamos Cabernet Sauvignon $14.99 — read \"Alamos Cabernet Sauvignon\" $11.99",
+   "IMG_5611: Emiliana Natura Cabernet Sauvignon $11.99 — read \"Natura Cabernet Sauvignon\" $13.99",
+   "IMG_5614: Mark West Pinot Noir California 2024 $12.99 — read \"Mark West Pinot Noir 2024\" $11.99",
+   "IMG_5614: Emiliana Natura Pinot Noir $11.99 — read \"Natura Pinot Noir\" $10.99",
+   "IMG_5614: Alias Pinot Noir 2024 $10.99 — read \"Alias Pinot Noir\" $11.99"
+  ],
+  "left blank": [
+   "IMG_5608: Barton & Guestier Vouvray $19.99 — read \"Barton & Guestier Vouvray\" no price",
+   "IMG_5611: Oberon Cabernet Sauvignon Napa County 2023 $27.99 — read \"Oberon Napa County Cabernet Sauvignon 2022\" no price",
+   "IMG_5611: Cabernet Sauvignon Alexander Valley $21.99 — read \"Michael David Cabernet Sauvignon\" no price",
+   "IMG_5611: Rough Day Cabernet $13.99 — read \"Rough Day Cabernet Sauvignon\" no price",
+   "IMG_5614: Angeline Vineyards Pinot Noir California $11.99 — read \"Angeline Pinot Noir\" no price",
+   "IMG_5615: Decoy (Merlot?) $15.99 — read \"Decoy Merlot\" no price",
+   "IMG_5615: Duckhorn Napa Valley (Merlot?) $21.99 — read \"Duckhorn Merlot\" no price",
+   "IMG_5615: Josh Cellars Merlot $18.69 — read \"Josh Merlot\" no price"
+  ],
+  "misread": [
+   "IMG_5615: Castle Rock Merlot $18.99 — read \"Castle Rock Merlot\" $23.99",
+   "IMG_5615: Bata Cap (bird label; name as read, uncertain) $22.99 — read \"Gaia Cap\" $18.49",
+   "IMG_5615: Grayson Cellars $11.99 — read \"Rayson\" $11.95",
+   "IMG_5615: ...n the Table Shiraz $16.99 — read \"Farm to Table Shiraz\" $16.95"
+  ]
+ }
+}

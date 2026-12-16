@@ -1,0 +1,2106 @@
+{
+ "corrected": true,
+ "keySource": "key-corrected.json",
+ "setups": {
+  "A1": {
+   "model": "claude-sonnet-4-6",
+   "perPhoto": {
+    "IMG_5608": {
+     "keyWines": 45,
+     "keyPriced": 40,
+     "raw": 51,
+     "distinct": 45,
+     "found": 22,
+     "extra": 23,
+     "priceRight": 6,
+     "priceWrong": 12,
+     "priceMissing": 3,
+     "unitAsPrice": 0,
+     "keyLabels": 5,
+     "labelsCaught": 0,
+     "keySections": 0,
+     "sectionsCaught": 0,
+     "seconds": 50.967,
+     "tokensIn": 2479,
+     "tokensOut": 5675,
+     "cost": 0.092562,
+     "error": null,
+     "source": "vision",
+     "recognized": {
+      "any": 40,
+      "producer": 13,
+      "region": 22,
+      "grape": 16,
+      "country": 38,
+      "scored": 45
+     },
+     "failures": [
+      {
+       "kind": "wrong price",
+       "key": "Domaine Laurent Chardigny Bourgogne Pinot Noir 2024 $17.99",
+       "read": "Bourgogne Pinot Noir $111.99"
+      },
+      {
+       "kind": "wrong price",
+       "key": "Abbotts & Delaunay Pinot Noir $17.19",
+       "read": "Pinot Noir $18.99"
+      },
+      {
+       "kind": "wrong price",
+       "key": "La Croquante Brouilly $38.59",
+       "read": "Croquante $17.99"
+      },
+      {
+       "kind": "wrong price",
+       "key": "Ruffino Riserva Ducale Chianti Classico Riserva 2022 $24.99",
+       "read": "Ruffino Chianti $16.99"
+      },
+      {
+       "kind": "wrong price",
+       "key": "Carpineto Dogajolo Toscana $13.99",
+       "read": "Toscane $25.99"
+      },
+      {
+       "kind": "wrong price",
+       "key": "La Lastra Vernaccia di San Gimignano 2022 $24.99",
+       "read": "La Lastra $41.99"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Domaine Rolet no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Domaine Rautanne no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Domaine Rautanne $56.99"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Croquante no price"
+      }
+     ],
+     "missedSample": [
+      "Barton & Guestier Vouvray $19.99",
+      "Catherine & Pierre Breton Trinch! Bourgueil $39.99",
+      "Domaine de la Rémejeanne Les Terrasses Côtes du Rhône",
+      "Marchesi di Barolo Barolo $56.99",
+      "Produttori del Barbaresco",
+      "Château Greysac Médoc Cru Bourgeois Supérieur 2019 $28.99"
+     ]
+    },
+    "IMG_5607": {
+     "keyWines": 27,
+     "keyPriced": 21,
+     "raw": 31,
+     "distinct": 20,
+     "found": 12,
+     "extra": 8,
+     "priceRight": 9,
+     "priceWrong": 2,
+     "priceMissing": 0,
+     "unitAsPrice": 0,
+     "keyLabels": 0,
+     "labelsCaught": 0,
+     "keySections": 0,
+     "sectionsCaught": 0,
+     "seconds": 36.044,
+     "tokensIn": 2479,
+     "tokensOut": 3970,
+     "cost": 0.066987,
+     "error": null,
+     "source": "vision",
+     "recognized": {
+      "any": 19,
+      "producer": 5,
+      "region": 16,
+      "grape": 13,
+      "country": 19,
+      "scored": 20
+     },
+     "failures": [
+      {
+       "kind": "wrong price",
+       "key": "Bourgogne Chardonnay 2023 $17.99",
+       "read": "Bourgogne Chardonnay (partially obscured) $10.99"
+      },
+      {
+       "kind": "wrong price",
+       "key": "Chablis $46.99",
+       "read": "Petit Chablis, François-Clément Pinson $38.99"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Zorzal (partially obscured) $14.49"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Pouilly-Fumé, La Péchoire (partially obscured) $17.99"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Mâcon Blanc (partially obscured) $17.19"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Château de Launay, Bordeaux Blanc $22.99"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Sancerre Blanc (partially obscured) $22.99"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Blanc Blanc (partially obscured) no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Bourgogne Chardonnay (partially obscured) $17"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "La Gravière (partially obscured) $24.99"
+      }
+     ],
+     "missedSample": [
+      "Unidentified wine (partial bottle at left edge)",
+      "Unidentified Burgundy (label partly reads 'Chablis ... Champréal'?)",
+      "Laroche Chablis $34.99",
+      "Bouchard Aîné & Fils Bourgogne Pinot Noir $36.99",
+      "Viña Zorzal Garnacha $14.49",
+      "Charlene & Laurent Pinson Petit Chablis 2022 $38.99"
+     ]
+    },
+    "IMG_5611": {
+     "keyWines": 41,
+     "keyPriced": 34,
+     "raw": 60,
+     "distinct": 30,
+     "found": 30,
+     "extra": 0,
+     "priceRight": 0,
+     "priceWrong": 0,
+     "priceMissing": 26,
+     "unitAsPrice": 0,
+     "keyLabels": 13,
+     "labelsCaught": 0,
+     "keySections": 41,
+     "sectionsCaught": 30,
+     "seconds": 56.84,
+     "tokensIn": 2479,
+     "tokensOut": 7037,
+     "cost": 0.112992,
+     "error": null,
+     "source": "vision",
+     "recognized": {
+      "any": 30,
+      "producer": 16,
+      "region": 5,
+      "grape": 30,
+      "country": 22,
+      "scored": 30
+     },
+     "failures": [],
+     "missedSample": [
+      "Domaine Eden Cabernet Sauvignon Santa Cruz Mountains 2021 $61.99",
+      "Unknown Cabernet Sauvignon (partly hidden bottles behind Ancient Peaks) $25.99",
+      "Unknown Cabernet Sauvignon (bottles with partly hidden white labels) $24.99",
+      "Unknown Cabernet Sauvignon (label partly reads '...AGELS')",
+      "Farm to Table (Fowles) Cabernet Sauvignon 2022",
+      "Joel Gott 815 Cabernet Sauvignon California 2022 $16.99"
+     ]
+    },
+    "IMG_5612": {
+     "keyWines": 32,
+     "keyPriced": 20,
+     "raw": 48,
+     "distinct": 41,
+     "found": 30,
+     "extra": 11,
+     "priceRight": 8,
+     "priceWrong": 4,
+     "priceMissing": 8,
+     "unitAsPrice": 0,
+     "keyLabels": 6,
+     "labelsCaught": 0,
+     "keySections": 0,
+     "sectionsCaught": 0,
+     "seconds": 50.659,
+     "tokensIn": 2479,
+     "tokensOut": 5753,
+     "cost": 0.093732,
+     "error": null,
+     "source": "vision",
+     "recognized": {
+      "any": 41,
+      "producer": 25,
+      "region": 7,
+      "grape": 41,
+      "country": 41,
+      "scored": 41
+     },
+     "failures": [
+      {
+       "kind": "wrong price",
+       "key": "La Crema Monterey Chardonnay 2024 $18.99",
+       "read": "La Crema Chardonnay Monterey $29.99"
+      },
+      {
+       "kind": "wrong price",
+       "key": "LOLA Pinot Noir $20.49",
+       "read": "Lola Pinot Noir $10.49"
+      },
+      {
+       "kind": "wrong price",
+       "key": "Nicolas-Jay L'Ensemble Pinot Noir 2023 $84.99",
+       "read": "Nicolas Jay Pinot Noir $29.99"
+      },
+      {
+       "kind": "wrong price",
+       "key": "Argyle Willamette Valley Pinot Noir $27.99",
+       "read": "Argyle Pinot Noir $24.99"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Domaine Serene Yamhill Cuvée Pinot Noir $49.99"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Day Johan Vineyard Pinot Noir 2021 $84.99"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Nicolas Jay Pinot Noir no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Wente Pinot Noir Riva Ranch $24.99"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Willamette Valley Vineyards Whole Cluster Pinot Noir $18.99"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Calera Chardonnay $119.99"
+      }
+     ],
+     "missedSample": [
+      "Unidentified wine with rainbow geometric label",
+      "Unidentified white wine (label begins 'H...')"
+     ]
+    },
+    "IMG_5614": {
+     "keyWines": 25,
+     "keyPriced": 24,
+     "raw": 44,
+     "distinct": 22,
+     "found": 22,
+     "extra": 0,
+     "priceRight": 12,
+     "priceWrong": 6,
+     "priceMissing": 3,
+     "unitAsPrice": 0,
+     "keyLabels": 5,
+     "labelsCaught": 0,
+     "keySections": 0,
+     "sectionsCaught": 0,
+     "seconds": 42.377,
+     "tokensIn": 2479,
+     "tokensOut": 5191,
+     "cost": 0.085302,
+     "error": null,
+     "source": "vision",
+     "recognized": {
+      "any": 22,
+      "producer": 11,
+      "region": 4,
+      "grape": 22,
+      "country": 20,
+      "scored": 22
+     },
+     "failures": [
+      {
+       "kind": "wrong price",
+       "key": "Rodney Strong Russian River Valley Pinot Noir 2024 $19.99",
+       "read": "Rodney Strong Pinot Noir Russian River Valley $49.99"
+      },
+      {
+       "kind": "wrong price",
+       "key": "A to Z Wineworks Oregon Pinot Noir 2023 $19.99",
+       "read": "A to Z Wineworks Pinot Noir Oregon $16.99"
+      },
+      {
+       "kind": "wrong price",
+       "key": "Heron Pinot Noir California 2024 $19.99",
+       "read": "Heron Pinot Noir $24.99"
+      },
+      {
+       "kind": "wrong price",
+       "key": "RouteStock Sonoma Coast Pinot Noir 2024 / 2023 $25.49",
+       "read": "RouteStock Pinot Noir $55.49"
+      },
+      {
+       "kind": "wrong price",
+       "key": "Cono Sur 20 Barrels Limited Edition Pinot Noir San Antonio Estate 2021 $33.49",
+       "read": "20 Barrels Pinot Noir $24.99"
+      },
+      {
+       "kind": "wrong price",
+       "key": "Pavette Pinot Noir $15.49",
+       "read": "Daou Pinot Noir $13.49"
+      }
+     ],
+     "missedSample": [
+      "Ethic Drinks Pour la Nature Organic Pinot Noir $22.99",
+      "Elizabeth Rose Napa Valley Pinot Noir 2024 $24.99",
+      "Tread Softly Pinot Noir 2023 $16.99"
+     ]
+    },
+    "IMG_5615": {
+     "keyWines": 28,
+     "keyPriced": 20,
+     "raw": 49,
+     "distinct": 26,
+     "found": 15,
+     "extra": 11,
+     "priceRight": 0,
+     "priceWrong": 0,
+     "priceMissing": 11,
+     "unitAsPrice": 0,
+     "keyLabels": 2,
+     "labelsCaught": 0,
+     "keySections": 28,
+     "sectionsCaught": 15,
+     "seconds": 44.159,
+     "tokensIn": 2479,
+     "tokensOut": 5233,
+     "cost": 0.085932,
+     "error": null,
+     "source": "vision",
+     "recognized": {
+      "any": 18,
+      "producer": 6,
+      "region": 0,
+      "grape": 7,
+      "country": 16,
+      "scored": 26
+     },
+     "failures": [
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Icahorn no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Zinfandel (producer partially obscured) no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Canyon (producer obscured) no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Freak Show (Freakshow) no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Freakshow no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Bariety no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Aterra no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Battle Bow / Ruta Cap Malbec no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Ruta Cap Malbec no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Vet (partially obscured) no price"
+      }
+     ],
+     "missedSample": [
+      "Duckhorn Napa Valley (Merlot?) $21.99",
+      "Ancient Peaks Zinfandel $22.49",
+      "Unidentified wine with green capsule and round green/red label",
+      "Dreamshow $21.99",
+      "Syrah (producer unreadable, white label)",
+      "...Terra (leftmost bottle, label partly cut)"
+     ]
+    },
+    "IMG_5616": {
+     "keyWines": 43,
+     "keyPriced": 1,
+     "raw": 20,
+     "distinct": 20,
+     "found": 11,
+     "extra": 9,
+     "priceRight": 0,
+     "priceWrong": 0,
+     "priceMissing": 0,
+     "unitAsPrice": 0,
+     "keyLabels": 1,
+     "labelsCaught": 0,
+     "keySections": 43,
+     "sectionsCaught": 11,
+     "seconds": 25.466,
+     "tokensIn": 2096,
+     "tokensOut": 2385,
+     "cost": 0.042063,
+     "error": null,
+     "source": "vision",
+     "recognized": {
+      "any": 20,
+      "producer": 12,
+      "region": 10,
+      "grape": 20,
+      "country": 16,
+      "scored": 20
+     },
+     "failures": [
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Commanderie de la Bargemone Rosé no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Whispering Angel Rosé no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Miraval Rosé no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Bailly-Lapierre Rosé Sparkling no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Figuière Rosé no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Finn & Fin Rosé no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Lamark Rosé no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Stemmari Rosé no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Bieler Père et Fils Sabine Rosé no price"
+      }
+     ],
+     "missedSample": [
+      "Unidentified blue-bottle rosé (left edge)",
+      "Gassier rosé",
+      "Unidentified rosé (dark bottles, red capsules)",
+      "Unidentified rosé with floral label",
+      "Unidentified rosé in floral-printed bottles with checkered caps",
+      "Unidentified sparkling rosé with gold foil (script label)"
+     ]
+    },
+    "IMG_5617": {
+     "keyWines": 44,
+     "keyPriced": 40,
+     "raw": 54,
+     "distinct": 34,
+     "found": 27,
+     "extra": 7,
+     "priceRight": 0,
+     "priceWrong": 0,
+     "priceMissing": 26,
+     "unitAsPrice": 0,
+     "keyLabels": 7,
+     "labelsCaught": 0,
+     "keySections": 44,
+     "sectionsCaught": 27,
+     "seconds": 54.019,
+     "tokensIn": 2479,
+     "tokensOut": 6228,
+     "cost": 0.100857,
+     "error": null,
+     "source": "vision",
+     "recognized": {
+      "any": 31,
+      "producer": 17,
+      "region": 24,
+      "grape": 11,
+      "country": 31,
+      "scored": 34
+     },
+     "failures": [
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Mott-Heidsieck Sparkling no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Chandon Brut Sparkling no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Barefoot Bubbly no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Bouvet Brut Sparkling no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Mionetto Prosecco Brut no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Maschio Prosecco no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Chandon Garden Spritz no price"
+      }
+     ],
+     "missedSample": [
+      "Rémi Larroque Gaillacoise Pétillant Naturel",
+      "Geoffroy Expression Brut Premier Cru $48.99",
+      "Crémant de Bourgogne (producer unreadable)",
+      "Fresh & Wild Pet'Nat $21.99",
+      "Champagne A. Margaine Le Brut $54.99",
+      "Saint-Hilaire Blanquette de Limoux Brut $16.49"
+     ]
+    },
+    "IMG_5618": {
+     "keyWines": 25,
+     "keyPriced": 12,
+     "raw": 21,
+     "distinct": 18,
+     "found": 13,
+     "extra": 5,
+     "priceRight": 0,
+     "priceWrong": 0,
+     "priceMissing": 7,
+     "unitAsPrice": 0,
+     "keyLabels": 0,
+     "labelsCaught": 0,
+     "keySections": 25,
+     "sectionsCaught": 13,
+     "seconds": 21.867,
+     "tokensIn": 2479,
+     "tokensOut": 2421,
+     "cost": 0.043752,
+     "error": null,
+     "source": "vision",
+     "recognized": {
+      "any": 14,
+      "producer": 8,
+      "region": 12,
+      "grape": 6,
+      "country": 14,
+      "scored": 18
+     },
+     "failures": [
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Ruinart Blanc de Blancs no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Vinyó Cava no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Il Marggiano Prosecco no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Catena Zapata Mendoza Malbec $25.99"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Catena Malbec no price"
+      }
+     ],
+     "missedSample": [
+      "Pierre Gimonnet & Fils Champagne",
+      "Domaine Carneros Brut",
+      "Unidentified sparkling wine with colorful floral label",
+      "A. Margaine Champagne $54.99",
+      "Roederer Estate Brut",
+      "Unknown gold-foil sparkling wine $22.99"
+     ]
+    }
+   },
+   "total": {
+    "keyWines": 310,
+    "keyPriced": 212,
+    "raw": 378,
+    "distinct": 256,
+    "found": 182,
+    "extra": 74,
+    "priceRight": 35,
+    "priceWrong": 24,
+    "priceMissing": 84,
+    "unitAsPrice": 0,
+    "keyLabels": 39,
+    "labelsCaught": 0,
+    "keySections": 181,
+    "sectionsCaught": 96,
+    "tokensIn": 21928,
+    "tokensOut": 43893,
+    "cost": 0.7241789999999999,
+    "photos": 9,
+    "secondsMean": 42.48866666666667,
+    "secondsMax": 56.84,
+    "recognized": {
+     "any": 235,
+     "producer": 113,
+     "region": 100,
+     "grape": 166,
+     "country": 217,
+     "scored": 256
+    },
+    "foundPct": 0.5870967741935483,
+    "rightPricePct": 0.11290322580645161,
+    "rightPriceOfPricedPct": 0.1650943396226415
+   },
+   "bySize": {
+    "2576px": {
+     "keyWines": 187,
+     "keyPriced": 158,
+     "raw": 257,
+     "distinct": 172,
+     "found": 131,
+     "extra": 41,
+     "priceRight": 26,
+     "priceWrong": 22,
+     "priceMissing": 66,
+     "unitAsPrice": 0,
+     "keyLabels": 36,
+     "labelsCaught": 0,
+     "keySections": 85,
+     "sectionsCaught": 57,
+     "tokensIn": 12395,
+     "tokensOut": 29884,
+     "cost": 0.485445,
+     "photos": 5,
+     "secondsMean": 50.97240000000001,
+     "secondsMax": 56.84,
+     "recognized": {
+      "any": 164,
+      "producer": 82,
+      "region": 62,
+      "grape": 120,
+      "country": 152,
+      "scored": 172
+     },
+     "foundPct": 0.7005347593582888,
+     "rightPricePct": 0.13903743315508021,
+     "rightPriceOfPricedPct": 0.16455696202531644
+    },
+    "1280px": {
+     "keyWines": 80,
+     "keyPriced": 53,
+     "raw": 101,
+     "distinct": 64,
+     "found": 40,
+     "extra": 24,
+     "priceRight": 9,
+     "priceWrong": 2,
+     "priceMissing": 18,
+     "unitAsPrice": 0,
+     "keyLabels": 2,
+     "labelsCaught": 0,
+     "keySections": 53,
+     "sectionsCaught": 28,
+     "tokensIn": 7437,
+     "tokensOut": 11624,
+     "cost": 0.19667099999999998,
+     "photos": 3,
+     "secondsMean": 34.02333333333333,
+     "secondsMax": 44.159,
+     "recognized": {
+      "any": 51,
+      "producer": 19,
+      "region": 28,
+      "grape": 26,
+      "country": 49,
+      "scored": 64
+     },
+     "foundPct": 0.5,
+     "rightPricePct": 0.1125,
+     "rightPriceOfPricedPct": 0.16981132075471697
+    },
+    "1024px": {
+     "keyWines": 43,
+     "keyPriced": 1,
+     "raw": 20,
+     "distinct": 20,
+     "found": 11,
+     "extra": 9,
+     "priceRight": 0,
+     "priceWrong": 0,
+     "priceMissing": 0,
+     "unitAsPrice": 0,
+     "keyLabels": 1,
+     "labelsCaught": 0,
+     "keySections": 43,
+     "sectionsCaught": 11,
+     "tokensIn": 2096,
+     "tokensOut": 2385,
+     "cost": 0.042063,
+     "photos": 1,
+     "secondsMean": 25.466,
+     "secondsMax": 25.466,
+     "recognized": {
+      "any": 20,
+      "producer": 12,
+      "region": 10,
+      "grape": 20,
+      "country": 16,
+      "scored": 20
+     },
+     "foundPct": 0.2558139534883721,
+     "rightPricePct": 0,
+     "rightPriceOfPricedPct": 0
+    }
+   }
+  },
+  "A2": {
+   "model": "claude-sonnet-4-6",
+   "perPhoto": {
+    "IMG_5608": {
+     "keyWines": 45,
+     "keyPriced": 40,
+     "raw": 24,
+     "distinct": 23,
+     "found": 22,
+     "extra": 1,
+     "priceRight": 17,
+     "priceWrong": 2,
+     "priceMissing": 1,
+     "unitAsPrice": 0,
+     "keyLabels": 5,
+     "labelsCaught": 1,
+     "keySections": 0,
+     "sectionsCaught": 0,
+     "seconds": 17.693,
+     "tokensIn": 6390,
+     "tokensOut": 1939,
+     "cost": 0.048255,
+     "error": null,
+     "source": null,
+     "recognized": {
+      "any": 23,
+      "producer": 8,
+      "region": 18,
+      "grape": 8,
+      "country": 22,
+      "scored": 23
+     },
+     "failures": [
+      {
+       "kind": "wrong price",
+       "key": "La Lastra Vernaccia di San Gimignano 2022 $24.99",
+       "read": "Vernaccia di San Gimignano La Lastra $11.99"
+      },
+      {
+       "kind": "wrong price",
+       "key": "Château Saint Julian Bordeaux Supérieur 2020 $19.99",
+       "read": "Château Lalandre Saint-Julien $39.99"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Domaine Rolet Arbois no price"
+      }
+     ],
+     "missedSample": [
+      "Catherine & Pierre Breton Trinch! Bourgueil $39.99",
+      "Produttori del Barbaresco",
+      "Montepulciano d'Abruzzo (tag wording, unclear) $11.99",
+      "Borgo Scopeto (partial label)",
+      "Laroche Domaine de la Chevalière Pinot Noir $16.49",
+      "Mary Taylor Beaujolais-Villages $18.99"
+     ]
+    },
+    "IMG_5607": {
+     "keyWines": 27,
+     "keyPriced": 21,
+     "raw": 15,
+     "distinct": 15,
+     "found": 14,
+     "extra": 1,
+     "priceRight": 12,
+     "priceWrong": 1,
+     "priceMissing": 0,
+     "unitAsPrice": 0,
+     "keyLabels": 0,
+     "labelsCaught": 0,
+     "keySections": 0,
+     "sectionsCaught": 0,
+     "seconds": 11.823,
+     "tokensIn": 5220,
+     "tokensOut": 1201,
+     "cost": 0.033675000000000004,
+     "error": null,
+     "source": null,
+     "recognized": {
+      "any": 13,
+      "producer": 5,
+      "region": 11,
+      "grape": 5,
+      "country": 12,
+      "scored": 15
+     },
+     "failures": [
+      {
+       "kind": "wrong price",
+       "key": "Bouchard Aîné & Fils Mâcon-Villages 2023 $22.99",
+       "read": "Mâcon Blanc $10.99"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Ollara Covolle $24.99"
+      }
+     ],
+     "missedSample": [
+      "Unidentified wine (partial bottle at left edge)",
+      "Unidentified Burgundy (label partly reads 'Chablis ... Champréal'?)",
+      "Unknown wine (tag only)",
+      "Unidentified white (label ends '...Village')",
+      "...otte & Delaunay Sauvignon Blanc $17.19",
+      "Saint-Véran Les Pierres Grises $22.99"
+     ]
+    },
+    "IMG_5611": {
+     "keyWines": 41,
+     "keyPriced": 34,
+     "raw": 32,
+     "distinct": 32,
+     "found": 32,
+     "extra": 0,
+     "priceRight": 22,
+     "priceWrong": 6,
+     "priceMissing": 2,
+     "unitAsPrice": 0,
+     "keyLabels": 13,
+     "labelsCaught": 11,
+     "keySections": 41,
+     "sectionsCaught": 14,
+     "seconds": 17.726,
+     "tokensIn": 6390,
+     "tokensOut": 2706,
+     "cost": 0.05976000000000001,
+     "error": null,
+     "source": null,
+     "recognized": {
+      "any": 32,
+      "producer": 25,
+      "region": 6,
+      "grape": 31,
+      "country": 32,
+      "scored": 32
+     },
+     "failures": [
+      {
+       "kind": "wrong price",
+       "key": "SIMI Cabernet Sauvignon $19.99",
+       "read": "Simi Cabernet Sauvignon $24.99"
+      },
+      {
+       "kind": "wrong price",
+       "key": "Alias Cabernet Sauvignon 2023 $9.99",
+       "read": "Alias Cabernet Sauvignon $8.99"
+      },
+      {
+       "kind": "wrong price",
+       "key": "Murphy-Goode Cabernet Sauvignon California $11.99",
+       "read": "Murphy-Goode Cabernet Sauvignon $14.99"
+      },
+      {
+       "kind": "wrong price",
+       "key": "Line 39 Cabernet Sauvignon California $14.99",
+       "read": "Line 39 Cabernet Sauvignon $9.99"
+      },
+      {
+       "kind": "wrong price",
+       "key": "Rough Day Cabernet $13.99",
+       "read": "Rough Day Cabernet Sauvignon $9.99"
+      },
+      {
+       "kind": "wrong price",
+       "key": "Francis Coppola Diamond Collection Claret $23.99",
+       "read": "Francis Ford Coppola $22.99"
+      }
+     ],
+     "missedSample": [
+      "Elizabeth Spencer Cabernet Sauvignon Napa",
+      "Josh Cellars Reserve North Coast Cabernet Sauvignon",
+      "Cabernet Sauvignon Alexander Valley $21.99",
+      "Juggernaut Hillside Cabernet Sauvignon $24.99",
+      "Unknown Cabernet Sauvignon (bottles with partly hidden white labels) $24.99",
+      "Unknown Cabernet Sauvignon (label partly reads '...AGELS')"
+     ]
+    },
+    "IMG_5612": {
+     "keyWines": 32,
+     "keyPriced": 20,
+     "raw": 37,
+     "distinct": 31,
+     "found": 30,
+     "extra": 1,
+     "priceRight": 17,
+     "priceWrong": 2,
+     "priceMissing": 1,
+     "unitAsPrice": 0,
+     "keyLabels": 6,
+     "labelsCaught": 5,
+     "keySections": 0,
+     "sectionsCaught": 0,
+     "seconds": 19.706,
+     "tokensIn": 6390,
+     "tokensOut": 2933,
+     "cost": 0.063165,
+     "error": null,
+     "source": null,
+     "recognized": {
+      "any": 31,
+      "producer": 19,
+      "region": 7,
+      "grape": 30,
+      "country": 31,
+      "scored": 31
+     },
+     "failures": [
+      {
+       "kind": "wrong price",
+       "key": "Bonterra Chardonnay (Made with Organic Grapes) $12.99",
+       "read": "Bonterra Chardonnay $14.99"
+      },
+      {
+       "kind": "wrong price",
+       "key": "Rough Day Chardonnay Danube Plain $14.99",
+       "read": "Rough Day Riesling $24.99"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Wente Riva Ranch Pinot Noir $24.99"
+      }
+     ],
+     "missedSample": [
+      "Unidentified wine with rainbow geometric label",
+      "Unidentified white wine (label begins 'H...')"
+     ]
+    },
+    "IMG_5614": {
+     "keyWines": 25,
+     "keyPriced": 24,
+     "raw": 31,
+     "distinct": 28,
+     "found": 25,
+     "extra": 3,
+     "priceRight": 23,
+     "priceWrong": 1,
+     "priceMissing": 0,
+     "unitAsPrice": 0,
+     "keyLabels": 5,
+     "labelsCaught": 4,
+     "keySections": 0,
+     "sectionsCaught": 0,
+     "seconds": 16.191,
+     "tokensIn": 6390,
+     "tokensOut": 2400,
+     "cost": 0.05517,
+     "error": null,
+     "source": null,
+     "recognized": {
+      "any": 28,
+      "producer": 17,
+      "region": 5,
+      "grape": 28,
+      "country": 28,
+      "scored": 28
+     },
+     "failures": [
+      {
+       "kind": "wrong price",
+       "key": "Tread Softly Pinot Noir 2023 $16.99",
+       "read": "Heron Pinot Noir $24.99"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Elizabeth Rose Pinot Noir $19.99"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "A to Z Wineworks Oregon Pinot Noir $16.59"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Chloe Pinot Noir $19.99"
+      }
+     ],
+     "missedSample": []
+    },
+    "IMG_5615": {
+     "keyWines": 28,
+     "keyPriced": 20,
+     "raw": 28,
+     "distinct": 25,
+     "found": 19,
+     "extra": 6,
+     "priceRight": 7,
+     "priceWrong": 5,
+     "priceMissing": 1,
+     "unitAsPrice": 0,
+     "keyLabels": 2,
+     "labelsCaught": 1,
+     "keySections": 28,
+     "sectionsCaught": 10,
+     "seconds": 13.758,
+     "tokensIn": 5220,
+     "tokensOut": 1891,
+     "cost": 0.044024999999999995,
+     "error": null,
+     "source": null,
+     "recognized": {
+      "any": 15,
+      "producer": 9,
+      "region": 0,
+      "grape": 8,
+      "country": 10,
+      "scored": 25
+     },
+     "failures": [
+      {
+       "kind": "wrong price",
+       "key": "Ancient Peaks Zinfandel $22.49",
+       "read": "Ancient Peaks Zinfandel $21.99"
+      },
+      {
+       "kind": "wrong price",
+       "key": "The Velvet Devil $11.29",
+       "read": "Velvet Devil $11.25"
+      },
+      {
+       "kind": "wrong price",
+       "key": "Bogle Vineyards $12.99",
+       "read": "Bogle $11.99"
+      },
+      {
+       "kind": "wrong price",
+       "key": "Rabble (Zinfandel?) $34.99",
+       "read": "Rabble $22.49"
+      },
+      {
+       "kind": "wrong price",
+       "key": "Seghesio Zinfandel $27.99",
+       "read": "Zinfandel $34.95"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Freakshow no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Framshow Syrah $21.99"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Bota Cap $22.99"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Curated $10.99"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Dayson no price"
+      }
+     ],
+     "missedSample": [
+      "Duckhorn Napa Valley (Merlot?) $21.99",
+      "Unidentified wine with green capsule and round green/red label",
+      "Dreamshow $21.99",
+      "...Terra (leftmost bottle, label partly cut)",
+      "Bata Cap (bird label; name as read, uncertain) $22.99",
+      "Curator (red blend) $10.99"
+     ]
+    },
+    "IMG_5616": {
+     "keyWines": 43,
+     "keyPriced": 1,
+     "raw": 20,
+     "distinct": 18,
+     "found": 12,
+     "extra": 6,
+     "priceRight": 0,
+     "priceWrong": 0,
+     "priceMissing": 0,
+     "unitAsPrice": 0,
+     "keyLabels": 1,
+     "labelsCaught": 0,
+     "keySections": 43,
+     "sectionsCaught": 6,
+     "seconds": 9.251,
+     "tokensIn": 4562,
+     "tokensOut": 1387,
+     "cost": 0.034490999999999994,
+     "error": null,
+     "source": null,
+     "recognized": {
+      "any": 17,
+      "producer": 4,
+      "region": 1,
+      "grape": 17,
+      "country": 5,
+      "scored": 18
+     },
+     "failures": [
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Lamberti & Figli Rosé no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Porch & Patio Rosé no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Mirassou Rosé no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Ruffino Rosé no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "La Vieille Ferme Rosé $13.99"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Encuvert Rosé $13.99"
+      }
+     ],
+     "missedSample": [
+      "Unidentified blue-bottle rosé (left edge)",
+      "Gassier rosé",
+      "Unidentified rosé (dark bottles, red capsules)",
+      "Unidentified rosé with gold crest (possibly Whispering Angel)",
+      "Unidentified rosé with orange 'Fresh & ...' label",
+      "Unidentified rosé in floral-printed bottles with checkered caps"
+     ]
+    },
+    "IMG_5617": {
+     "keyWines": 44,
+     "keyPriced": 40,
+     "raw": 34,
+     "distinct": 34,
+     "found": 30,
+     "extra": 4,
+     "priceRight": 23,
+     "priceWrong": 7,
+     "priceMissing": 0,
+     "unitAsPrice": 0,
+     "keyLabels": 7,
+     "labelsCaught": 4,
+     "keySections": 44,
+     "sectionsCaught": 18,
+     "seconds": 15.945,
+     "tokensIn": 6390,
+     "tokensOut": 2480,
+     "cost": 0.05637,
+     "error": null,
+     "source": null,
+     "recognized": {
+      "any": 27,
+      "producer": 13,
+      "region": 17,
+      "grape": 6,
+      "country": 27,
+      "scored": 34
+     },
+     "failures": [
+      {
+       "kind": "wrong price",
+       "key": "La Vieille Ferme Sparkling Blanc $15.99",
+       "read": "La Vieille Ferme Sparkling Blanc $13.99"
+      },
+      {
+       "kind": "wrong price",
+       "key": "Do Epic Sh*t Sparkling Brut $26.99",
+       "read": "Do Epic Sh*t $24.99"
+      },
+      {
+       "kind": "wrong price",
+       "key": "Rough Day Extra Dry Sparkling $12.49",
+       "read": "Rough Day $12.99"
+      },
+      {
+       "kind": "wrong price",
+       "key": "Taittinger Brut La Française $64.99",
+       "read": "Taittinger $69.99"
+      },
+      {
+       "kind": "wrong price",
+       "key": "Pizzolato Fields Prosecco Rosé $15.99",
+       "read": "Pizzolato $13.99"
+      },
+      {
+       "kind": "wrong price",
+       "key": "Biutiful Cava Brut Nature $14.99",
+       "read": "biutiful $16.99"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "La Mañà $24.99"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Rusconi Prosecco Cava $17.99"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Titielo $21.99"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Renwood $22.99"
+      }
+     ],
+     "missedSample": [
+      "Rémi Larroque Gaillacoise Pétillant Naturel",
+      "Moët & Chandon Nectar Impérial $69.99",
+      "Crémant de Bourgogne (producer unreadable)",
+      "Alma 4 Sparkling Chardonnay $27.99",
+      "Unknown wine (sold out) - $14.99 Great Price tag $14.99",
+      "Tapiz Sparkling Torrontés $29.99"
+     ]
+    },
+    "IMG_5618": {
+     "keyWines": 25,
+     "keyPriced": 12,
+     "raw": 20,
+     "distinct": 20,
+     "found": 16,
+     "extra": 4,
+     "priceRight": 1,
+     "priceWrong": 0,
+     "priceMissing": 6,
+     "unitAsPrice": 0,
+     "keyLabels": 0,
+     "labelsCaught": 0,
+     "keySections": 25,
+     "sectionsCaught": 11,
+     "seconds": 9.255,
+     "tokensIn": 5220,
+     "tokensOut": 1477,
+     "cost": 0.037815,
+     "error": null,
+     "source": null,
+     "recognized": {
+      "any": 13,
+      "producer": 8,
+      "region": 11,
+      "grape": 3,
+      "country": 13,
+      "scored": 20
+     },
+     "failures": [
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Ayrie $22.99"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Josh Cellars Brut no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Catena Zapata Mendoza Malbec $25.99"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Catena Malbec no price"
+      }
+     ],
+     "missedSample": [
+      "Unidentified sparkling wine with colorful floral label",
+      "Avinyó (sparkling) $22.99",
+      "Unknown gold-foil sparkling wine $22.99",
+      "Unidentified wine (white label, leftmost, partly cut off)",
+      "Unidentified sparkling (black label with portrait)",
+      "Domaine Ste. Michelle (sparkling)"
+     ]
+    }
+   },
+   "total": {
+    "keyWines": 310,
+    "keyPriced": 212,
+    "raw": 241,
+    "distinct": 226,
+    "found": 200,
+    "extra": 26,
+    "priceRight": 122,
+    "priceWrong": 24,
+    "priceMissing": 11,
+    "unitAsPrice": 0,
+    "keyLabels": 39,
+    "labelsCaught": 26,
+    "keySections": 181,
+    "sectionsCaught": 59,
+    "tokensIn": 52172,
+    "tokensOut": 18414,
+    "cost": 0.432726,
+    "photos": 9,
+    "secondsMean": 14.594222222222223,
+    "secondsMax": 19.706,
+    "recognized": {
+     "any": 199,
+     "producer": 108,
+     "region": 76,
+     "grape": 136,
+     "country": 180,
+     "scored": 226
+    },
+    "foundPct": 0.6451612903225806,
+    "rightPricePct": 0.3935483870967742,
+    "rightPriceOfPricedPct": 0.5754716981132075
+   },
+   "bySize": {
+    "2576px": {
+     "keyWines": 187,
+     "keyPriced": 158,
+     "raw": 158,
+     "distinct": 148,
+     "found": 139,
+     "extra": 9,
+     "priceRight": 102,
+     "priceWrong": 18,
+     "priceMissing": 4,
+     "unitAsPrice": 0,
+     "keyLabels": 36,
+     "labelsCaught": 25,
+     "keySections": 85,
+     "sectionsCaught": 32,
+     "tokensIn": 31950,
+     "tokensOut": 12458,
+     "cost": 0.28271999999999997,
+     "photos": 5,
+     "secondsMean": 17.452199999999998,
+     "secondsMax": 19.706,
+     "recognized": {
+      "any": 141,
+      "producer": 82,
+      "region": 53,
+      "grape": 103,
+      "country": 140,
+      "scored": 148
+     },
+     "foundPct": 0.7433155080213903,
+     "rightPricePct": 0.5454545454545454,
+     "rightPriceOfPricedPct": 0.6455696202531646
+    },
+    "1280px": {
+     "keyWines": 80,
+     "keyPriced": 53,
+     "raw": 63,
+     "distinct": 60,
+     "found": 49,
+     "extra": 11,
+     "priceRight": 20,
+     "priceWrong": 6,
+     "priceMissing": 7,
+     "unitAsPrice": 0,
+     "keyLabels": 2,
+     "labelsCaught": 1,
+     "keySections": 53,
+     "sectionsCaught": 21,
+     "tokensIn": 15660,
+     "tokensOut": 4569,
+     "cost": 0.11551499999999999,
+     "photos": 3,
+     "secondsMean": 11.612,
+     "secondsMax": 13.758,
+     "recognized": {
+      "any": 41,
+      "producer": 22,
+      "region": 22,
+      "grape": 16,
+      "country": 35,
+      "scored": 60
+     },
+     "foundPct": 0.6125,
+     "rightPricePct": 0.25,
+     "rightPriceOfPricedPct": 0.37735849056603776
+    },
+    "1024px": {
+     "keyWines": 43,
+     "keyPriced": 1,
+     "raw": 20,
+     "distinct": 18,
+     "found": 12,
+     "extra": 6,
+     "priceRight": 0,
+     "priceWrong": 0,
+     "priceMissing": 0,
+     "unitAsPrice": 0,
+     "keyLabels": 1,
+     "labelsCaught": 0,
+     "keySections": 43,
+     "sectionsCaught": 6,
+     "tokensIn": 4562,
+     "tokensOut": 1387,
+     "cost": 0.034490999999999994,
+     "photos": 1,
+     "secondsMean": 9.251,
+     "secondsMax": 9.251,
+     "recognized": {
+      "any": 17,
+      "producer": 4,
+      "region": 1,
+      "grape": 17,
+      "country": 5,
+      "scored": 18
+     },
+     "foundPct": 0.27906976744186046,
+     "rightPricePct": 0,
+     "rightPriceOfPricedPct": 0
+    }
+   }
+  },
+  "A3": {
+   "model": "claude-sonnet-5-5",
+   "perPhoto": {
+    "IMG_5608": {
+     "keyWines": 45,
+     "keyPriced": 40,
+     "raw": 40,
+     "distinct": 40,
+     "found": 40,
+     "extra": 0,
+     "priceRight": 36,
+     "priceWrong": 1,
+     "priceMissing": 1,
+     "unitAsPrice": 0,
+     "keyLabels": 5,
+     "labelsCaught": 5,
+     "keySections": 0,
+     "sectionsCaught": 0,
+     "seconds": 28.19,
+     "tokensIn": 6675,
+     "tokensOut": 4518,
+     "cost": 0.05853,
+     "error": null,
+     "source": null,
+     "recognized": {
+      "any": 40,
+      "producer": 22,
+      "region": 33,
+      "grape": 21,
+      "country": 39,
+      "scored": 40
+     },
+     "failures": [
+      {
+       "kind": "wrong price",
+       "key": "Araldica Albera Barbera d'Asti $18.49",
+       "read": "Araldica Barbera d'Asti $18.99"
+      }
+     ],
+     "missedSample": [
+      "Produttori del Barbaresco",
+      "Borgo Scopeto (partial label)",
+      "Poggio... Sangiovese",
+      "Chiara Condello Romagna Sangiovese Predappio $24.99",
+      "M. Chapoutier Belleruche Côtes du Rhône $17.99"
+     ]
+    },
+    "IMG_5607": {
+     "keyWines": 27,
+     "keyPriced": 21,
+     "raw": 19,
+     "distinct": 19,
+     "found": 19,
+     "extra": 0,
+     "priceRight": 17,
+     "priceWrong": 1,
+     "priceMissing": 0,
+     "unitAsPrice": 0,
+     "keyLabels": 0,
+     "labelsCaught": 0,
+     "keySections": 0,
+     "sectionsCaught": 0,
+     "seconds": 14.608,
+     "tokensIn": 3545,
+     "tokensOut": 2093,
+     "cost": 0.02802,
+     "error": null,
+     "source": null,
+     "recognized": {
+      "any": 19,
+      "producer": 5,
+      "region": 17,
+      "grape": 14,
+      "country": 19,
+      "scored": 19
+     },
+     "failures": [
+      {
+       "kind": "wrong price",
+       "key": "Mary Taylor Anjou Blanc $17.99",
+       "read": "Anjou Blanc $10.99"
+      }
+     ],
+     "missedSample": [
+      "Unidentified wine (partial bottle at left edge)",
+      "Unidentified Burgundy (label partly reads 'Chablis ... Champréal'?)",
+      "Laroche Chablis $34.99",
+      "Unknown wine (tag only)",
+      "Unidentified white (label ends '...Village')",
+      "Unidentified wine (right fixture)"
+     ]
+    },
+    "IMG_5611": {
+     "keyWines": 41,
+     "keyPriced": 34,
+     "raw": 35,
+     "distinct": 35,
+     "found": 35,
+     "extra": 0,
+     "priceRight": 26,
+     "priceWrong": 3,
+     "priceMissing": 3,
+     "unitAsPrice": 0,
+     "keyLabels": 13,
+     "labelsCaught": 9,
+     "keySections": 41,
+     "sectionsCaught": 35,
+     "seconds": 25.843,
+     "tokensIn": 6675,
+     "tokensOut": 4384,
+     "cost": 0.05719,
+     "error": null,
+     "source": null,
+     "recognized": {
+      "any": 35,
+      "producer": 27,
+      "region": 14,
+      "grape": 34,
+      "country": 34,
+      "scored": 35
+     },
+     "failures": [
+      {
+       "kind": "wrong price",
+       "key": "SIMI Cabernet Sauvignon $19.99",
+       "read": "Simi Cabernet Sauvignon $24.99"
+      },
+      {
+       "kind": "wrong price",
+       "key": "Alamos Cabernet Sauvignon $14.99",
+       "read": "Alamos Cabernet Sauvignon $11.99"
+      },
+      {
+       "kind": "wrong price",
+       "key": "Emiliana Natura Cabernet Sauvignon $11.99",
+       "read": "Natura Cabernet Sauvignon $13.99"
+      }
+     ],
+     "missedSample": [
+      "Elizabeth Spencer Cabernet Sauvignon Napa",
+      "Ancient Peaks Cabernet Sauvignon Paso Robles $22.99",
+      "Unknown Cabernet Sauvignon (bottles with partly hidden white labels) $24.99",
+      "Unknown Cabernet Sauvignon (label partly reads '...AGELS')",
+      "Farm to Table (Fowles) Cabernet Sauvignon 2022",
+      "Unknown wine (label partly visible, starts 'J...')"
+     ]
+    },
+    "IMG_5612": {
+     "keyWines": 32,
+     "keyPriced": 20,
+     "raw": 30,
+     "distinct": 30,
+     "found": 30,
+     "extra": 0,
+     "priceRight": 20,
+     "priceWrong": 0,
+     "priceMissing": 0,
+     "unitAsPrice": 0,
+     "keyLabels": 6,
+     "labelsCaught": 6,
+     "keySections": 0,
+     "sectionsCaught": 0,
+     "seconds": 18.576,
+     "tokensIn": 6675,
+     "tokensOut": 3448,
+     "cost": 0.04783,
+     "error": null,
+     "source": null,
+     "recognized": {
+      "any": 30,
+      "producer": 19,
+      "region": 15,
+      "grape": 30,
+      "country": 28,
+      "scored": 30
+     },
+     "failures": [],
+     "missedSample": [
+      "Unidentified wine with rainbow geometric label",
+      "Unidentified white wine (label begins 'H...')"
+     ]
+    },
+    "IMG_5614": {
+     "keyWines": 25,
+     "keyPriced": 24,
+     "raw": 26,
+     "distinct": 26,
+     "found": 25,
+     "extra": 1,
+     "priceRight": 20,
+     "priceWrong": 3,
+     "priceMissing": 1,
+     "unitAsPrice": 0,
+     "keyLabels": 5,
+     "labelsCaught": 3,
+     "keySections": 0,
+     "sectionsCaught": 0,
+     "seconds": 16.629,
+     "tokensIn": 6675,
+     "tokensOut": 2918,
+     "cost": 0.04253,
+     "error": null,
+     "source": null,
+     "recognized": {
+      "any": 26,
+      "producer": 14,
+      "region": 10,
+      "grape": 26,
+      "country": 24,
+      "scored": 26
+     },
+     "failures": [
+      {
+       "kind": "wrong price",
+       "key": "Alias Pinot Noir 2024 $10.99",
+       "read": "Alias Pinot Noir $11.99"
+      },
+      {
+       "kind": "wrong price",
+       "key": "Mark West Pinot Noir California 2024 $12.99",
+       "read": "Mark West Pinot Noir 2024 $11.99"
+      },
+      {
+       "kind": "wrong price",
+       "key": "Emiliana Natura Pinot Noir $11.99",
+       "read": "Natura Pinot Noir $10.99"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Willamette Valley Pinot Noir $25.49"
+      }
+     ],
+     "missedSample": []
+    },
+    "IMG_5615": {
+     "keyWines": 28,
+     "keyPriced": 20,
+     "raw": 27,
+     "distinct": 27,
+     "found": 25,
+     "extra": 2,
+     "priceRight": 6,
+     "priceWrong": 7,
+     "priceMissing": 5,
+     "unitAsPrice": 0,
+     "keyLabels": 2,
+     "labelsCaught": 1,
+     "keySections": 28,
+     "sectionsCaught": 25,
+     "seconds": 13.901,
+     "tokensIn": 3545,
+     "tokensOut": 2648,
+     "cost": 0.03357,
+     "error": null,
+     "source": null,
+     "recognized": {
+      "any": 18,
+      "producer": 8,
+      "region": 0,
+      "grape": 16,
+      "country": 8,
+      "scored": 27
+     },
+     "failures": [
+      {
+       "kind": "wrong price",
+       "key": "Ancient Peaks Zinfandel $22.49",
+       "read": "Ancient Peaks Zinfandel $21.99"
+      },
+      {
+       "kind": "wrong price",
+       "key": "Rabble (Zinfandel?) $34.99",
+       "read": "Rabble Zinfandel $22.49"
+      },
+      {
+       "kind": "wrong price",
+       "key": "Castle Rock Merlot $18.99",
+       "read": "Castle Rock Merlot $23.99"
+      },
+      {
+       "kind": "wrong price",
+       "key": "Grayson Cellars $11.99",
+       "read": "Rayson $11.95"
+      },
+      {
+       "kind": "wrong price",
+       "key": "...n the Table Shiraz $16.99",
+       "read": "Farm to Table Shiraz $16.95"
+      },
+      {
+       "kind": "wrong price",
+       "key": "Seghesio Zinfandel $27.99",
+       "read": "Zinfandel Old Vine $24.99"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Canyon Road Boelman Vineyard Syrah no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Curatolo $10.99"
+      }
+     ],
+     "missedSample": [
+      "Unidentified wine with green capsule and round green/red label",
+      "Curator (red blend) $10.99",
+      "Bogle Vineyards $13.99"
+     ]
+    },
+    "IMG_5616": {
+     "keyWines": 43,
+     "keyPriced": 1,
+     "raw": 17,
+     "distinct": 17,
+     "found": 9,
+     "extra": 8,
+     "priceRight": 0,
+     "priceWrong": 0,
+     "priceMissing": 0,
+     "unitAsPrice": 0,
+     "keyLabels": 1,
+     "labelsCaught": 0,
+     "keySections": 43,
+     "sectionsCaught": 9,
+     "seconds": 9.308,
+     "tokensIn": 2971,
+     "tokensOut": 1595,
+     "cost": 0.021892,
+     "error": null,
+     "source": null,
+     "recognized": {
+      "any": 15,
+      "producer": 4,
+      "region": 4,
+      "grape": 14,
+      "country": 6,
+      "scored": 17
+     },
+     "failures": [
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Fleur de Mer Rosé no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Pretty Rosé no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Pierrasol no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Waline Rosé no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Apple's Rosé (stag label) no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Bieler Père et Fils Rosé no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Firmin Rosé no price"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Montaigne Rosé no price"
+      }
+     ],
+     "missedSample": [
+      "Unidentified blue-bottle rosé (left edge)",
+      "Gassier rosé",
+      "Unidentified rosé (dark bottles, red capsules)",
+      "Unidentified rosé with floral label",
+      "Unidentified rosé in floral-printed bottles with checkered caps",
+      "Unidentified sparkling rosé with gold foil (script label)"
+     ]
+    },
+    "IMG_5617": {
+     "keyWines": 44,
+     "keyPriced": 40,
+     "raw": 35,
+     "distinct": 35,
+     "found": 34,
+     "extra": 1,
+     "priceRight": 29,
+     "priceWrong": 3,
+     "priceMissing": 1,
+     "unitAsPrice": 0,
+     "keyLabels": 7,
+     "labelsCaught": 4,
+     "keySections": 44,
+     "sectionsCaught": 34,
+     "seconds": 21.117,
+     "tokensIn": 6675,
+     "tokensOut": 3863,
+     "cost": 0.05198,
+     "error": null,
+     "source": null,
+     "recognized": {
+      "any": 28,
+      "producer": 13,
+      "region": 21,
+      "grape": 8,
+      "country": 28,
+      "scored": 35
+     },
+     "failures": [
+      {
+       "kind": "wrong price",
+       "key": "Domaine Ste. Michelle Brut $12.99",
+       "read": "Michelle Brut $16.99"
+      },
+      {
+       "kind": "wrong price",
+       "key": "Korbel Brut California Champagne $16.99",
+       "read": "Korbel Brut $22.99"
+      },
+      {
+       "kind": "wrong price",
+       "key": "Wine Water Boutique Sauvignon Blanc Sparkling Water $12.99",
+       "read": "Lambrusco Boutique Sparkling White $18.99"
+      },
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Alma 4 Brut Reserva Cava $27.99"
+      }
+     ],
+     "missedSample": [
+      "Rémi Larroque Gaillacoise Pétillant Naturel",
+      "Crémant de Bourgogne (producer unreadable)",
+      "Pizzolato Spumante Brut Rosé $16.99",
+      "Alma 4 Sparkling Chardonnay $27.99",
+      "Unknown wine (sold out) - $14.99 Great Price tag $14.99",
+      "Tapiz Sparkling Torrontés $29.99"
+     ]
+    },
+    "IMG_5618": {
+     "keyWines": 25,
+     "keyPriced": 12,
+     "raw": 18,
+     "distinct": 18,
+     "found": 17,
+     "extra": 1,
+     "priceRight": 0,
+     "priceWrong": 0,
+     "priceMissing": 8,
+     "unitAsPrice": 0,
+     "keyLabels": 0,
+     "labelsCaught": 0,
+     "keySections": 25,
+     "sectionsCaught": 17,
+     "seconds": 12.542,
+     "tokensIn": 3545,
+     "tokensOut": 1872,
+     "cost": 0.02581,
+     "error": null,
+     "source": null,
+     "recognized": {
+      "any": 14,
+      "producer": 9,
+      "region": 12,
+      "grape": 2,
+      "country": 14,
+      "scored": 18
+     },
+     "failures": [
+      {
+       "kind": "not on the shelf (or unmatched)",
+       "read": "Catena Zapata Mendoza Malbec $25.99"
+      }
+     ],
+     "missedSample": [
+      "Unidentified sparkling wine with colorful floral label",
+      "Unknown gold-foil sparkling wine $22.99",
+      "Unidentified wine (white label, leftmost, partly cut off)",
+      "Unidentified sparkling (black label with portrait)",
+      "Domaine Ste. Michelle (sparkling)",
+      "Unknown dark-bottle sparkling with gold crest label $22.99"
+     ]
+    }
+   },
+   "total": {
+    "keyWines": 310,
+    "keyPriced": 212,
+    "raw": 247,
+    "distinct": 247,
+    "found": 234,
+    "extra": 13,
+    "priceRight": 154,
+    "priceWrong": 18,
+    "priceMissing": 19,
+    "unitAsPrice": 0,
+    "keyLabels": 39,
+    "labelsCaught": 28,
+    "keySections": 181,
+    "sectionsCaught": 120,
+    "tokensIn": 46981,
+    "tokensOut": 27339,
+    "cost": 0.367352,
+    "photos": 9,
+    "secondsMean": 17.85711111111111,
+    "secondsMax": 28.19,
+    "recognized": {
+     "any": 225,
+     "producer": 121,
+     "region": 126,
+     "grape": 165,
+     "country": 200,
+     "scored": 247
+    },
+    "foundPct": 0.7548387096774194,
+    "rightPricePct": 0.4967741935483871,
+    "rightPriceOfPricedPct": 0.7264150943396226
+   },
+   "bySize": {
+    "2576px": {
+     "keyWines": 187,
+     "keyPriced": 158,
+     "raw": 166,
+     "distinct": 166,
+     "found": 164,
+     "extra": 2,
+     "priceRight": 131,
+     "priceWrong": 10,
+     "priceMissing": 6,
+     "unitAsPrice": 0,
+     "keyLabels": 36,
+     "labelsCaught": 27,
+     "keySections": 85,
+     "sectionsCaught": 69,
+     "tokensIn": 33375,
+     "tokensOut": 19131,
+     "cost": 0.25805999999999996,
+     "photos": 5,
+     "secondsMean": 22.071000000000005,
+     "secondsMax": 28.19,
+     "recognized": {
+      "any": 159,
+      "producer": 95,
+      "region": 93,
+      "grape": 119,
+      "country": 153,
+      "scored": 166
+     },
+     "foundPct": 0.8770053475935828,
+     "rightPricePct": 0.7005347593582888,
+     "rightPriceOfPricedPct": 0.8291139240506329
+    },
+    "1280px": {
+     "keyWines": 80,
+     "keyPriced": 53,
+     "raw": 64,
+     "distinct": 64,
+     "found": 61,
+     "extra": 3,
+     "priceRight": 23,
+     "priceWrong": 8,
+     "priceMissing": 13,
+     "unitAsPrice": 0,
+     "keyLabels": 2,
+     "labelsCaught": 1,
+     "keySections": 53,
+     "sectionsCaught": 42,
+     "tokensIn": 10635,
+     "tokensOut": 6613,
+     "cost": 0.0874,
+     "photos": 3,
+     "secondsMean": 13.683666666666667,
+     "secondsMax": 14.608,
+     "recognized": {
+      "any": 51,
+      "producer": 22,
+      "region": 29,
+      "grape": 32,
+      "country": 41,
+      "scored": 64
+     },
+     "foundPct": 0.7625,
+     "rightPricePct": 0.2875,
+     "rightPriceOfPricedPct": 0.4339622641509434
+    },
+    "1024px": {
+     "keyWines": 43,
+     "keyPriced": 1,
+     "raw": 17,
+     "distinct": 17,
+     "found": 9,
+     "extra": 8,
+     "priceRight": 0,
+     "priceWrong": 0,
+     "priceMissing": 0,
+     "unitAsPrice": 0,
+     "keyLabels": 1,
+     "labelsCaught": 0,
+     "keySections": 43,
+     "sectionsCaught": 9,
+     "tokensIn": 2971,
+     "tokensOut": 1595,
+     "cost": 0.021892,
+     "photos": 1,
+     "secondsMean": 9.308,
+     "secondsMax": 9.308,
+     "recognized": {
+      "any": 15,
+      "producer": 4,
+      "region": 4,
+      "grape": 14,
+      "country": 6,
+      "scored": 17
+     },
+     "foundPct": 0.20930232558139536,
+     "rightPricePct": 0,
+     "rightPriceOfPricedPct": 0
+    }
+   }
+  }
+ }
+}
