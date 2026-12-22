@@ -28,7 +28,7 @@ The full rated-interaction census (12 rows across production) found **three defe
 
 | Class | Rows | Defect | Treatment |
 |---|---|---|---|
-| Double-count (the pre-S1 home re-log bug) | Ed personal + Ed FTI, "La Emperatriz el Jardín de La Emperatriz" | one loved bottle credited **+4/+2ct** per dimension instead of +2/+1 | subtract the phantom +2/+1 |
+| Double-count (the pre-S1 home re-log bug) | Ed personal + Ed work, "La Emperatriz el Jardín de La Emperatriz" | one loved bottle credited **+4/+2ct** per dimension instead of +2/+1 | subtract the phantom +2/+1 |
 | Never-resolved (old /recommend path) | +local + +prod, "Torbreck RunRig Shiraz, Barossa 2016" | rated loved, conf NULL, zero accumulation | **backfill through today's engine** (conf 90: torbreck/barossa/syrah/australia +2 each) + stamp full resolution metadata |
 | Stale-wrong stamps | e2e, "Kumeu River, Maté's Vineyard, New Zealand" | stamped Tuscany/Italy@82 pre-possessive-fix; ledger already cleaned — a delete would have **reversed points that don't exist** | un-stamp to never-resolved (today's engine resolves it at conf 0 — not evidence; `reverseAccumulation` skips null confidence, Suite 11F) |
 
@@ -39,9 +39,9 @@ Exact before → after (accumulation `points/interaction_count`):
 | epgoodwin@gmail.com (Ed) | estate:jardin | 4/2 | **2/1** |
 | epgoodwin@gmail.com | region:stellenbosch | 8/4 | **6/3** |
 | epgoodwin@gmail.com | country:south_africa | 10/5 | **8/4** |
-| edward.goodwin@fti… | estate:jardin | 4/2 | **2/1** |
-| edward.goodwin@fti… | region:stellenbosch | 4/2 | **2/1** |
-| edward.goodwin@fti… | country:south_africa | 4/2 | **2/1** |
+| Ed (work) | estate:jardin | 4/2 | **2/1** |
+| Ed (work) | region:stellenbosch | 4/2 | **2/1** |
+| Ed (work) | country:south_africa | 4/2 | **2/1** |
 | epgoodwin+local | varietal:syrah (quiz) | 0/0 | **2/1** |
 | epgoodwin+local | country:australia (quiz) | 0/0 | **2/1** |
 | epgoodwin+local | estate:torbreck / region:barossa | — | **created, auto, 2/1, unpromoted** |

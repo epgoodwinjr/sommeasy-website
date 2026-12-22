@@ -12,7 +12,7 @@ For Cowork's independent post-review. Base: `main` @ `a5751b6` (S3 verified). Th
 | Unit suites (8) | ✅ 239/239 — +48 ssrfGuard, +8 captcha; authFlow 56 (6→8 fixture fixed); all prior green |
 | `npm run test:e2e` | ✅ 57/57 (52 + 5 negative-path; seeder skipped) |
 | Live SSRF probes (dev) | ✅ 169.254.169.254, localhost:3000, `[::ffff:127.0.0.1]`, 10.0.0.1 → all 422 + brand copy |
-| Account rules | ✅ no real users (route interception); Ed's + `33430bb8…` untouched |
+| Account rules | ✅ no real users (route interception); Ed's + user A's account untouched |
 
 ## What shipped (scope item → implementation)
 

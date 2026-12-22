@@ -11,7 +11,7 @@ traffic after it sees the velvet rope.
 ## What shipped
 
 Item 4 of the Aug 3 outside-feedback triage — the decided middle path between
-Nicola's rejected signup-wall and the over-giving teaser. The anonymous quiz
+User A's rejected signup-wall and the over-giving teaser. The anonymous quiz
 stays end to end; what changed is ONLY what the anonymous reveal displays:
 
 **Shown (the hook):** the protea bloom (124px), the "Your Wine DNA" kicker,

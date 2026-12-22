@@ -117,7 +117,7 @@ Dry run Oct 31, 2026, 00:18 UTC, on the merged tree's resolver. A pre-merge run 
 |---|---|---|---|---|---|
 | `epgoodwin+e2e` (rich fixture) | 3: 1 accumulating (Huet, liked @ 90), 1 below the gate (Roulot @ 40), 1 never resolved (Kumeu River Maté's; today conf 0) | 11 | **0** | 4, all fixture-seeded | **exclude** |
 | `epgoodwin+e2e-fresh` (zero-state) | 0 | 4 (quiz rows, 0/0) | **0** | 0 | nothing to do |
-| `epgoodwin@gmail.com` (Ed), `edward.goodwin@fti…`, `+local`, `+prod`, every other account | — | — | — | — | not read on Oct 30 (rule: data checks use the test account). **Read Oct 31 with Ed's approval — §6** |
+| `epgoodwin@gmail.com` (Ed), Ed (work), `+local`, `+prod`, every other account | — | — | — | — | not read on Oct 30 (rule: data checks use the test account). **Read Oct 31 with Ed's approval — §6** |
 
 The rich account's needs-review rows are all synthetic:
 
@@ -175,7 +175,7 @@ BACKFILL_EMAIL=... BACKFILL_PASSWORD=... node scripts/recount-interaction-count.
 
 ## 6. Oct 31: every account recounted, Ed's two accounts reconciled
 
-**Approvals (Ed, in this session).** First "Yes, all accounts": read every account for the dry run, his and Nicola's included. Then, after seeing the numbers, "Yes, reconcile them": write the two fixes below on his own accounts. The fix itself shipped before either step. PR #25 merged at 00:34:54 UTC and production was READY at 00:35:20 UTC.
+**Approvals (Ed, in this session).** First "Yes, all accounts": read every account for the dry run, his and user A's included. Then, after seeing the numbers, "Yes, reconcile them": write the two fixes below on his own accounts. The fix itself shipped before either step. PR #25 merged at 00:34:54 UTC and production was READY at 00:35:20 UTC.
 
 **Method.** The owner-sign-in script can't see other accounts, so the read went through a privileged SELECT:
 
@@ -190,8 +190,8 @@ The test accounts were left out, because another session's e2e run had them in f
 | Account | Ledger rows | Rated bottles | Count drift | Other discrepancies |
 |---|---|---|---|---|
 | Ed (personal) | 70 | 8 | 0 | 7 rows (both classes below) |
-| Ed (FTI) | 33 | 1 | 0 | 6 rows (the Jardín move) |
-| Nicola | 53 | 8 | 0 | none |
+| Ed (work) | 33 | 1 | 0 | 6 rows (the Jardín move) |
+| User A | 53 | 8 | 0 | none |
 | one other user with a rating | 39 | 1 | 0 | none |
 | Ed's `+local` and `+prod` | 4 and 6 | 1 and 1 | 0 | none |
 | three quiz-only users, one empty Ed account | 0–12 | 0 | 0 | none |
@@ -212,7 +212,7 @@ The test accounts were left out, because another session's e2e run had them in f
 | | country:spain | 0 / 0 | **2 / 1** |
 | | estate:finca_la_emperatriz | — | **created: auto, 2 / 1, unpromoted** |
 | | country:italy (the torn write) | 0 / 0 | **1 / 1** |
-| Ed (FTI) | estate:jardin | 2 / 1 | **0 / 0** |
+| Ed (work) | estate:jardin | 2 / 1 | **0 / 0** |
 | | region:stellenbosch | 2 / 1 | **0 / 0** |
 | | country:south_africa | 2 / 1 | **0 / 0** |
 | | region:rioja | 0 / 0 | **2 / 1** |
