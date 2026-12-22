@@ -76,7 +76,7 @@ async function main() {
   console.log("\nSuite 1: what a tag is");
 
   await test("lowercase letters, digits and hyphens, 1–24 characters", () => {
-    for (const ok of ["card", "insta", "ig-nov", "a", "2026", "x-1-y", "a".repeat(24), "-", "invite-from-nicola"]) {
+    for (const ok of ["card", "insta", "ig-nov", "a", "2026", "x-1-y", "a".repeat(24), "-", "invite-from-user-a"]) {
       assertEq(cleanRef(ok), ok, `"${ok}" is a tag`);
     }
   });

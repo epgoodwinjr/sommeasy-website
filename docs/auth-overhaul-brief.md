@@ -21,9 +21,9 @@ A real user (Ed's wife) tried to use the product on July 29. Cowork traced every
 | 19:55:29, :32 | 2× `/signup 200 user_repeated_signup` | Tried to sign up again with the same email → Supabase anti-enumeration returns **fake success** (`identities: []`, never checked at `AuthForm.js:29-34`) → "Check your email!" → no email ever comes. |
 | Jul 30 00:37–00:52 | 3× `Invalid login credentials`, 2× `user_repeated_signup` | She tried again tonight. Same walls. |
 
-**Net state:** her account `33430bb8-5b71-4106-b717-27b93aed7c60` exists, email confirmed, `last_sign_in_at = NULL`, zero rows in `wine_profiles` / `dna_accumulation` / `wine_interactions`. The funnel converted a motivated user into a locked-out one at every single gate. Every defect below was confirmed against the extracted repo at commit `192f738`.
+**Net state:** her account `USER_A_ACCOUNT_ID` exists, email confirmed, `last_sign_in_at = NULL`, zero rows in `wine_profiles` / `dna_accumulation` / `wine_interactions`. The funnel converted a motivated user into a locked-out one at every single gate. Every defect below was confirmed against the extracted repo at commit `192f738`.
 
-**Account rules for this initiative:** Ed's account (`c35e574d…`, CLAUDE.md line ~93) remains off-limits to automation. Account `33430bb8-5b71-4106-b717-27b93aed7c60` (user A) is likewise **off-limits** — never sign in as it, modify it, or delete it. Use the dedicated e2e account or fresh `epgoodwin+e2e-*@gmail.com` addresses.
+**Account rules for this initiative:** Ed's account (`c35e574d…`, CLAUDE.md line ~93) remains off-limits to automation. Account `USER_A_ACCOUNT_ID` (user A) is likewise **off-limits** — never sign in as it, modify it, or delete it. Use the dedicated e2e account or fresh `epgoodwin+e2e-*@gmail.com` addresses.
 
 ---
 

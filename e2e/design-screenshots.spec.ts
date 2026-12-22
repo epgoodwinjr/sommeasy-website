@@ -29,7 +29,7 @@ const DESKTOP = { width: 1280, height: 900 };
 // fixtures palateMark.test.js locks distinctness on
 const GALLERY = [
   { label: "The Italian Faithful", sub: "user B", genome: { seed: 3523612936, color: 0.5, depth: 0, focus: 0, range: 0, world: 0, spread: 0 } },
-  { label: "The Stellenbosch Loyalist", sub: "Ed (FTI)", genome: { seed: 530334102, color: 1 / 3, depth: 1, focus: 1, range: 0.75, world: 4 / 9, spread: 1 } },
+  { label: "The Stellenbosch Loyalist", sub: "Ed (work)", genome: { seed: 530334102, color: 1 / 3, depth: 1, focus: 1, range: 0.75, world: 4 / 9, spread: 1 } },
   { label: "The Stellenbosch Loyalist", sub: "Ed", genome: { seed: 464996349, color: 1 / 3, depth: 1, focus: 1, range: 1, world: 4 / 9, spread: 1 } },
   { label: "The South African Curator", sub: "e2e", genome: { seed: 3024288059, color: 0.5, depth: 1 / 6, focus: 1 / 6, range: 0.25, world: 0.5, spread: 0.25 } },
   { label: "The French Purist", sub: "+local", genome: { seed: 1819852250, color: 0, depth: 0, focus: 1 / 6, range: 0.25, world: 0.5, spread: 0 } },

@@ -15,7 +15,7 @@ For Cowork's independent post-review. Scope was Session 1 only — Sessions 2/3/
 | `node src/lib/__tests__/authRoutes.test.js` (new) | ✅ 21/21 |
 | `npm run test:e2e` | ✅ 42/42 (32 existing + 10 new; env-gated seeder skipped as always) |
 | Visual check (dev) | ✅ `/login?error=link_expired&email=…` renders copy + prefill; `/forgot-password`, `/update-password` on-brand; zero console errors |
-| Account rules | ✅ No real users created (all e2e auth mutations Playwright-intercepted); Ed's account and `33430bb8…` untouched |
+| Account rules | ✅ No real users created (all e2e auth mutations Playwright-intercepted); Ed's account and user A's account untouched |
 
 ## What changed (defect register → fix)
 

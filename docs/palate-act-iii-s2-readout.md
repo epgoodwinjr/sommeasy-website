@@ -42,7 +42,7 @@ No timeline events written (a migration is not rating evidence). `narrative_upda
 | Account | Before | After |
 |---|---|---|
 | user B | The Instinctive Palate 🌿 | **The Italy Faithful** 🧬 — "Italy-anchored · Old World-rooted" |
-| edward.goodwin@fticonsulting.com | The Grand Palate 👑 | **The Stellenbosch Loyalist** 🧬 — "Stellenbosch-centered · red-leaning · estate-loyal" |
+| Ed (work) | The Grand Palate 👑 | **The Stellenbosch Loyalist** 🧬 — "Stellenbosch-centered · red-leaning · estate-loyal" |
 | epgoodwin@gmail.com (Ed) | The Grand Palate 👑 | **The Stellenbosch Loyalist** 🧬 — "Stellenbosch-centered · red-leaning · estate-loyal" |
 | epgoodwin+e2e@gmail.com | The Purist 🎯 | **The South Africa Curator** 🧬 — "South Africa-anchored · white-leaning" |
 | epgoodwin+local@gmail.com | The Curious Palate 💡 | **The France Purist** 🧬 — "France-anchored · red-leaning" |

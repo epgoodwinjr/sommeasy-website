@@ -108,7 +108,7 @@ your bloom." CTA opens the existing camera/gallery input. **Retires when:** any
 Body: "Photo, link, or paste — tell the Somm what tonight calls for and we'll find
 your bottle." CTA → /recommend. **Retires when:** any `menu_analyzed` wine_event
 exists (pre-ledger fallback: any interaction row with /recommend provenance in
-source_url, so light pre-Aug-1 users like Nicola aren't re-taught what they've done).
+source_url, so light pre-Aug-1 users like user A aren't re-taught what they've done).
 
 **The exact stacking rule:**
 1. Verdict ask resolves non-null → render the ask, render ZERO cards (timely beats

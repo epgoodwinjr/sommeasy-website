@@ -76,7 +76,7 @@ A name with initials now shows as the data spells it (`lookupDisplayName` in win
 
 All 94 now match. A twin shows its canonical's name, and all six canonicals already title-cased as the data spells them, so a twin-specific rule would change nothing and was left out.
 
-Production is unchanged by this: the one initialed production name without an estate, Nicola's "J. de Telmont", still reads "J. De Telmont", so its `j__de_telmont` dimension holds. countryAttribution goes to 91; the dnaEvolution mirror follows; 4 of 4 mutants are caught.
+Production is unchanged by this: the one initialed production name without an estate, user A's "J. de Telmont", still reads "J. De Telmont", so its `j__de_telmont` dimension holds. countryAttribution goes to 91; the dnaEvolution mirror follows; 4 of 4 mutants are caught.
 
 ## 3. Corpus diffs, main → this branch
 
@@ -110,7 +110,7 @@ countryAttribution.test.js: 77 → 90, all passing.
 - Mirror lock: foldInitials, includesWord and the twin table, CJS mirror against the real module, over every producer and region key.
 - One behavioral case per rule:
   - every initials spelling folds to one, and a lone letter stays a word;
-  - Nicola's line in all four spellings, through the resolver;
+  - User A's line in all four spellings, through the resolver;
   - the same through the engine, pasted and photographed;
   - one initial with or without its dot (E Guigal);
   - initials before a comma;
@@ -136,7 +136,7 @@ All 36 unit suites pass, scanTruth's photo/paste parity over 8,778 producers inc
 
 ## 5. Production (read-only)
 
-All 49 `wine_interactions` rows (26 rated, 7 accounts) were re-resolved under main's resolver and this branch's. **Exactly one row moves**: Nicola's `G.D. Vajra Langhe Rosso` (liked, id 1aec65f2-…).
+All 49 `wine_interactions` rows (26 rated, 7 accounts) were re-resolved under main's resolver and this branch's. **Exactly one row moves**: user A's `G.D. Vajra Langhe Rosso` (liked, id 1aec65f2-…).
 
 | | before | after |
 |---|---|---|
@@ -159,4 +159,4 @@ The re-credit is in `docs/producer-initials-recredit.sql`, guarded on the measur
 
 In the same step her strand was refreshed silently to today's composition, **"The Constantia Loyalist"** (the stored "The Stellenbosch Loyalist" noted above): no `dna_timeline` row, and her milestones and firsts were left untouched.
 
-Unaffected and worth naming: "J. de Telmont Grande Réserve" (Nicola, loved) resolves identically. Its unmappable estate dimension `j__de_telmont` is unchanged, because the winery display name still comes from the unfolded key.
+Unaffected and worth naming: "J. de Telmont Grande Réserve" (user A, loved) resolves identically. Its unmappable estate dimension `j__de_telmont` is unchanged, because the winery display name still comes from the unfolded key.

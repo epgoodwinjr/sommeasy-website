@@ -11,7 +11,7 @@ For Cowork's independent post-review. Base: `main` @ `d92214d` (S1 verified). Se
 | Unit suites (6) | ✅ 180/180 — dnaEvolution 51 (suites 9H/9I intact), countryAttribution 14, sommPicks 24, authFlow 53, authRoutes 21, **pendingPalate 17 (new)** |
 | `npm run test:e2e` | ✅ 45/45 (42 existing + 3 new; env-gated seeder skipped as always) |
 | Visual (dev) | ✅ anonymous teaser reveal driven end-to-end in a signed-out browser: hero + narrative land with the staged theater, signature line, gate copy, fold-in sign-in line, read-only recs; stash written then cleaned up |
-| Account rules | ✅ e2e account only; spec B's stash is a SUBSET of the seeded answers → content-identical merge, zero fixture drift; Ed's + `33430bb8…` untouched |
+| Account rules | ✅ e2e account only; spec B's stash is a SUBSET of the seeded answers → content-identical merge, zero fixture drift; Ed's + user A's account untouched |
 
 ## What shipped (scope item → implementation)
 

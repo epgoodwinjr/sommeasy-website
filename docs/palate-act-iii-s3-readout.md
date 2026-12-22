@@ -26,7 +26,7 @@ For Cowork's independent post-review (code + DB) before Session 4. Base: `main` 
 | Account | Before | After |
 |---|---|---|
 | user B | The Italy Faithful | **The Italian Faithful** |
-| edward.goodwin@fticonsulting.com | The Stellenbosch Loyalist | (unchanged — region anchor) |
+| Ed (work) | The Stellenbosch Loyalist | (unchanged — region anchor) |
 | epgoodwin@gmail.com (Ed) | The Stellenbosch Loyalist | (unchanged — region anchor) |
 | epgoodwin+e2e@gmail.com | The South Africa Curator | **The South African Curator** |
 | epgoodwin+local@gmail.com | The France Purist | **The French Purist** |

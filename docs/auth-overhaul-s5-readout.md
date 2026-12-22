@@ -11,7 +11,7 @@ For Cowork's independent post-review. Base: `main` @ `dba9cd6` (S4 verified; Ed'
 | Unit suites (9) | ✅ 256/256 — +9 pendingPalate (metadata carry), +8 archetypeVoice (new suite); all prior green |
 | `npm run test:e2e` | ✅ 58/58 (57 prior + new metadata-restore guard; signup guard extended in place; seeder skipped) — the metadata round-trip proven against the real dev server + Supabase: seed → sign-in → restore → welcome-back → cleared on the real auth record → reload plain |
 | Canary repro | ✅ France + Cabernet through the REAL engine: was "The Rising Palate" with the verbatim deferral copy; now "The Instinctive Palate", present-tense, names both selections |
-| Account rules | ✅ signup guard fully intercepted (no real users); metadata-restore guard runs exclusively on the e2e account; Ed's + `33430bb8…` untouched |
+| Account rules | ✅ signup guard fully intercepted (no real users); metadata-restore guard runs exclusively on the e2e account; Ed's + user A's account untouched |
 | Standing rules | ✅ searchParams-as-server-prop and hydration-gated submit unchanged (no auth-page render-path edits) |
 
 ## What shipped (scope item → implementation)

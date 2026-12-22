@@ -1222,7 +1222,7 @@ async function realModuleTests() {
   });
 
   // Nov 22, 2026 — producers written with initials, and places inside words.
-  // Nicola's "G.D. Vajra Langhe Rosso" sat at confidence 40 (no producer:
+  // User A's "G.D. Vajra Langhe Rosso" sat at confidence 40 (no producer:
   // wineUnified spells it "G D Vajra"); "A.A. Badenhorst Secateurs" read
   // Germany's Baden out of "Badenhorst" at 60, which earns partial credit.
   console.log("\n═══ Country Attribution — REAL: initials, twins and places as words ═══");
@@ -1253,7 +1253,7 @@ async function realModuleTests() {
     assert(fold(" bodegas dios baco s.l., jerez ") === " bodegas dios baco sl, jerez ", `tail: "${fold(" bodegas dios baco s.l., jerez ")}"`);
   });
 
-  test("Real resolveWine: Nicola's 'G.D. Vajra Langhe Rosso' is G D Vajra in every spelling of the initials", () => {
+  test("Real resolveWine: User A's 'G.D. Vajra Langhe Rosso' is G D Vajra in every spelling of the initials", () => {
     for (const line of VAJRA) {
       const r = resolveWine(line);
       assert(r.winery === "G D Vajra", `${line}: winery ${r.winery}`);
