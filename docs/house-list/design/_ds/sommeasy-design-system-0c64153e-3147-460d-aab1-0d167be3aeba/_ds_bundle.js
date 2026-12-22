@@ -4515,7 +4515,7 @@ const KIT = {
     price: 89,
     country: "🇿🇦 South Africa — Hemel-en-Aarde",
     varietal: "🥂 Chardonnay",
-    note: "With the roast chicken, this is the bottle — sea-cooled Chardonnay with your kind of nerve. It drinks like white Burgundy that moved somewhere sunnier."
+    note: "With the roast chicken, this is the bottle — sea-cooled Chardonnay with your kind of nerve."
   }, {
     pickType: "value",
     name: "Ken Forrester Old Vine Reserve Chenin Blanc 2022",

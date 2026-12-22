@@ -34,13 +34,18 @@ import { useIsoLayoutEffect } from "@/components/house/useEntrance";
 import { EASE } from "@/components/house/motion";
 import { BURGUNDY, INK, SANS, SERIF, TYPE, ink, leader } from "@/components/house/tokens";
 
-/** The sample list and its picks — the motion study's, nobody's data. */
+/**
+ * The sample list and its picks — the motion study's, nobody's data; the
+ * prices are made up. The note is the Somm's own: a sentence it wrote for
+ * this wine (a replay on a sample list, Nov 13, 2026). If the wine changes,
+ * the note changes with it, to one the Somm really wrote.
+ */
 const DEMO = {
   head: "By the bottle · White",
   list: [
     ["Sancerre, Domaine Vacheron 2023", "92"],
     ["Chablis 1er Cru, William Fèvre 2022", "110"],
-    ["Chardonnay, Newton Johnson 2023", "78"],
+    ["Chardonnay, Hamilton Russell 2021", "78"],
     ["Chenin Blanc, Ken Forrester 2022", "48"],
     ["Riesling Kabinett, J.J. Prüm 2022", "84"],
     ["Viña Gravonia, López de Heredia 2015", "74"],
@@ -50,9 +55,9 @@ const DEMO = {
   // The three lines that match, in pick order
   matches: [2, 3, 5],
   top: {
-    numeral: "I.", role: "Top pick", name: "Newton Johnson Chardonnay", vintage: "2023", price: "$78",
+    numeral: "I.", role: "Top pick", name: "Hamilton Russell Chardonnay", vintage: "2021", price: "$78",
     meta: "Hemel-en-Aarde · Chardonnay",
-    note: "“Sea-cooled Chardonnay with your kind of nerve. White Burgundy that moved somewhere sunnier.”",
+    note: "“You loved Kumeu River’s Maté’s Vineyard, which is cut from the same cloth, so this is familiar territory with a Cape address.”",
   },
   more: [
     { numeral: "II.", name: "Ken Forrester Chenin Blanc", price: "$48" },
