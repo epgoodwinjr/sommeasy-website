@@ -1,0 +1,1176 @@
+{
+ "photos": {
+  "IMG_5631": [
+   {
+    "label": "IMG_5631 layout",
+    "model": "claude-opus-5-5",
+    "seconds": 5.473,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6205,
+     "out": 99
+    },
+    "cost": 0.0268
+   },
+   {
+    "label": "IMG_5631 row 1",
+    "model": "claude-opus-5-5",
+    "seconds": 13.216,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7263,
+     "out": 1331
+    },
+    "cost": 0.055672
+   },
+   {
+    "label": "IMG_5631 row 2",
+    "model": "claude-opus-5-5",
+    "seconds": 9.046,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 5604,
+     "out": 805
+    },
+    "cost": 0.038516
+   }
+  ],
+  "IMG_5630": [
+   {
+    "label": "IMG_5630 layout",
+    "model": "claude-opus-5-5",
+    "seconds": 6.48,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6205,
+     "out": 99
+    },
+    "cost": 0.0268
+   },
+   {
+    "label": "IMG_5630 row 1",
+    "model": "claude-opus-5-5",
+    "seconds": 21.02,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7303,
+     "out": 2027
+    },
+    "cost": 0.069752
+   },
+   {
+    "label": "IMG_5630 row 2",
+    "model": "claude-opus-5-5",
+    "seconds": 10.603,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7381,
+     "out": 976
+    },
+    "cost": 0.049044
+   }
+  ],
+  "IMG_5629": [
+   {
+    "label": "IMG_5629 layout",
+    "model": "claude-opus-5-5",
+    "seconds": 7.417,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6205,
+     "out": 108
+    },
+    "cost": 0.02698
+   },
+   {
+    "label": "IMG_5629 display",
+    "model": "claude-opus-5-5",
+    "seconds": 15.614,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 11310,
+     "out": 1276
+    },
+    "cost": 0.07076
+   }
+  ],
+  "IMG_5628": [
+   {
+    "label": "IMG_5628 layout",
+    "model": "claude-opus-5-5",
+    "seconds": 8.387,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6205,
+     "out": 185
+    },
+    "cost": 0.02852
+   },
+   {
+    "label": "IMG_5628 display",
+    "model": "claude-opus-5-5",
+    "seconds": 22.822,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 11954,
+     "out": 2128
+    },
+    "cost": 0.090376
+   }
+  ],
+  "IMG_5636": [
+   {
+    "label": "IMG_5636 layout",
+    "model": "claude-opus-5-5",
+    "seconds": 4.626,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6205,
+     "out": 142
+    },
+    "cost": 0.02766
+   },
+   {
+    "label": "IMG_5636 row 1",
+    "model": "claude-opus-5-5",
+    "seconds": 19.787,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7325,
+     "out": 2124
+    },
+    "cost": 0.07178
+   },
+   {
+    "label": "IMG_5636 row 2",
+    "model": "claude-opus-5-5",
+    "seconds": 15.815,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7385,
+     "out": 1831
+    },
+    "cost": 0.06616
+   }
+  ],
+  "IMG_5632": [
+   {
+    "label": "IMG_5632 layout",
+    "model": "claude-opus-5-5",
+    "seconds": 6.639,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6205,
+     "out": 225
+    },
+    "cost": 0.02932
+   },
+   {
+    "label": "IMG_5632 row 1 left",
+    "model": "claude-opus-5-5",
+    "seconds": 11.588,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7272,
+     "out": 1143
+    },
+    "cost": 0.051948
+   },
+   {
+    "label": "IMG_5632 row 1 right",
+    "model": "claude-opus-5-5",
+    "seconds": 14.617,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7272,
+     "out": 1492
+    },
+    "cost": 0.058928
+   },
+   {
+    "label": "IMG_5632 row 2 left",
+    "model": "claude-opus-5-5",
+    "seconds": 17.222,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7459,
+     "out": 1831
+    },
+    "cost": 0.066456
+   },
+   {
+    "label": "IMG_5632 row 2 right",
+    "model": "claude-opus-5-5",
+    "seconds": 17.282,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7459,
+     "out": 1870
+    },
+    "cost": 0.067236
+   },
+   {
+    "label": "IMG_5632 row 3 left",
+    "model": "claude-opus-5-5",
+    "seconds": 15.184,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7459,
+     "out": 1657
+    },
+    "cost": 0.062976
+   },
+   {
+    "label": "IMG_5632 row 3 right",
+    "model": "claude-opus-5-5",
+    "seconds": 17.437,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7459,
+     "out": 1910
+    },
+    "cost": 0.068036
+   },
+   {
+    "label": "IMG_5632 row 4 left",
+    "model": "claude-opus-5-5",
+    "seconds": 17.846,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7461,
+     "out": 1951
+    },
+    "cost": 0.068864
+   },
+   {
+    "label": "IMG_5632 row 4 right",
+    "model": "claude-opus-5-5",
+    "seconds": 21.497,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7461,
+     "out": 2384
+    },
+    "cost": 0.077524
+   }
+  ],
+  "IMG_5635": [
+   {
+    "label": "IMG_5635 layout",
+    "model": "claude-opus-5-5",
+    "seconds": 6.178,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6205,
+     "out": 265
+    },
+    "cost": 0.03012
+   },
+   {
+    "label": "IMG_5635 row 1",
+    "model": "claude-opus-5-5",
+    "seconds": 17.341,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 4482,
+     "out": 1879
+    },
+    "cost": 0.055508
+   },
+   {
+    "label": "IMG_5635 row 2",
+    "model": "claude-opus-5-5",
+    "seconds": 16.098,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6978,
+     "out": 1640
+    },
+    "cost": 0.060712
+   },
+   {
+    "label": "IMG_5635 row 3",
+    "model": "claude-opus-5-5",
+    "seconds": 14.367,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6610,
+     "out": 1563
+    },
+    "cost": 0.0577
+   },
+   {
+    "label": "IMG_5635 row 4",
+    "model": "claude-opus-5-5",
+    "seconds": 14.575,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6518,
+     "out": 1569
+    },
+    "cost": 0.057452
+   },
+   {
+    "label": "IMG_5635 row 5",
+    "model": "claude-opus-5-5",
+    "seconds": 16.617,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 5965,
+     "out": 1737
+    },
+    "cost": 0.0586
+   }
+  ],
+  "IMG_5634": [
+   {
+    "label": "IMG_5634 layout",
+    "model": "claude-opus-5-5",
+    "seconds": 7.154,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6205,
+     "out": 265
+    },
+    "cost": 0.03012
+   },
+   {
+    "label": "IMG_5634 row 1 left",
+    "model": "claude-opus-5-5",
+    "seconds": 12.842,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7323,
+     "out": 1307
+    },
+    "cost": 0.055432
+   },
+   {
+    "label": "IMG_5634 row 1 right",
+    "model": "claude-opus-5-5",
+    "seconds": 16.081,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7323,
+     "out": 1676
+    },
+    "cost": 0.062812
+   },
+   {
+    "label": "IMG_5634 row 2 left",
+    "model": "claude-opus-5-5",
+    "seconds": 16.177,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6320,
+     "out": 1758
+    },
+    "cost": 0.06044
+   },
+   {
+    "label": "IMG_5634 row 2 right",
+    "model": "claude-opus-5-5",
+    "seconds": 19.492,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6320,
+     "out": 2091
+    },
+    "cost": 0.0671
+   },
+   {
+    "label": "IMG_5634 row 3 left",
+    "model": "claude-opus-5-5",
+    "seconds": 12.692,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6121,
+     "out": 1472
+    },
+    "cost": 0.053924
+   },
+   {
+    "label": "IMG_5634 row 3 right",
+    "model": "claude-opus-5-5",
+    "seconds": 20.518,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6121,
+     "out": 2200
+    },
+    "cost": 0.068484
+   },
+   {
+    "label": "IMG_5634 row 4 left",
+    "model": "claude-opus-5-5",
+    "seconds": 16.266,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6076,
+     "out": 1758
+    },
+    "cost": 0.059464
+   },
+   {
+    "label": "IMG_5634 row 4 right",
+    "model": "claude-opus-5-5",
+    "seconds": 15.942,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6076,
+     "out": 1728
+    },
+    "cost": 0.058864
+   },
+   {
+    "label": "IMG_5634 row 5 left",
+    "model": "claude-opus-5-5",
+    "seconds": 14.532,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6105,
+     "out": 1350
+    },
+    "cost": 0.05142
+   },
+   {
+    "label": "IMG_5634 row 5 right",
+    "model": "claude-opus-5-5",
+    "seconds": 16.973,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6105,
+     "out": 1581
+    },
+    "cost": 0.05604
+   }
+  ],
+  "IMG_5637": [
+   {
+    "label": "IMG_5637 layout",
+    "model": "claude-opus-5-5",
+    "seconds": 5.187,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6205,
+     "out": 142
+    },
+    "cost": 0.02766
+   },
+   {
+    "label": "IMG_5637 row 1 left",
+    "model": "claude-opus-5-5",
+    "seconds": 13.565,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7338,
+     "out": 1323
+    },
+    "cost": 0.055812
+   },
+   {
+    "label": "IMG_5637 row 1 right",
+    "model": "claude-opus-5-5",
+    "seconds": 15.135,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7338,
+     "out": 1509
+    },
+    "cost": 0.059532
+   },
+   {
+    "label": "IMG_5637 row 2 left",
+    "model": "claude-opus-5-5",
+    "seconds": 15.294,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7437,
+     "out": 1379
+    },
+    "cost": 0.057328
+   },
+   {
+    "label": "IMG_5637 row 2 right",
+    "model": "claude-opus-5-5",
+    "seconds": 10.735,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7437,
+     "out": 1129
+    },
+    "cost": 0.052328
+   },
+   {
+    "label": "IMG_5637 row 3 left",
+    "model": "claude-opus-5-5",
+    "seconds": 10.261,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6404,
+     "out": 1013
+    },
+    "cost": 0.045876
+   },
+   {
+    "label": "IMG_5637 row 3 right",
+    "model": "claude-opus-5-5",
+    "seconds": 12.939,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6404,
+     "out": 1260
+    },
+    "cost": 0.050816
+   }
+  ],
+  "IMG_5640": [
+   {
+    "label": "IMG_5640 layout",
+    "model": "claude-opus-5-5",
+    "seconds": 4.183,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6205,
+     "out": 182
+    },
+    "cost": 0.02846
+   },
+   {
+    "label": "IMG_5640 row 1",
+    "model": "claude-opus-5-5",
+    "seconds": 8.79,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 5000,
+     "out": 766
+    },
+    "cost": 0.03532
+   },
+   {
+    "label": "IMG_5640 row 2",
+    "model": "claude-opus-5-5",
+    "seconds": 13.956,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7410,
+     "out": 1401
+    },
+    "cost": 0.05766
+   },
+   {
+    "label": "IMG_5640 row 3",
+    "model": "claude-opus-5-5",
+    "seconds": 10.85,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7394,
+     "out": 1138
+    },
+    "cost": 0.052336
+   },
+   {
+    "label": "IMG_5640 row 4",
+    "model": "claude-opus-5-5",
+    "seconds": 5.553,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 5285,
+     "out": 442
+    },
+    "cost": 0.02998
+   }
+  ],
+  "IMG_5639": [
+   {
+    "label": "IMG_5639 layout",
+    "model": "claude-opus-5-5",
+    "seconds": 5.137,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6205,
+     "out": 187
+    },
+    "cost": 0.02856
+   },
+   {
+    "label": "IMG_5639 display",
+    "model": "claude-opus-5-5",
+    "seconds": 18.593,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 12046,
+     "out": 1895
+    },
+    "cost": 0.086084
+   }
+  ],
+  "IMG_5638": [
+   {
+    "label": "IMG_5638 layout",
+    "model": "claude-opus-5-5",
+    "seconds": 6.072,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6205,
+     "out": 239
+    },
+    "cost": 0.0296
+   },
+   {
+    "label": "IMG_5638 display",
+    "model": "claude-opus-5-5",
+    "seconds": 22.794,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 9654,
+     "out": 2627
+    },
+    "cost": 0.091156
+   }
+  ],
+  "IMG_5641": [
+   {
+    "label": "IMG_5641 layout",
+    "model": "claude-opus-5-5",
+    "seconds": 4.979,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6205,
+     "out": 225
+    },
+    "cost": 0.02932
+   },
+   {
+    "label": "IMG_5641 row 1 left",
+    "model": "claude-opus-5-5",
+    "seconds": 16.711,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7328,
+     "out": 1499
+    },
+    "cost": 0.059292
+   },
+   {
+    "label": "IMG_5641 row 1 right",
+    "model": "claude-opus-5-5",
+    "seconds": 12.076,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7328,
+     "out": 1049
+    },
+    "cost": 0.050292
+   },
+   {
+    "label": "IMG_5641 row 2 left",
+    "model": "claude-opus-5-5",
+    "seconds": 16.503,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7462,
+     "out": 1347
+    },
+    "cost": 0.056788
+   },
+   {
+    "label": "IMG_5641 row 2 right",
+    "model": "claude-opus-5-5",
+    "seconds": 21.708,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7462,
+     "out": 2193
+    },
+    "cost": 0.073708
+   },
+   {
+    "label": "IMG_5641 row 3 left",
+    "model": "claude-opus-5-5",
+    "seconds": 19.927,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7475,
+     "out": 2213
+    },
+    "cost": 0.07416
+   },
+   {
+    "label": "IMG_5641 row 3 right",
+    "model": "claude-opus-5-5",
+    "seconds": 18.183,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7475,
+     "out": 1976
+    },
+    "cost": 0.06942
+   },
+   {
+    "label": "IMG_5641 row 4 left",
+    "model": "claude-opus-5-5",
+    "seconds": 17.595,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6925,
+     "out": 1933
+    },
+    "cost": 0.06636
+   },
+   {
+    "label": "IMG_5641 row 4 right",
+    "model": "claude-opus-5-5",
+    "seconds": 14.962,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6925,
+     "out": 1538
+    },
+    "cost": 0.05846
+   }
+  ],
+  "IMG_5642": [
+   {
+    "label": "IMG_5642 layout",
+    "model": "claude-opus-5-5",
+    "seconds": 4.772,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6205,
+     "out": 225
+    },
+    "cost": 0.02932
+   },
+   {
+    "label": "IMG_5642 row 1 left",
+    "model": "claude-opus-5-5",
+    "seconds": 14.371,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7338,
+     "out": 1395
+    },
+    "cost": 0.057252
+   },
+   {
+    "label": "IMG_5642 row 1 right",
+    "model": "claude-opus-5-5",
+    "seconds": 10.09,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7338,
+     "out": 888
+    },
+    "cost": 0.047112
+   },
+   {
+    "label": "IMG_5642 row 2 left",
+    "model": "claude-opus-5-5",
+    "seconds": 15.689,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7461,
+     "out": 1669
+    },
+    "cost": 0.063224
+   },
+   {
+    "label": "IMG_5642 row 2 right",
+    "model": "claude-opus-5-5",
+    "seconds": 25.008,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7461,
+     "out": 2814
+    },
+    "cost": 0.086124
+   },
+   {
+    "label": "IMG_5642 row 3 left",
+    "model": "claude-opus-5-5",
+    "seconds": 18.603,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7426,
+     "out": 1917
+    },
+    "cost": 0.068044
+   },
+   {
+    "label": "IMG_5642 row 3 right",
+    "model": "claude-opus-5-5",
+    "seconds": 15.304,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7426,
+     "out": 1764
+    },
+    "cost": 0.064984
+   },
+   {
+    "label": "IMG_5642 row 4 left",
+    "model": "claude-opus-5-5",
+    "seconds": 12.584,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6925,
+     "out": 1276
+    },
+    "cost": 0.05322
+   },
+   {
+    "label": "IMG_5642 row 4 right",
+    "model": "claude-opus-5-5",
+    "seconds": 11.698,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6925,
+     "out": 1249
+    },
+    "cost": 0.05268
+   }
+  ],
+  "IMG_5643": [
+   {
+    "label": "IMG_5643 layout",
+    "model": "claude-opus-5-5",
+    "seconds": 4.918,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6205,
+     "out": 225
+    },
+    "cost": 0.02932
+   },
+   {
+    "label": "IMG_5643 row 1 left",
+    "model": "claude-opus-5-5",
+    "seconds": 17.979,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7359,
+     "out": 1603
+    },
+    "cost": 0.061496
+   },
+   {
+    "label": "IMG_5643 row 1 right",
+    "model": "claude-opus-5-5",
+    "seconds": 20.035,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7359,
+     "out": 2123
+    },
+    "cost": 0.071896
+   },
+   {
+    "label": "IMG_5643 row 2 left",
+    "model": "claude-opus-5-5",
+    "seconds": 23.211,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7189,
+     "out": 2404
+    },
+    "cost": 0.076836
+   },
+   {
+    "label": "IMG_5643 row 2 right",
+    "model": "claude-opus-5-5",
+    "seconds": 24.241,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7189,
+     "out": 2684
+    },
+    "cost": 0.082436
+   },
+   {
+    "label": "IMG_5643 row 3 left",
+    "model": "claude-opus-5-5",
+    "seconds": 28.072,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7277,
+     "out": 2868
+    },
+    "cost": 0.086468
+   },
+   {
+    "label": "IMG_5643 row 3 right",
+    "model": "claude-opus-5-5",
+    "seconds": 26.65,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7277,
+     "out": 2878
+    },
+    "cost": 0.086668
+   },
+   {
+    "label": "IMG_5643 row 4 left",
+    "model": "claude-opus-5-5",
+    "seconds": 15.246,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6677,
+     "out": 1645
+    },
+    "cost": 0.059608
+   },
+   {
+    "label": "IMG_5643 row 4 right",
+    "model": "claude-opus-5-5",
+    "seconds": 20.235,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6677,
+     "out": 2341
+    },
+    "cost": 0.073528
+   },
+   {
+    "label": "IMG_5643 row 5 left",
+    "model": "claude-opus-5-5",
+    "seconds": 17.135,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 4198,
+     "out": 2021
+    },
+    "cost": 0.057212
+   },
+   {
+    "label": "IMG_5643 row 5 right",
+    "model": "claude-opus-5-5",
+    "seconds": 8.671,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 4198,
+     "out": 920
+    },
+    "cost": 0.035192
+   }
+  ],
+  "IMG_5644": [
+   {
+    "label": "IMG_5644 layout",
+    "model": "claude-opus-5-5",
+    "seconds": 4.856,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6205,
+     "out": 265
+    },
+    "cost": 0.03012
+   },
+   {
+    "label": "IMG_5644 row 1 left",
+    "model": "claude-opus-5-5",
+    "seconds": 20.688,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7328,
+     "out": 2091
+    },
+    "cost": 0.071132
+   },
+   {
+    "label": "IMG_5644 row 1 right",
+    "model": "claude-opus-5-5",
+    "seconds": 15.791,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7328,
+     "out": 1366
+    },
+    "cost": 0.056632
+   },
+   {
+    "label": "IMG_5644 row 2 left",
+    "model": "claude-opus-5-5",
+    "seconds": 21.969,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7365,
+     "out": 2246
+    },
+    "cost": 0.07438
+   },
+   {
+    "label": "IMG_5644 row 2 right",
+    "model": "claude-opus-5-5",
+    "seconds": 16.734,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7365,
+     "out": 1840
+    },
+    "cost": 0.06626
+   },
+   {
+    "label": "IMG_5644 row 3 left",
+    "model": "claude-opus-5-5",
+    "seconds": 19.978,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7101,
+     "out": 1848
+    },
+    "cost": 0.065364
+   },
+   {
+    "label": "IMG_5644 row 3 right",
+    "model": "claude-opus-5-5",
+    "seconds": 21.855,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7101,
+     "out": 2331
+    },
+    "cost": 0.075024
+   },
+   {
+    "label": "IMG_5644 row 4 left",
+    "model": "claude-opus-5-5",
+    "seconds": 17.568,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6925,
+     "out": 2063
+    },
+    "cost": 0.06896
+   },
+   {
+    "label": "IMG_5644 row 4 right",
+    "model": "claude-opus-5-5",
+    "seconds": 18.627,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 6925,
+     "out": 2270
+    },
+    "cost": 0.0731
+   },
+   {
+    "label": "IMG_5644 row 5 left",
+    "model": "claude-opus-5-5",
+    "seconds": 18.206,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7101,
+     "out": 1875
+    },
+    "cost": 0.065904
+   },
+   {
+    "label": "IMG_5644 row 5 right",
+    "model": "claude-opus-5-5",
+    "seconds": 21.458,
+    "error": null,
+    "stop_reason": "end_turn",
+    "usage": {
+     "in": 7101,
+     "out": 2462
+    },
+    "cost": 0.077644
+   }
+  ]
+ }
+}

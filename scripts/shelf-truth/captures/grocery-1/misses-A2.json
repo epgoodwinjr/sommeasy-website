@@ -1,0 +1,94 @@
+{
+ "setup": "A2",
+ "keyFile": "key-corrected.json",
+ "bySize": {
+  "2576px": {
+   "right": 102,
+   "tag not in the photo": 26,
+   "tag too small to read": 3,
+   "not read": 34,
+   "paired with wrong wine": 18,
+   "left blank": 4,
+   "misread": 0
+  },
+  "1280px": {
+   "right": 20,
+   "tag not in the photo": 27,
+   "tag too small to read": 0,
+   "not read": 20,
+   "paired with wrong wine": 4,
+   "left blank": 7,
+   "misread": 2
+  },
+  "1024px": {
+   "right": 0,
+   "tag not in the photo": 42,
+   "tag too small to read": 0,
+   "not read": 1,
+   "paired with wrong wine": 0,
+   "left blank": 0,
+   "misread": 0
+  }
+ },
+ "all": {
+  "right": 122,
+  "tag not in the photo": 95,
+  "tag too small to read": 3,
+  "not read": 55,
+  "paired with wrong wine": 22,
+  "left blank": 11,
+  "misread": 2
+ },
+ "examples": {
+  "right": [],
+  "tag not in the photo": [
+   "IMG_5608: Domaine de la Rémejeanne Les Terrasses Côtes du Rhône — read \"Domaine Réméjeanne Côtes du Rhône\" no price",
+   "IMG_5608: Produttori del Barbaresco",
+   "IMG_5608: Château Mont-Redon Châteauneuf-du-Pape 2022 — read \"Château Mont-Redon Châteauneuf-du-Pape\" $25.99",
+   "IMG_5608: Borgo Scopeto (partial label)",
+   "IMG_5607: Unidentified wine (partial bottle at left edge)",
+   "IMG_5607: Unidentified Burgundy (label partly reads 'Chablis ... Champréal'?)",
+   "IMG_5607: Unknown wine (tag only)",
+   "IMG_5607: Unidentified white (label ends '...Village')"
+  ],
+  "tag too small to read": [
+   "IMG_5608: Poggio... Sangiovese",
+   "IMG_5611: Elizabeth Spencer Cabernet Sauvignon Napa",
+   "IMG_5612: Ferrari-Carano Chardonnay 2023 — read \"Ferrari-Carano Chardonnay 2023\" no price"
+  ],
+  "not read": [
+   "IMG_5608: Catherine & Pierre Breton Trinch! Bourgueil $39.99",
+   "IMG_5608: Montepulciano d'Abruzzo (tag wording, unclear) $11.99",
+   "IMG_5608: Laroche Domaine de la Chevalière Pinot Noir $16.49",
+   "IMG_5608: Mary Taylor Beaujolais-Villages $18.99",
+   "IMG_5608: Château Saint-Sulpice Bordeaux 2023 $19.99",
+   "IMG_5608: E. Guigal Côtes du Rhône 2022 $22.99",
+   "IMG_5608: Fresh & Wild Cinsault $15.99",
+   "IMG_5608: Da Vinci Chianti $14.99"
+  ],
+  "paired with wrong wine": [
+   "IMG_5608: La Lastra Vernaccia di San Gimignano 2022 $24.99 — read \"Vernaccia di San Gimignano La Lastra\" $11.99",
+   "IMG_5608: Château Saint Julian Bordeaux Supérieur 2020 $19.99 — read \"Château Lalandre Saint-Julien\" $39.99",
+   "IMG_5607: Bouchard Aîné & Fils Mâcon-Villages 2023 $22.99 — read \"Mâcon Blanc\" $10.99",
+   "IMG_5611: SIMI Cabernet Sauvignon $19.99 — read \"Simi Cabernet Sauvignon\" $24.99",
+   "IMG_5611: Francis Coppola Diamond Collection Claret $23.99 — read \"Francis Ford Coppola\" $22.99",
+   "IMG_5611: Murphy-Goode Cabernet Sauvignon California $11.99 — read \"Murphy-Goode Cabernet Sauvignon\" $14.99",
+   "IMG_5611: Line 39 Cabernet Sauvignon California $14.99 — read \"Line 39 Cabernet Sauvignon\" $9.99",
+   "IMG_5611: Alias Cabernet Sauvignon 2023 $9.99 — read \"Alias Cabernet Sauvignon\" $8.99"
+  ],
+  "left blank": [
+   "IMG_5608: Umberto Cesari Sangiovese Riserva $25.99 — read \"Umberto Cesari Sangiovese Riserva\" no price",
+   "IMG_5611: Concha y Toro Casillero del Diablo Reserva Cabernet Sauvignon $8.99 — read \"Casillero del Diablo Cabernet Sauvignon\" no price",
+   "IMG_5611: Emiliana Natura Cabernet Sauvignon $11.99 — read \"Natura Cabernet Sauvignon\" no price",
+   "IMG_5612: LOLA Pinot Noir $20.49 — read \"Lola Pinot Noir\" no price",
+   "IMG_5615: Decoy (Merlot?) $15.99 — read \"Decoy\" no price",
+   "IMG_5618: Lunetta Prosecco $19.99 — read \"Lunetta Prosecco\" no price",
+   "IMG_5618: A. Margaine Champagne $54.99 — read \"A. Margaine Champagne\" no price",
+   "IMG_5618: Mumm Napa Brut Prestige $22.99 — read \"Mumm Napa Brut Prestige\" no price"
+  ],
+  "misread": [
+   "IMG_5615: Seghesio Zinfandel $27.99 — read \"Zinfandel\" $34.95",
+   "IMG_5615: The Velvet Devil $11.29 — read \"Velvet Devil\" $11.25"
+  ]
+ }
+}

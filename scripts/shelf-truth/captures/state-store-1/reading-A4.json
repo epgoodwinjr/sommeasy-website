@@ -1,0 +1,4642 @@
+{
+ "setup": "A4",
+ "photos": {
+  "IMG_5628": {
+   "page_kind": "shelf",
+   "wines": [
+    {
+     "name": "Conde Valdemar Reserva 2018",
+     "producer": "Conde Valdemar",
+     "vintage": "2018",
+     "item_code": "100049989",
+     "price": 19.99,
+     "was_price": null,
+     "quoted_price": 30,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Tempranillo, Graciano, Garnacha, Maturana",
+     "region": "Rioja",
+     "country": "Spain"
+    },
+    {
+     "name": "Hermanos Hernáiz El Jardín de La Emperatriz Tinto 2021",
+     "producer": "Hermanos Hernáiz",
+     "vintage": "2021",
+     "item_code": "100053332",
+     "price": 13.99,
+     "was_price": null,
+     "quoted_price": 27,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Tempranillo",
+     "region": "Rioja",
+     "country": "Spain"
+    },
+    {
+     "name": "Pepe Mendoza La Viña de Maderas 2022",
+     "producer": "Pepe Mendoza",
+     "vintage": "2022",
+     "item_code": "100053313",
+     "price": null,
+     "was_price": null,
+     "quoted_price": 33,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Giró, Monastrell",
+     "region": "Alicante",
+     "country": "Spain"
+    },
+    {
+     "name": "Conde da Vidigueira Reserva",
+     "producer": "Adega Cooperativa Vidigueira",
+     "vintage": null,
+     "item_code": null,
+     "price": null,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Trincadeira, Syrah, Touriga Nacional",
+     "region": "Alentejo",
+     "country": "Portugal"
+    }
+   ],
+   "seconds": 10.923,
+   "usage": {
+    "in": 7325,
+    "out": 1141
+   },
+   "cost": 0.02606,
+   "model": "claude-sonnet-5-6",
+   "error": null,
+   "images": [
+    {
+     "w": 1659,
+     "h": 2212,
+     "tokens": 4740
+    }
+   ]
+  },
+  "IMG_5629": {
+   "page_kind": "shelf",
+   "wines": [
+    {
+     "name": "Mirafiore Barolo 2022",
+     "producer": "Mirafiore",
+     "vintage": "2022",
+     "item_code": null,
+     "price": 32.99,
+     "was_price": null,
+     "quoted_price": 59.99,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Nebbiolo",
+     "region": "Barolo, Piedmont",
+     "country": "Italy"
+    },
+    {
+     "name": "Cascina Chicco Barolo Rocche di Castelletto 2021",
+     "producer": "Cascina Chicco",
+     "vintage": "2021",
+     "item_code": "100067108",
+     "price": 39.99,
+     "was_price": null,
+     "quoted_price": 79,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Nebbiolo",
+     "region": "Barolo, Piedmont",
+     "country": "Italy"
+    }
+   ],
+   "seconds": 5.467,
+   "usage": {
+    "in": 7325,
+    "out": 342
+   },
+   "cost": 0.01807,
+   "model": "claude-sonnet-5-6",
+   "error": null,
+   "images": [
+    {
+     "w": 1659,
+     "h": 2212,
+     "tokens": 4740
+    }
+   ]
+  },
+  "IMG_5630": {
+   "page_kind": "shelf",
+   "wines": [
+    {
+     "name": "Ruinart Rosé",
+     "producer": "Ruinart",
+     "vintage": null,
+     "item_code": null,
+     "price": null,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "sparkling",
+     "variety": null,
+     "region": "Champagne",
+     "country": "France"
+    },
+    {
+     "name": "Vilmart & Cie Grand Cellier Champagne Premier Cru",
+     "producer": "Vilmart & Cie",
+     "vintage": null,
+     "item_code": "000084580",
+     "price": 87.99,
+     "was_price": 92.99,
+     "quoted_price": null,
+     "unit_price": 3.47,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      },
+      {
+       "text": "Sale",
+       "kind": "sale"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "sparkling",
+     "variety": "Chardonnay, Pinot Noir",
+     "region": "Champagne",
+     "country": "France"
+    },
+    {
+     "name": "Laurent-Perrier Cuvée Rosé Brut",
+     "producer": "Laurent-Perrier",
+     "vintage": null,
+     "item_code": "000031244",
+     "price": 94.99,
+     "was_price": 99.99,
+     "quoted_price": null,
+     "unit_price": 3.75,
+     "labels": [
+      {
+       "text": "Sale",
+       "kind": "sale"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "sparkling",
+     "variety": null,
+     "region": "Champagne",
+     "country": "France"
+    },
+    {
+     "name": "H. Billiot Fils Millésime Ambonnay Grand Cru 2018",
+     "producer": "H. Billiot Fils",
+     "vintage": "2018",
+     "item_code": null,
+     "price": 94.99,
+     "was_price": 99.99,
+     "quoted_price": null,
+     "unit_price": 3.75,
+     "labels": [
+      {
+       "text": "Sale",
+       "kind": "sale"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "sparkling",
+     "variety": null,
+     "region": "Champagne",
+     "country": "France"
+    },
+    {
+     "name": "Lancelot-Courtois Brut Blanc de Blancs à Cramant Grand Cru",
+     "producer": "Lancelot-Courtois",
+     "vintage": null,
+     "item_code": null,
+     "price": null,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "sparkling",
+     "variety": "Chardonnay",
+     "region": "Champagne",
+     "country": "France"
+    },
+    {
+     "name": "A. Margaine Le Brut Premier Cru",
+     "producer": "A. Margaine",
+     "vintage": null,
+     "item_code": null,
+     "price": null,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "sparkling",
+     "variety": null,
+     "region": "Champagne",
+     "country": "France"
+    }
+   ],
+   "seconds": 11.275,
+   "usage": {
+    "in": 7325,
+    "out": 1477
+   },
+   "cost": 0.02942,
+   "model": "claude-sonnet-5-6",
+   "error": null,
+   "images": [
+    {
+     "w": 1659,
+     "h": 2212,
+     "tokens": 4740
+    }
+   ]
+  },
+  "IMG_5631": {
+   "page_kind": "shelf",
+   "wines": [
+    {
+     "name": "GD Vajra Albe Barolo 2022",
+     "producer": "G.D. Vajra",
+     "vintage": "2022",
+     "item_code": "100066212",
+     "price": 42.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": 1.7,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Barolo",
+     "country": "Italy"
+    },
+    {
+     "name": "Cantina Andriano Pinot Noir",
+     "producer": "Cantina Andriano",
+     "vintage": null,
+     "item_code": "100069071",
+     "price": 24.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": 0.99,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Pinot Noir",
+     "region": "Alto Adige",
+     "country": null
+    }
+   ],
+   "seconds": 5.211,
+   "usage": {
+    "in": 7325,
+    "out": 500
+   },
+   "cost": 0.01965,
+   "model": "claude-sonnet-5-6",
+   "error": null,
+   "images": [
+    {
+     "w": 1659,
+     "h": 2212,
+     "tokens": 4740
+    }
+   ]
+  },
+  "IMG_5632": {
+   "page_kind": "shelf",
+   "wines": [
+    {
+     "name": "Mastroberardino Falanghina del Sannio 2024",
+     "producer": "Mastroberardino",
+     "vintage": "2024",
+     "item_code": "100067150",
+     "price": 19.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Falanghina",
+     "region": "Campania",
+     "country": "Italy"
+    },
+    {
+     "name": "Domenico Clerico Barolo del Comune di Monforte d'Alba 2021",
+     "producer": "Domenico Clerico",
+     "vintage": "2021",
+     "item_code": null,
+     "price": 54.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Barolo",
+     "country": null
+    },
+    {
+     "name": "Bruno Rocca Barbaresco Currà 2022",
+     "producer": "Bruno Rocca",
+     "vintage": "2022",
+     "item_code": null,
+     "price": 74.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Barbaresco",
+     "country": "Italy"
+    },
+    {
+     "name": "Bruno Rocca Barbaresco Rabajà 2022",
+     "producer": "Bruno Rocca",
+     "vintage": "2022",
+     "item_code": null,
+     "price": 74.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Barbaresco",
+     "country": "Italy"
+    },
+    {
+     "name": "Masi Riserva Costasera Amarone Classico 2019",
+     "producer": "Masi",
+     "vintage": "2019",
+     "item_code": null,
+     "price": 99.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Amarone della Valpolicella Classico",
+     "country": null
+    },
+    {
+     "name": "Borgo Paglianetto Petrara Verdicchio di Matelica",
+     "producer": "Borgo Paglianetto",
+     "vintage": null,
+     "item_code": null,
+     "price": null,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Verdicchio",
+     "region": "Verdicchio di Matelica",
+     "country": null
+    },
+    {
+     "name": "La Spinetta Ca' di Pian Barbera d'Asti Superiore 2023",
+     "producer": "La Spinetta",
+     "vintage": "2023",
+     "item_code": null,
+     "price": null,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Barbera",
+     "region": "Barbera d'Asti",
+     "country": null
+    },
+    {
+     "name": "Paolo Conterno Riva del Bric Barolo 2018",
+     "producer": "Paolo Conterno",
+     "vintage": "2018",
+     "item_code": "100069712",
+     "price": 39.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Barolo",
+     "country": "Italy"
+    },
+    {
+     "name": "G.D. Vajra Albe Barolo 2022",
+     "producer": "G.D. Vajra",
+     "vintage": "2022",
+     "item_code": "100066212",
+     "price": 42.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Barolo",
+     "country": "Italy"
+    },
+    {
+     "name": "Cantina Andriano Pinot Noir Alto Adige 2024",
+     "producer": "Cantina Andriano",
+     "vintage": "2024",
+     "item_code": "100069071",
+     "price": 24.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Pinot Noir",
+     "region": "Alto Adige",
+     "country": "Italy"
+    },
+    {
+     "name": "Cantina Terlan Cuvée Terlaner 2024",
+     "producer": "Cantina Terlan",
+     "vintage": "2024",
+     "item_code": null,
+     "price": 24.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": null,
+     "region": null,
+     "country": null
+    },
+    {
+     "name": "Marziano Abbona San Luigi Dogliani 2025",
+     "producer": "Marziano Abbona",
+     "vintage": "2025",
+     "item_code": null,
+     "price": null,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Dogliani",
+     "country": null
+    },
+    {
+     "name": "G.D. Vajra Dolcetto d'Alba 2025",
+     "producer": "G.D. Vajra",
+     "vintage": "2025",
+     "item_code": "100066218",
+     "price": 19.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Dolcetto",
+     "region": "Dolcetto d'Alba",
+     "country": "Italy"
+    },
+    {
+     "name": "G.D. Vajra Barbera d'Alba 2025",
+     "producer": "G.D. Vajra",
+     "vintage": "2025",
+     "item_code": "100066226",
+     "price": 24.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": 0.99,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Barbera",
+     "region": "Barbera d'Alba",
+     "country": "Italy"
+    },
+    {
+     "name": "G.D. Vajra Langhe Nebbiolo 2025",
+     "producer": "G.D. Vajra",
+     "vintage": "2025",
+     "item_code": "100066214",
+     "price": 24.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": 0.99,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Nebbiolo",
+     "region": "Langhe",
+     "country": "Italy"
+    },
+    {
+     "name": "Allegrini Palazzo della Torre 2023",
+     "producer": "Allegrini",
+     "vintage": "2023",
+     "item_code": null,
+     "price": 17.99,
+     "was_price": 19.99,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      },
+      {
+       "text": "Sale",
+       "kind": "sale"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Verona",
+     "country": "Italy"
+    },
+    {
+     "name": "Antichi Giochi Voület",
+     "producer": null,
+     "vintage": null,
+     "item_code": "000083434",
+     "price": 13.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": 0.55,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Piemonte",
+     "country": null
+    },
+    {
+     "name": "Michele Chiarlo Le Orme Barbera d'Asti",
+     "producer": "Michele Chiarlo",
+     "vintage": null,
+     "item_code": "100031001",
+     "price": 17.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": 0.71,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Barbera",
+     "region": "Barbera d'Asti",
+     "country": null
+    },
+    {
+     "name": "Picco Maccario Lavignone Barbera d'Asti 2024",
+     "producer": "Picco Maccario",
+     "vintage": "2024",
+     "item_code": null,
+     "price": 14.99,
+     "was_price": 16.99,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      },
+      {
+       "text": "Sale",
+       "kind": "sale"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Barbera",
+     "region": "Barbera d'Asti",
+     "country": "Italy"
+    },
+    {
+     "name": "Villa Sparina Piemonte Barbera 2024",
+     "producer": "Villa Sparina",
+     "vintage": "2024",
+     "item_code": "100066381",
+     "price": 16.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": 0.67,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Barbera",
+     "region": "Piemonte",
+     "country": "Italy"
+    },
+    {
+     "name": "Malvirà San Michele Barbera d'Alba Superiore 2020",
+     "producer": "Malvirà",
+     "vintage": "2020",
+     "item_code": "100069959",
+     "price": 19.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": 0.79,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Barbera",
+     "region": "Barbera d'Alba",
+     "country": null
+    },
+    {
+     "name": "Massimo Rivetti Avene Langhe Nebbiolo 2024",
+     "producer": "Massimo Rivetti",
+     "vintage": "2024",
+     "item_code": null,
+     "price": 17.99,
+     "was_price": 19.99,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Sale",
+       "kind": "sale"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Nebbiolo",
+     "region": "Langhe",
+     "country": null
+    }
+   ],
+   "seconds": 28.751,
+   "usage": {
+    "in": 7325,
+    "out": 4643
+   },
+   "cost": 0.06108,
+   "model": "claude-sonnet-5-6",
+   "error": null,
+   "images": [
+    {
+     "w": 1659,
+     "h": 2212,
+     "tokens": 4740
+    }
+   ]
+  },
+  "IMG_5634": {
+   "page_kind": "shelf",
+   "wines": [
+    {
+     "name": "Mirafiore Barolo",
+     "producer": "Casa E. di Mirafiore",
+     "vintage": "2020",
+     "item_code": null,
+     "price": 32.99,
+     "was_price": null,
+     "quoted_price": 59.99,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Barolo, Piedmont",
+     "country": "Italy"
+    },
+    {
+     "name": "Cascina Chicco Barolo Rocche di Castelletto 2021",
+     "producer": "Cascina Chicco",
+     "vintage": "2021",
+     "item_code": null,
+     "price": 39.99,
+     "was_price": null,
+     "quoted_price": 79,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Barolo, Piedmont",
+     "country": "Italy"
+    },
+    {
+     "name": "Calculated Risk Barrel Selection Cabernet Sauvignon",
+     "producer": "Calculated Risk",
+     "vintage": "2023",
+     "item_code": null,
+     "price": 39.99,
+     "was_price": null,
+     "quoted_price": 79,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Cabernet Sauvignon",
+     "region": "Napa Valley",
+     "country": "United States"
+    },
+    {
+     "name": "Domaine de Cristia Cuvée Renaissance Rouge Châteauneuf-du-Pape",
+     "producer": "Domaine de Cristia",
+     "vintage": "2022",
+     "item_code": null,
+     "price": 84.99,
+     "was_price": 89.99,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      },
+      {
+       "text": "Sale",
+       "kind": "sale"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Châteauneuf-du-Pape",
+     "country": "France"
+    },
+    {
+     "name": "Girard Chardonnay",
+     "producer": "Girard",
+     "vintage": null,
+     "item_code": null,
+     "price": 21.99,
+     "was_price": null,
+     "quoted_price": 35,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Chardonnay",
+     "region": "Carneros",
+     "country": "United States"
+    },
+    {
+     "name": "B.R. Cohn Cabernet Sauvignon Olive Hill Estate Vineyards",
+     "producer": "B.R. Cohn",
+     "vintage": "2021",
+     "item_code": null,
+     "price": 29.99,
+     "was_price": null,
+     "quoted_price": 85,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Cabernet Sauvignon",
+     "region": "Sonoma Valley",
+     "country": "United States"
+    },
+    {
+     "name": "Arnoux & Fils Vieux Clocher Symphonie des Galets Châteauneuf-du-Pape",
+     "producer": "Arnoux & Fils",
+     "vintage": "2022",
+     "item_code": null,
+     "price": 29.99,
+     "was_price": null,
+     "quoted_price": 50,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Châteauneuf-du-Pape",
+     "country": "France"
+    },
+    {
+     "name": "Domaine de Panisse Le Mas Châteauneuf-du-Pape Rouge",
+     "producer": "Domaine de Panisse",
+     "vintage": "2022",
+     "item_code": null,
+     "price": 51.99,
+     "was_price": 56.99,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      },
+      {
+       "text": "Sale",
+       "kind": "sale"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Châteauneuf-du-Pape",
+     "country": "France"
+    },
+    {
+     "name": "Conde Valdemar Reserva",
+     "producer": "Conde Valdemar",
+     "vintage": null,
+     "item_code": null,
+     "price": 19.99,
+     "was_price": null,
+     "quoted_price": 30,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Rioja",
+     "country": "Spain"
+    },
+    {
+     "name": "Stonehedge Grand Reserve Cabernet Sauvignon",
+     "producer": "Stonehedge",
+     "vintage": "2022",
+     "item_code": null,
+     "price": 19.99,
+     "was_price": null,
+     "quoted_price": 40,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Cabernet Sauvignon",
+     "region": "Napa Valley",
+     "country": "United States"
+    },
+    {
+     "name": "Educated Guess Reserve Chardonnay",
+     "producer": "Educated Guess",
+     "vintage": "2023",
+     "item_code": null,
+     "price": 21.99,
+     "was_price": null,
+     "quoted_price": 40,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Chardonnay",
+     "region": "Napa Valley",
+     "country": "United States"
+    },
+    {
+     "name": "Domaine Durieu Lucile Avril Châteauneuf-du-Pape",
+     "producer": "Domaine Durieu",
+     "vintage": "2022",
+     "item_code": null,
+     "price": 39.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Châteauneuf-du-Pape",
+     "country": "France"
+    },
+    {
+     "name": "Ogier Châteauneuf-du-Pape",
+     "producer": "Ogier",
+     "vintage": null,
+     "item_code": null,
+     "price": null,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Châteauneuf-du-Pape",
+     "country": "France"
+    },
+    {
+     "name": "Clos Pegase Chardonnay Mitsuko's Vineyard",
+     "producer": "Clos Pegase",
+     "vintage": null,
+     "item_code": null,
+     "price": 13.99,
+     "was_price": null,
+     "quoted_price": 35,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Chardonnay",
+     "region": "Carneros",
+     "country": "United States"
+    },
+    {
+     "name": "Bodegas Balbas Ardal Roble",
+     "producer": "Bodegas Balbas",
+     "vintage": "2023",
+     "item_code": null,
+     "price": 12.99,
+     "was_price": 14.99,
+     "quoted_price": 24,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      },
+      {
+       "text": "Sale",
+       "kind": "sale"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Ribera del Duero",
+     "country": "Spain"
+    },
+    {
+     "name": "Château Haut-Maurac Cru Bourgeois",
+     "producer": "Château Haut-Maurac",
+     "vintage": "2022",
+     "item_code": null,
+     "price": 14.99,
+     "was_price": null,
+     "quoted_price": 30,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Médoc",
+     "country": "France"
+    },
+    {
+     "name": "Domaine des Grands Bois Le Viognier",
+     "producer": "Domaine des Grands Bois",
+     "vintage": null,
+     "item_code": null,
+     "price": 19.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Viognier",
+     "region": null,
+     "country": "France"
+    },
+    {
+     "name": "Finca del Marquesado Tempranillo",
+     "producer": "Finca del Marquesado",
+     "vintage": null,
+     "item_code": null,
+     "price": 11.99,
+     "was_price": null,
+     "quoted_price": 23,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Tempranillo",
+     "region": "Rioja",
+     "country": "Spain"
+    },
+    {
+     "name": "Guadianeja Tempranillo Paraje Alto Hungaro",
+     "producer": "Guadianeja",
+     "vintage": null,
+     "item_code": null,
+     "price": 13.99,
+     "was_price": null,
+     "quoted_price": 19,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Tempranillo",
+     "region": "Castilla La Mancha",
+     "country": "Spain"
+    },
+    {
+     "name": "Hermanos Hernáiz El Jardín de la Emperatriz Tinto 2021",
+     "producer": "Hermanos Hernáiz",
+     "vintage": "2021",
+     "item_code": null,
+     "price": 13.99,
+     "was_price": null,
+     "quoted_price": 27,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Rioja",
+     "country": "Spain"
+    },
+    {
+     "name": "Yves Cheron Les Dentelles Côtes du Rhône",
+     "producer": "Yves Cheron",
+     "vintage": null,
+     "item_code": null,
+     "price": 14.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Côtes du Rhône",
+     "country": "France"
+    },
+    {
+     "name": "Cristia Côtes du Rhône",
+     "producer": "Cristia",
+     "vintage": null,
+     "item_code": null,
+     "price": null,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Côtes du Rhône",
+     "country": "France"
+    }
+   ],
+   "seconds": 30.71,
+   "usage": {
+    "in": 7325,
+    "out": 4925
+   },
+   "cost": 0.0639,
+   "model": "claude-sonnet-5-6",
+   "error": null,
+   "images": [
+    {
+     "w": 1659,
+     "h": 2212,
+     "tokens": 4740
+    }
+   ]
+  },
+  "IMG_5635": {
+   "page_kind": "shelf",
+   "wines": [
+    {
+     "name": "Beringer Quantum Red Wine 2020",
+     "producer": "Beringer",
+     "vintage": "2020",
+     "item_code": null,
+     "price": 29.99,
+     "was_price": null,
+     "quoted_price": 64.99,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Napa Valley",
+     "country": null
+    },
+    {
+     "name": "Addendum by Fess Parker Cabernet Sauvignon 2021",
+     "producer": "Fess Parker",
+     "vintage": "2021",
+     "item_code": null,
+     "price": 59.99,
+     "was_price": null,
+     "quoted_price": 99,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Cabernet Sauvignon",
+     "region": "Napa Valley",
+     "country": null
+    },
+    {
+     "name": "Hewitt Vineyard Cabernet Sauvignon 2018",
+     "producer": "Hewitt Vineyard",
+     "vintage": "2018",
+     "item_code": null,
+     "price": 79.99,
+     "was_price": null,
+     "quoted_price": 150,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Cabernet Sauvignon",
+     "region": "Rutherford",
+     "country": null
+    },
+    {
+     "name": "Paraduxx Proprietary Red Blend 2022",
+     "producer": "Paraduxx",
+     "vintage": "2022",
+     "item_code": null,
+     "price": 21.99,
+     "was_price": null,
+     "quoted_price": 56,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Red blend",
+     "region": "Napa Valley",
+     "country": null
+    },
+    {
+     "name": "Girard Petite Sirah 2022",
+     "producer": "Girard",
+     "vintage": "2022",
+     "item_code": null,
+     "price": 22.99,
+     "was_price": null,
+     "quoted_price": 40,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Petite Sirah",
+     "region": "Napa Valley",
+     "country": null
+    },
+    {
+     "name": "Pierre Amadieu Romane Machotte Gigondas 2023",
+     "producer": "Pierre Amadieu",
+     "vintage": "2023",
+     "item_code": null,
+     "price": 25.99,
+     "was_price": null,
+     "quoted_price": 38,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Gigondas",
+     "country": "France"
+    },
+    {
+     "name": "Château Courac Blanc Laudun 2023",
+     "producer": "Château Courac",
+     "vintage": "2023",
+     "item_code": null,
+     "price": 14.99,
+     "was_price": null,
+     "quoted_price": 25,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": null,
+     "region": "Côtes du Rhône Villages",
+     "country": "France"
+    },
+    {
+     "name": "Havens Black & Blue Red Blend 2022",
+     "producer": "Havens",
+     "vintage": "2022",
+     "item_code": null,
+     "price": 19.99,
+     "was_price": null,
+     "quoted_price": 90,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": "1.5L",
+     "section": null,
+     "color": "red",
+     "variety": "Red blend",
+     "region": "California",
+     "country": null
+    },
+    {
+     "name": "Stuhlmuller Vineyards Estate Chardonnay 2023",
+     "producer": "Stuhlmuller Vineyards",
+     "vintage": "2023",
+     "item_code": null,
+     "price": 19.99,
+     "was_price": null,
+     "quoted_price": 35,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Chardonnay",
+     "region": "Alexander Valley",
+     "country": null
+    },
+    {
+     "name": "Byron & Harold Rose & Thorns Shiraz 2022",
+     "producer": "Byron & Harold",
+     "vintage": "2022",
+     "item_code": null,
+     "price": 13.99,
+     "was_price": null,
+     "quoted_price": 30,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Shiraz",
+     "region": "Great Southern",
+     "country": "Australia"
+    },
+    {
+     "name": "Palacio de Otoño Reserva 2021",
+     "producer": "Palacio de Otoño",
+     "vintage": "2021",
+     "item_code": null,
+     "price": 14.99,
+     "was_price": null,
+     "quoted_price": 30,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Tempranillo",
+     "region": "Rioja",
+     "country": "Spain"
+    },
+    {
+     "name": "Pepe Mendoza Casa Agrícola La Viña de Madaras 2022",
+     "producer": "Pepe Mendoza Casa Agrícola",
+     "vintage": "2022",
+     "item_code": null,
+     "price": 14.99,
+     "was_price": null,
+     "quoted_price": 33,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Alicante",
+     "country": "Spain"
+    },
+    {
+     "name": "B.R. Cohn Cabernet Sauvignon 2022",
+     "producer": "B.R. Cohn",
+     "vintage": "2022",
+     "item_code": null,
+     "price": 12.99,
+     "was_price": null,
+     "quoted_price": 28,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Cabernet Sauvignon",
+     "region": "North Coast",
+     "country": null
+    },
+    {
+     "name": "Havens Black & Blue Red Blend Napa Valley 2022",
+     "producer": "Havens",
+     "vintage": "2022",
+     "item_code": null,
+     "price": 13.99,
+     "was_price": null,
+     "quoted_price": 45,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Red blend",
+     "region": "Napa Valley",
+     "country": null
+    },
+    {
+     "name": "Anne de Laweiss Collection Gewürztraminer 2022",
+     "producer": "Anne de Laweiss",
+     "vintage": "2022",
+     "item_code": null,
+     "price": 13.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Gewürztraminer",
+     "region": "Alsace",
+     "country": "France"
+    }
+   ],
+   "seconds": 20.67,
+   "usage": {
+    "in": 7325,
+    "out": 3246
+   },
+   "cost": 0.04711,
+   "model": "claude-sonnet-5-6",
+   "error": null,
+   "images": [
+    {
+     "w": 1659,
+     "h": 2212,
+     "tokens": 4740
+    }
+   ]
+  },
+  "IMG_5636": {
+   "page_kind": "shelf",
+   "wines": [
+    {
+     "name": "Château Recougne Bordeaux Supérieur 2022",
+     "producer": "Château Recougne",
+     "vintage": "2022",
+     "item_code": null,
+     "price": null,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Bordeaux Supérieur",
+     "country": "France"
+    },
+    {
+     "name": "Château Saint-Sulpice Bordeaux 2023",
+     "producer": "Château Saint-Sulpice",
+     "vintage": "2023",
+     "item_code": null,
+     "price": 17.99,
+     "was_price": 19.99,
+     "quoted_price": null,
+     "unit_price": 0.71,
+     "labels": [
+      {
+       "text": "Sale",
+       "kind": "sale"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Merlot-Cabernet-Malbec",
+     "region": "Bordeaux",
+     "country": "France"
+    },
+    {
+     "name": "Château Greysac Médoc Cru Bourgeois Supérieur 2018",
+     "producer": "Château Greysac",
+     "vintage": "2018",
+     "item_code": null,
+     "price": 28.99,
+     "was_price": 31.99,
+     "quoted_price": null,
+     "unit_price": 1.14,
+     "labels": [
+      {
+       "text": "Sale",
+       "kind": "sale"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Médoc",
+     "country": "France"
+    },
+    {
+     "name": "Château Mont-Redon Châteauneuf-du-Pape 2022",
+     "producer": "Château Mont-Redon",
+     "vintage": "2022",
+     "item_code": null,
+     "price": 50.99,
+     "was_price": 54.99,
+     "quoted_price": null,
+     "unit_price": 2.01,
+     "labels": [
+      {
+       "text": "Sale",
+       "kind": "sale"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Châteauneuf-du-Pape",
+     "country": "France"
+    },
+    {
+     "name": "Trimbach Riesling Alsace 2022",
+     "producer": "Trimbach",
+     "vintage": "2022",
+     "item_code": null,
+     "price": 29.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Riesling",
+     "region": "Alsace",
+     "country": "France"
+    },
+    {
+     "name": "Louis Jadot Mâcon-Villages Chardonnay 2025",
+     "producer": "Louis Jadot",
+     "vintage": "2025",
+     "item_code": null,
+     "price": null,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Chardonnay",
+     "region": "Mâcon-Villages",
+     "country": "France"
+    },
+    {
+     "name": "Louis Jadot Chardonnay Bourgogne 2025",
+     "producer": "Louis Jadot",
+     "vintage": "2025",
+     "item_code": null,
+     "price": null,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": 0.9,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Chardonnay",
+     "region": "Bourgogne",
+     "country": "France"
+    },
+    {
+     "name": "Louis Jadot Pouilly-Fuissé 2024",
+     "producer": "Louis Jadot",
+     "vintage": "2024",
+     "item_code": null,
+     "price": 37.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": 1.5,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": null,
+     "region": "Pouilly-Fuissé",
+     "country": "France"
+    }
+   ],
+   "seconds": 16.072,
+   "usage": {
+    "in": 7325,
+    "out": 2409
+   },
+   "cost": 0.03874,
+   "model": "claude-sonnet-5-6",
+   "error": null,
+   "images": [
+    {
+     "w": 1659,
+     "h": 2212,
+     "tokens": 4740
+    }
+   ]
+  },
+  "IMG_5637": {
+   "page_kind": "shelf",
+   "wines": [
+    {
+     "name": "Black Elephant Vintners Two Dogs, a Peacock & a Horse Sauvignon Blanc 2025",
+     "producer": "Black Elephant Vintners",
+     "vintage": "2025",
+     "item_code": null,
+     "price": null,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Sauvignon Blanc",
+     "region": null,
+     "country": null
+    },
+    {
+     "name": "Black Elephant Three Men in a Tub with a Rubber Duck Red Wine Blend 2023",
+     "producer": "Black Elephant Vintners",
+     "vintage": "2023",
+     "item_code": null,
+     "price": 18.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": null,
+     "country": null
+    },
+    {
+     "name": "Mulderbosch Vineyards Faithful Hound 2023",
+     "producer": "Mulderbosch Vineyards",
+     "vintage": "2023",
+     "item_code": null,
+     "price": 18.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Stellenbosch",
+     "country": null
+    },
+    {
+     "name": "Hamilton Russell Vineyards Pinot Noir 2023",
+     "producer": "Hamilton Russell Vineyards",
+     "vintage": "2023",
+     "item_code": "100056647",
+     "price": 57.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": 2.29,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Pinot Noir",
+     "region": "Hemel-en-Aarde",
+     "country": "South Africa"
+    },
+    {
+     "name": "Greywacke",
+     "producer": "Greywacke",
+     "vintage": null,
+     "item_code": null,
+     "price": null,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": null,
+     "region": null,
+     "country": null
+    },
+    {
+     "name": "Her Shiraz Western Cape",
+     "producer": null,
+     "vintage": null,
+     "item_code": null,
+     "price": 17.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Shiraz",
+     "region": "Western Cape",
+     "country": null
+    },
+    {
+     "name": "David Finlayson The Pepper Pot 2023",
+     "producer": "David Finlayson",
+     "vintage": "2023",
+     "item_code": null,
+     "price": 14.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": 0.59,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": null,
+     "country": null
+    },
+    {
+     "name": "Mulderbosch Vineyards Sauvignon Blanc 2025",
+     "producer": "Mulderbosch Vineyards",
+     "vintage": "2025",
+     "item_code": "100069953",
+     "price": 14.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": 0.59,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Sauvignon Blanc",
+     "region": "Stellenbosch",
+     "country": null
+    },
+    {
+     "name": "Mulderbosch Vineyards Chenin Blanc 2025",
+     "producer": "Mulderbosch Vineyards",
+     "vintage": "2025",
+     "item_code": "100069941",
+     "price": 14.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": 0.59,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Chenin Blanc",
+     "region": "Stellenbosch",
+     "country": null
+    },
+    {
+     "name": "Barista Pinotage 2025",
+     "producer": "Barista",
+     "vintage": "2025",
+     "item_code": "000007510",
+     "price": 18.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Pinotage",
+     "region": null,
+     "country": "South Africa"
+    },
+    {
+     "name": "Farrington Sauvignon Blanc 2025",
+     "producer": "Farrington",
+     "vintage": "2025",
+     "item_code": null,
+     "price": null,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Sauvignon Blanc",
+     "region": null,
+     "country": "South Africa"
+    },
+    {
+     "name": "Painted Wolf",
+     "producer": "Painted Wolf",
+     "vintage": null,
+     "item_code": null,
+     "price": null,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": null,
+     "region": null,
+     "country": null
+    },
+    {
+     "name": "Black Pearl",
+     "producer": "Black Pearl",
+     "vintage": null,
+     "item_code": null,
+     "price": null,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": null,
+     "variety": null,
+     "region": null,
+     "country": null
+    },
+    {
+     "name": "The Beachhouse Sauvignon Blanc 2025",
+     "producer": "The Beachhouse",
+     "vintage": "2025",
+     "item_code": null,
+     "price": null,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Sauvignon Blanc",
+     "region": null,
+     "country": null
+    }
+   ],
+   "seconds": 17.437,
+   "usage": {
+    "in": 7325,
+    "out": 2846
+   },
+   "cost": 0.04311,
+   "model": "claude-sonnet-5-6",
+   "error": null,
+   "images": [
+    {
+     "w": 1659,
+     "h": 2212,
+     "tokens": 4740
+    }
+   ]
+  },
+  "IMG_5638": {
+   "page_kind": "shelf",
+   "wines": [
+    {
+     "name": "Barrelaia Prima Collezione Orvieto Classico 2025",
+     "producer": "Barrelaia",
+     "vintage": "2025",
+     "item_code": "100064626",
+     "price": 10.99,
+     "was_price": null,
+     "quoted_price": 18,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": null,
+     "region": "Orvieto Classico",
+     "country": "Italy"
+    },
+    {
+     "name": "Dezzani Barbera d'Asti Superiore 2023",
+     "producer": "Dezzani",
+     "vintage": "2023",
+     "item_code": null,
+     "price": 10.99,
+     "was_price": null,
+     "quoted_price": 19,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Barbera",
+     "region": "Barbera d'Asti",
+     "country": "Italy"
+    },
+    {
+     "name": "Château Haut-Maurac Cru Bourgeois Médoc 2022",
+     "producer": "Château Haut-Maurac",
+     "vintage": "2022",
+     "item_code": null,
+     "price": 14.99,
+     "was_price": null,
+     "quoted_price": 30,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Merlot, Cabernet Sauvignon",
+     "region": "Médoc",
+     "country": "France"
+    },
+    {
+     "name": "Château Courac Blanc Laudun Côtes du Rhône Villages 2023",
+     "producer": "Château Courac",
+     "vintage": "2023",
+     "item_code": null,
+     "price": 14.99,
+     "was_price": null,
+     "quoted_price": 25,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": null,
+     "region": "Laudun Côtes du Rhône Villages",
+     "country": "France"
+    },
+    {
+     "name": "Bellecoste Carignan Blanc 2024",
+     "producer": "Bellecoste",
+     "vintage": "2024",
+     "item_code": null,
+     "price": 11.99,
+     "was_price": null,
+     "quoted_price": 25,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Carignan Blanc",
+     "region": "Pays d'Oc",
+     "country": "France"
+    }
+   ],
+   "seconds": 10.681,
+   "usage": {
+    "in": 7325,
+    "out": 1324
+   },
+   "cost": 0.02789,
+   "model": "claude-sonnet-5-6",
+   "error": null,
+   "images": [
+    {
+     "w": 1659,
+     "h": 2212,
+     "tokens": 4740
+    }
+   ]
+  },
+  "IMG_5639": {
+   "page_kind": "shelf",
+   "wines": [
+    {
+     "name": "Les Hauts de Seignol Rosé Bandol 2025",
+     "producer": "Les Hauts de Seignol",
+     "vintage": "2025",
+     "item_code": null,
+     "price": 18.99,
+     "was_price": null,
+     "quoted_price": 32,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Chairman's Selection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "rosé",
+     "variety": "Grenache Noir, Mourvèdre, Cinsault",
+     "region": "Bandol",
+     "country": "France"
+    },
+    {
+     "name": "Muga Rosé Rioja 2025",
+     "producer": "Muga",
+     "vintage": "2025",
+     "item_code": "100064371",
+     "price": 15.99,
+     "was_price": null,
+     "quoted_price": 20,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Sale",
+       "kind": "sale"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "rosé",
+     "variety": "Garnacha, Viura",
+     "region": "Rioja",
+     "country": "Spain"
+    },
+    {
+     "name": "Reserve de la Saurine IGP Gard Rose 2025",
+     "producer": "Maison Sinnae",
+     "vintage": "2025",
+     "item_code": "100066775",
+     "price": 11.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "rosé",
+     "variety": "Grenache",
+     "region": "IGP Gard, Languedoc",
+     "country": "France"
+    },
+    {
+     "name": "Conde Valdemar Rose",
+     "producer": "Conde Valdemar",
+     "vintage": null,
+     "item_code": "100068542",
+     "price": null,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "rosé",
+     "variety": null,
+     "region": null,
+     "country": null
+    }
+   ],
+   "seconds": 8.622,
+   "usage": {
+    "in": 7325,
+    "out": 1174
+   },
+   "cost": 0.02639,
+   "model": "claude-sonnet-5-6",
+   "error": null,
+   "images": [
+    {
+     "w": 1659,
+     "h": 2212,
+     "tokens": 4740
+    }
+   ]
+  },
+  "IMG_5640": {
+   "page_kind": "shelf",
+   "wines": [
+    {
+     "name": "Radikon Slatnik Chardonnay Friulano Orange Wine 2022",
+     "producer": "Radikon",
+     "vintage": "2022",
+     "item_code": "100043267",
+     "price": 54.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Chardonnay, Friulano",
+     "region": "Friuli",
+     "country": null
+    },
+    {
+     "name": "Garalis Terra Ambera Muscat",
+     "producer": "Garalis",
+     "vintage": null,
+     "item_code": "100067202",
+     "price": 22.99,
+     "was_price": 24.99,
+     "quoted_price": null,
+     "unit_price": 0.91,
+     "labels": [
+      {
+       "text": "Sale",
+       "kind": "sale"
+      },
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Muscat",
+     "region": "Lemnos",
+     "country": null
+    },
+    {
+     "name": "Les Têtes Tête Orange Vin de France Blanc 2023",
+     "producer": "Les Têtes",
+     "vintage": "2023",
+     "item_code": "100048354",
+     "price": 24.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Chenin Blanc, Muscadelle, Mauzac Rosé, Colombard",
+     "region": "Vin de France",
+     "country": "France"
+    },
+    {
+     "name": "Togonidze's Wine Rkatsiteli-Mtsvane Dry Amber 2021",
+     "producer": "Togonidze",
+     "vintage": "2021",
+     "item_code": "100051850",
+     "price": 19.99,
+     "was_price": 22.99,
+     "quoted_price": null,
+     "unit_price": 0.79,
+     "labels": [
+      {
+       "text": "Sale",
+       "kind": "sale"
+      },
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Rkatsiteli-Mtsvane",
+     "region": null,
+     "country": "Georgia"
+    },
+    {
+     "name": "Di Giovanna Camurria Orange 2025",
+     "producer": "Di Giovanna",
+     "vintage": "2025",
+     "item_code": "100068366",
+     "price": 22.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": null,
+     "region": "Sicily",
+     "country": "Italy"
+    },
+    {
+     "name": "Coucou",
+     "producer": null,
+     "vintage": null,
+     "item_code": null,
+     "price": null,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": null,
+     "variety": null,
+     "region": null,
+     "country": null
+    }
+   ],
+   "seconds": 12.135,
+   "usage": {
+    "in": 7325,
+    "out": 1792
+   },
+   "cost": 0.03257,
+   "model": "claude-sonnet-5-6",
+   "error": null,
+   "images": [
+    {
+     "w": 1659,
+     "h": 2212,
+     "tokens": 4740
+    }
+   ]
+  },
+  "IMG_5641": {
+   "page_kind": "shelf",
+   "wines": [
+    {
+     "name": "Solar de Becquer Reserva 2015",
+     "producer": "Escudero",
+     "vintage": "2015",
+     "item_code": null,
+     "price": null,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Rioja",
+     "country": null
+    },
+    {
+     "name": "Red on Black",
+     "producer": null,
+     "vintage": null,
+     "item_code": null,
+     "price": null,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": null,
+     "country": null
+    },
+    {
+     "name": "Bodegas Roda Sela 2023",
+     "producer": "Bodegas Roda",
+     "vintage": "2023",
+     "item_code": "100047969",
+     "price": 38.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Rioja",
+     "country": "Spain"
+    },
+    {
+     "name": "Bodegas Roda Rioja Reserva Roda 2021",
+     "producer": "Bodegas Roda",
+     "vintage": "2021",
+     "item_code": "100047973",
+     "price": 57.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Rioja",
+     "country": "Spain"
+    },
+    {
+     "name": "Montecillo Rioja Reserva 2021",
+     "producer": "Montecillo",
+     "vintage": "2021",
+     "item_code": null,
+     "price": null,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Rioja",
+     "country": null
+    },
+    {
+     "name": "El Andén de la Estación Rioja 2023",
+     "producer": "Muga",
+     "vintage": "2023",
+     "item_code": null,
+     "price": 19.99,
+     "was_price": 21.99,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Sale",
+       "kind": "sale"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Rioja",
+     "country": null
+    },
+    {
+     "name": "Ontañón Reserva 2019",
+     "producer": "Ontañón",
+     "vintage": "2019",
+     "item_code": "100065856",
+     "price": 22.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": 0.91,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Tempranillo-Graciano blend",
+     "region": "Rioja",
+     "country": null
+    },
+    {
+     "name": "Gómez de Segura Mitxarro Tempranillo 2021",
+     "producer": "Gómez de Segura",
+     "vintage": "2021",
+     "item_code": "100068721",
+     "price": 24.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": 0.99,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Tempranillo",
+     "region": "Rioja",
+     "country": "Spain"
+    },
+    {
+     "name": "Dinastía Vivanco Brunes Rioja 2021",
+     "producer": "Vivanco",
+     "vintage": "2021",
+     "item_code": null,
+     "price": 22.99,
+     "was_price": 24.99,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Sale",
+       "kind": "sale"
+      },
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Rioja",
+     "country": null
+    },
+    {
+     "name": "Ontañón Crianza 2021",
+     "producer": "Ontañón",
+     "vintage": "2021",
+     "item_code": null,
+     "price": null,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Rioja",
+     "country": null
+    },
+    {
+     "name": "El Miracle nº01",
+     "producer": null,
+     "vintage": null,
+     "item_code": "100071310",
+     "price": 14.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": 0.59,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Bobal-Cabernet Sauvignon blend",
+     "region": null,
+     "country": null
+    },
+    {
+     "name": "Bodegas Nekeas El Chaparral de Vega Sindoa Garnacha 2023",
+     "producer": "Bodegas Nekeas",
+     "vintage": "2023",
+     "item_code": "100065570",
+     "price": 13.99,
+     "was_price": 15.99,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      },
+      {
+       "text": "Sale",
+       "kind": "sale"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Garnacha",
+     "region": "Navarra",
+     "country": "Spain"
+    },
+    {
+     "name": "Bodegas Obalo San Roque Rioja 2023",
+     "producer": "Bodegas Obalo",
+     "vintage": "2023",
+     "item_code": "100053214",
+     "price": 13.99,
+     "was_price": 15.99,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      },
+      {
+       "text": "Sale",
+       "kind": "sale"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Rioja",
+     "country": null
+    },
+    {
+     "name": "Viña Real Crianza 2022",
+     "producer": "Compañía Vinícola del Norte de España",
+     "vintage": "2022",
+     "item_code": "100066808",
+     "price": 16.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": 0.67,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Rioja",
+     "country": null
+    },
+    {
+     "name": "Voché Reserva Rioja 2016",
+     "producer": null,
+     "vintage": "2016",
+     "item_code": "100065761",
+     "price": 17.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": 0.71,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Rioja",
+     "country": null
+    },
+    {
+     "name": "Baron de Ley Varietales Garnacha 2022",
+     "producer": "Baron de Ley",
+     "vintage": "2022",
+     "item_code": null,
+     "price": 14.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Garnacha",
+     "region": "Rioja",
+     "country": null
+    },
+    {
+     "name": "Baron de Ley Varietales Tempranillo 2022",
+     "producer": "Baron de Ley",
+     "vintage": "2022",
+     "item_code": null,
+     "price": 14.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Tempranillo",
+     "region": "Rioja",
+     "country": null
+    },
+    {
+     "name": "Acentor Rioja 2020",
+     "producer": "Acentor",
+     "vintage": "2020",
+     "item_code": "100068471",
+     "price": 14.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Rioja",
+     "country": "Spain"
+    },
+    {
+     "name": "Acentor Garnacha 2020",
+     "producer": "Acentor",
+     "vintage": "2020",
+     "item_code": "100068466",
+     "price": 14.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Garnacha",
+     "region": "Rioja",
+     "country": "Spain"
+    },
+    {
+     "name": "Paxis Red Blend",
+     "producer": null,
+     "vintage": null,
+     "item_code": null,
+     "price": 10.19,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": null,
+     "country": "Portugal"
+    }
+   ],
+   "seconds": 25.586,
+   "usage": {
+    "in": 7325,
+    "out": 4246
+   },
+   "cost": 0.05711,
+   "model": "claude-sonnet-5-6",
+   "error": null,
+   "images": [
+    {
+     "w": 1659,
+     "h": 2212,
+     "tokens": 4740
+    }
+   ]
+  },
+  "IMG_5642": {
+   "page_kind": "shelf",
+   "wines": [
+    {
+     "name": "Volver Single Vineyard Tempranillo 2022",
+     "producer": "Volver",
+     "vintage": "2022",
+     "item_code": null,
+     "price": null,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Tempranillo",
+     "region": null,
+     "country": null
+    },
+    {
+     "name": "Ramón Bilbao Edición Limitada Garnacha 2021",
+     "producer": "Ramón Bilbao",
+     "vintage": "2021",
+     "item_code": null,
+     "price": 19.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Garnacha",
+     "region": null,
+     "country": null
+    },
+    {
+     "name": "Ramón Bilbao Edición Limitada Early Harvest Verdejo",
+     "producer": "Ramón Bilbao",
+     "vintage": null,
+     "item_code": null,
+     "price": 19.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Verdejo",
+     "region": "Rueda",
+     "country": null
+    },
+    {
+     "name": "Marqués de Riscal Reserva 2021",
+     "producer": "Marqués de Riscal",
+     "vintage": "2021",
+     "item_code": null,
+     "price": 19.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": 0.79,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Rioja",
+     "country": null
+    },
+    {
+     "name": "Muga Blanco Rioja 2025",
+     "producer": "Muga",
+     "vintage": "2025",
+     "item_code": null,
+     "price": 19.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": null,
+     "region": "Rioja",
+     "country": null
+    },
+    {
+     "name": "Campo Viejo Rioja Garnacha 2024",
+     "producer": "Campo Viejo",
+     "vintage": "2024",
+     "item_code": null,
+     "price": 11.39,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": 0.45,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Garnacha",
+     "region": "Rioja",
+     "country": null
+    },
+    {
+     "name": "Campo Viejo Rioja Reserva 2019",
+     "producer": "Campo Viejo",
+     "vintage": "2019",
+     "item_code": null,
+     "price": 17.69,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": 0.7,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Rioja",
+     "country": null
+    },
+    {
+     "name": "Marqués de Cáceres Crianza 2022",
+     "producer": "Marqués de Cáceres",
+     "vintage": "2022",
+     "item_code": null,
+     "price": 13.99,
+     "was_price": 16.99,
+     "quoted_price": null,
+     "unit_price": 0.55,
+     "labels": [
+      {
+       "text": "Sale",
+       "kind": "sale"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Rioja",
+     "country": null
+    },
+    {
+     "name": "El Coto Crianza 2022",
+     "producer": "El Coto",
+     "vintage": "2022",
+     "item_code": null,
+     "price": 13.49,
+     "was_price": 16.49,
+     "quoted_price": null,
+     "unit_price": 0.53,
+     "labels": [
+      {
+       "text": "Sale",
+       "kind": "sale"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Rioja",
+     "country": null
+    },
+    {
+     "name": "Pago del Vicario Blanco de Tempranillo 2025",
+     "producer": "Pago del Vicario",
+     "vintage": "2025",
+     "item_code": null,
+     "price": 17.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Tempranillo",
+     "region": "Castilla La Mancha",
+     "country": "Spain"
+    },
+    {
+     "name": "Terras Gauda Abadía de San Campio Albariño 2025",
+     "producer": "Terras Gauda",
+     "vintage": "2025",
+     "item_code": null,
+     "price": 17.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Albariño",
+     "region": "Rías Baixas",
+     "country": "Spain"
+    },
+    {
+     "name": "Viña Eguía Albariño Rías Baixas",
+     "producer": "Viña Eguía",
+     "vintage": null,
+     "item_code": null,
+     "price": 17.99,
+     "was_price": 19.99,
+     "quoted_price": null,
+     "unit_price": 0.71,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      },
+      {
+       "text": "Sale",
+       "kind": "sale"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Albariño",
+     "region": "Rías Baixas",
+     "country": "Spain"
+    },
+    {
+     "name": "Ramón Bilbao Verdejo 2022",
+     "producer": "Ramón Bilbao",
+     "vintage": "2022",
+     "item_code": null,
+     "price": null,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Verdejo",
+     "region": null,
+     "country": null
+    },
+    {
+     "name": "Ramón Bilbao Crianza 2021",
+     "producer": "Ramón Bilbao",
+     "vintage": "2021",
+     "item_code": null,
+     "price": 14.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Rioja",
+     "country": null
+    },
+    {
+     "name": "Cune Rioja Crianza 2022",
+     "producer": "Cune",
+     "vintage": "2022",
+     "item_code": null,
+     "price": 14.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Rioja",
+     "country": null
+    },
+    {
+     "name": "Cune Rioja Blanco",
+     "producer": "Cune",
+     "vintage": null,
+     "item_code": null,
+     "price": 14.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": null,
+     "region": "Rioja",
+     "country": null
+    },
+    {
+     "name": "Cune Ribera del Duero Roble 2023",
+     "producer": "Cune",
+     "vintage": "2023",
+     "item_code": null,
+     "price": 17.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Ribera del Duero",
+     "country": null
+    },
+    {
+     "name": "Carlos Serres Reserva 2018",
+     "producer": "Carlos Serres",
+     "vintage": "2018",
+     "item_code": null,
+     "price": 15.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Rioja",
+     "country": null
+    },
+    {
+     "name": "Bodegas Nekeas 25 Vendimias Garnacha Blanca 2025",
+     "producer": "Bodegas Nekeas",
+     "vintage": "2025",
+     "item_code": null,
+     "price": 15.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Garnacha Blanca",
+     "region": "Navarra",
+     "country": "Spain"
+    },
+    {
+     "name": "Nisia Verdejo Old Vines Rueda",
+     "producer": "Nisia",
+     "vintage": null,
+     "item_code": null,
+     "price": 15.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Verdejo",
+     "region": "Rueda",
+     "country": null
+    },
+    {
+     "name": "La Maldita Garnacha Rioja 2024",
+     "producer": "La Maldita",
+     "vintage": "2024",
+     "item_code": null,
+     "price": null,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Garnacha",
+     "region": "Rioja",
+     "country": null
+    },
+    {
+     "name": "Carlos Serres Crianza 2022",
+     "producer": "Carlos Serres",
+     "vintage": "2022",
+     "item_code": null,
+     "price": 13.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Rioja",
+     "country": null
+    },
+    {
+     "name": "Volver Paso a Paso Tempranillo",
+     "producer": "Volver",
+     "vintage": null,
+     "item_code": null,
+     "price": 13.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Tempranillo",
+     "region": null,
+     "country": null
+    }
+   ],
+   "seconds": 23.657,
+   "usage": {
+    "in": 7325,
+    "out": 4261
+   },
+   "cost": 0.05726,
+   "model": "claude-sonnet-5-6",
+   "error": null,
+   "images": [
+    {
+     "w": 1659,
+     "h": 2212,
+     "tokens": 4740
+    }
+   ]
+  },
+  "IMG_5643": {
+   "page_kind": "shelf",
+   "wines": [
+    {
+     "name": "M de Minuty",
+     "producer": "Minuty",
+     "vintage": null,
+     "item_code": null,
+     "price": null,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "rosé",
+     "variety": null,
+     "region": "Côtes de Provence",
+     "country": "France"
+    },
+    {
+     "name": "Le Paradou Cinsault 2024",
+     "producer": "Le Paradou",
+     "vintage": "2024",
+     "item_code": null,
+     "price": 15.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Cinsault",
+     "region": "Méditerranée",
+     "country": "France"
+    },
+    {
+     "name": "Les Rocailles Savoie Apremont",
+     "producer": "Les Rocailles",
+     "vintage": null,
+     "item_code": null,
+     "price": 17.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": null,
+     "region": "Apremont, Savoie",
+     "country": "France"
+    },
+    {
+     "name": "Château Malartic-Lagravière Pessac-Léognan 2023",
+     "producer": "Château Malartic-Lagravière",
+     "vintage": "2023",
+     "item_code": null,
+     "price": 96.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Pessac-Léognan",
+     "country": "France"
+    },
+    {
+     "name": "Château de Fieuzal Pessac-Léognan 2023",
+     "producer": "Château de Fieuzal",
+     "vintage": "2023",
+     "item_code": null,
+     "price": 99.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Pessac-Léognan",
+     "country": "France"
+    },
+    {
+     "name": "Château Bellefont-Belcier 2023",
+     "producer": "Château Bellefont-Belcier",
+     "vintage": "2023",
+     "item_code": null,
+     "price": 76.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Saint-Émilion Grand Cru",
+     "country": "France"
+    },
+    {
+     "name": "Château Fonplégade Saint-Émilion Grand Cru",
+     "producer": "Château Fonplégade",
+     "vintage": null,
+     "item_code": null,
+     "price": 81.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Saint-Émilion Grand Cru",
+     "country": "France"
+    },
+    {
+     "name": "Les Darons by Jeff Carrel Languedoc Rouge 2024",
+     "producer": "Jeff Carrel",
+     "vintage": "2024",
+     "item_code": null,
+     "price": 14.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Languedoc",
+     "country": "France"
+    },
+    {
+     "name": "Jean-Luc Colombo Les Girelles Picpoul de Pinet 2024",
+     "producer": "Jean-Luc Colombo",
+     "vintage": "2024",
+     "item_code": null,
+     "price": 12.99,
+     "was_price": 14.99,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      },
+      {
+       "text": "Sale",
+       "kind": "sale"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Picpoul",
+     "region": "Picpoul de Pinet",
+     "country": "France"
+    },
+    {
+     "name": "Les Fontanelles Sauvignon Blanc 2025",
+     "producer": "Les Fontanelles",
+     "vintage": "2025",
+     "item_code": null,
+     "price": 14.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Sauvignon Blanc",
+     "region": null,
+     "country": "France"
+    },
+    {
+     "name": "Domaine Font-Mars Picpoul de Pinet 2025",
+     "producer": "Domaine Font-Mars",
+     "vintage": "2025",
+     "item_code": null,
+     "price": 15.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Picpoul",
+     "region": "Picpoul de Pinet",
+     "country": "France"
+    },
+    {
+     "name": "Clos Floridène Graves 2023",
+     "producer": "Clos Floridène",
+     "vintage": "2023",
+     "item_code": null,
+     "price": 34.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Graves",
+     "country": "France"
+    },
+    {
+     "name": "Clos Marsalette Pessac-Léognan 2021",
+     "producer": "Clos Marsalette",
+     "vintage": "2021",
+     "item_code": null,
+     "price": 37.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Pessac-Léognan",
+     "country": "France"
+    },
+    {
+     "name": "Château Olivier Pessac-Léognan 2023",
+     "producer": "Château Olivier",
+     "vintage": "2023",
+     "item_code": null,
+     "price": 51.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Pessac-Léognan",
+     "country": "France"
+    },
+    {
+     "name": "Château La Louvière Pessac-Léognan 2023",
+     "producer": "Château La Louvière",
+     "vintage": "2023",
+     "item_code": null,
+     "price": 54.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Pessac-Léognan",
+     "country": "France"
+    },
+    {
+     "name": "Whispering Angel Rosé",
+     "producer": "Château d'Esclans",
+     "vintage": null,
+     "item_code": null,
+     "price": null,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "rosé",
+     "variety": null,
+     "region": "Côtes de Provence",
+     "country": "France"
+    },
+    {
+     "name": "Comtesse Marion Viognier 2025",
+     "producer": "Comtesse Marion",
+     "vintage": "2025",
+     "item_code": null,
+     "price": 12.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Viognier",
+     "region": null,
+     "country": "France"
+    },
+    {
+     "name": "Maison de Madeleine Pinot Noir 2024",
+     "producer": "Maison de Madeleine",
+     "vintage": "2024",
+     "item_code": null,
+     "price": 12.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Pinot Noir",
+     "region": "Vin de France",
+     "country": "France"
+    },
+    {
+     "name": "Lionel Osmin Chambre d'Amour L'Original Blanc Doux 2025",
+     "producer": "Lionel Osmin & Cie",
+     "vintage": "2025",
+     "item_code": null,
+     "price": 13.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": null,
+     "region": "Côtes de Gascogne",
+     "country": "France"
+    },
+    {
+     "name": "Domaine de Castelnau Cuvée L'Étang Picpoul de Pinet 2025",
+     "producer": "Domaine de Castelnau",
+     "vintage": "2025",
+     "item_code": null,
+     "price": 13.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Picpoul",
+     "region": "Picpoul de Pinet",
+     "country": "France"
+    },
+    {
+     "name": "Château d'Haurets Bordeaux Sauvignon Blanc 2025",
+     "producer": "Château d'Haurets",
+     "vintage": "2025",
+     "item_code": null,
+     "price": 16.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Sauvignon Blanc",
+     "region": "Bordeaux",
+     "country": "France"
+    },
+    {
+     "name": "Blanc de Réaut Bordeaux",
+     "producer": "Château Réaut",
+     "vintage": null,
+     "item_code": null,
+     "price": 19.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": null,
+     "region": "Bordeaux",
+     "country": "France"
+    },
+    {
+     "name": "Château Joanin Bécot Castillon Côtes de Bordeaux 2019",
+     "producer": "Château Joanin Bécot",
+     "vintage": "2019",
+     "item_code": null,
+     "price": 34.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Castillon Côtes de Bordeaux",
+     "country": "France"
+    },
+    {
+     "name": "E. Guigal Côtes du Rhône Rosé",
+     "producer": "E. Guigal",
+     "vintage": null,
+     "item_code": null,
+     "price": null,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "rosé",
+     "variety": null,
+     "region": "Côtes du Rhône",
+     "country": "France"
+    },
+    {
+     "name": "Penya Côtes Catalanes Rouge",
+     "producer": "Penya",
+     "vintage": null,
+     "item_code": null,
+     "price": 9.99,
+     "was_price": 11.99,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Sale",
+       "kind": "sale"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Côtes Catalanes",
+     "country": "France"
+    },
+    {
+     "name": "Villa des Anges Sauvignon Blanc 2025",
+     "producer": "Villa des Anges",
+     "vintage": "2025",
+     "item_code": null,
+     "price": 9.99,
+     "was_price": 11.99,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      },
+      {
+       "text": "Sale",
+       "kind": "sale"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Sauvignon Blanc",
+     "region": "Vin de France",
+     "country": "France"
+    },
+    {
+     "name": "Villa des Anges Cabernet Sauvignon 2024",
+     "producer": "Villa des Anges",
+     "vintage": "2024",
+     "item_code": null,
+     "price": 11.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Cabernet Sauvignon",
+     "region": "Languedoc",
+     "country": "France"
+    },
+    {
+     "name": "Cuvée Clémence Entre-Deux-Mers Bordeaux Blanc 2024",
+     "producer": "Cuvée Clémence",
+     "vintage": "2024",
+     "item_code": null,
+     "price": 11.99,
+     "was_price": 13.99,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      },
+      {
+       "text": "Sale",
+       "kind": "sale"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": null,
+     "region": "Entre-Deux-Mers",
+     "country": "France"
+    },
+    {
+     "name": "Château Thieuley Bordeaux 2024",
+     "producer": "Château Thieuley",
+     "vintage": "2024",
+     "item_code": null,
+     "price": 14.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": null,
+     "region": "Bordeaux",
+     "country": "France"
+    },
+    {
+     "name": "Château Larroque Bordeaux",
+     "producer": "Château Larroque",
+     "vintage": null,
+     "item_code": null,
+     "price": 14.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": null,
+     "region": "Bordeaux",
+     "country": "France"
+    }
+   ],
+   "seconds": 28.089,
+   "usage": {
+    "in": 7325,
+    "out": 5291
+   },
+   "cost": 0.06756,
+   "model": "claude-sonnet-5-6",
+   "error": null,
+   "images": [
+    {
+     "w": 1659,
+     "h": 2212,
+     "tokens": 4740
+    }
+   ]
+  },
+  "IMG_5644": {
+   "page_kind": "shelf",
+   "wines": [
+    {
+     "name": "COS Zibibbo In Pithos 2022",
+     "producer": "COS",
+     "vintage": "2022",
+     "item_code": null,
+     "price": 41.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Zibibbo",
+     "region": "Terre Siciliane",
+     "country": "Italy"
+    },
+    {
+     "name": "Frank Cornelissen Munjebel Bianco 2022",
+     "producer": "Frank Cornelissen",
+     "vintage": "2022",
+     "item_code": null,
+     "price": 54.99,
+     "was_price": 59.99,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      },
+      {
+       "text": "Sale",
+       "kind": "sale"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": null,
+     "region": "Terre Siciliane",
+     "country": "Italy"
+    },
+    {
+     "name": "La Spinona Barbaresco Ronchi 2020",
+     "producer": "La Spinona",
+     "vintage": "2020",
+     "item_code": null,
+     "price": 74.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Barbaresco",
+     "country": "Italy"
+    },
+    {
+     "name": "Pio Cesare Barbaresco Il Bricco 2018",
+     "producer": "Pio Cesare",
+     "vintage": "2018",
+     "item_code": "100068267",
+     "price": 94.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Barbaresco",
+     "country": "Italy"
+    },
+    {
+     "name": "Prà Otto Soave Classico 2024",
+     "producer": "Prà",
+     "vintage": "2024",
+     "item_code": null,
+     "price": 18.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": null,
+     "region": "Soave Classico",
+     "country": "Italy"
+    },
+    {
+     "name": "Perusini Ronchi di Gramogliano Pinot Grigio 2025",
+     "producer": "Perusini",
+     "vintage": "2025",
+     "item_code": null,
+     "price": 19.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Pinot Grigio",
+     "region": "Friuli Colli Orientali",
+     "country": "Italy"
+    },
+    {
+     "name": "Antinori Bramìto della Sala Chardonnay",
+     "producer": "Antinori",
+     "vintage": null,
+     "item_code": null,
+     "price": 19.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Chardonnay",
+     "region": null,
+     "country": "Italy"
+    },
+    {
+     "name": "Mastroberardino Falanghina del Sannio 2024",
+     "producer": "Mastroberardino",
+     "vintage": "2024",
+     "item_code": null,
+     "price": 17.99,
+     "was_price": 19.99,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      },
+      {
+       "text": "Sale",
+       "kind": "sale"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Falanghina",
+     "region": "Sannio",
+     "country": "Italy"
+    },
+    {
+     "name": "Domenico Clerico Barolo 2021",
+     "producer": "Domenico Clerico",
+     "vintage": "2021",
+     "item_code": null,
+     "price": 54.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Barolo",
+     "country": "Italy"
+    },
+    {
+     "name": "Bruno Rocca Barbaresco Currà 2022",
+     "producer": "Bruno Rocca",
+     "vintage": "2022",
+     "item_code": null,
+     "price": 74.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Barbaresco",
+     "country": "Italy"
+    },
+    {
+     "name": "Bruno Rocca Barbaresco Rabajà 2022",
+     "producer": "Bruno Rocca",
+     "vintage": "2022",
+     "item_code": null,
+     "price": 74.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Barbaresco",
+     "country": "Italy"
+    },
+    {
+     "name": "Masi Riserva Costasera",
+     "producer": "Masi",
+     "vintage": null,
+     "item_code": null,
+     "price": 99.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": null,
+     "country": "Italy"
+    },
+    {
+     "name": "Prà Staforte Soave Classico 2022",
+     "producer": "Prà",
+     "vintage": "2022",
+     "item_code": null,
+     "price": null,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": null,
+     "region": "Soave Classico",
+     "country": "Italy"
+    },
+    {
+     "name": "Tiefenbrunner Pinot Grigio 2025",
+     "producer": "Tiefenbrunner",
+     "vintage": "2025",
+     "item_code": null,
+     "price": 16.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Pinot Grigio",
+     "region": null,
+     "country": "Italy"
+    },
+    {
+     "name": "La Scolca Gavi",
+     "producer": "La Scolca",
+     "vintage": null,
+     "item_code": null,
+     "price": 17.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": null,
+     "region": "Gavi",
+     "country": "Italy"
+    },
+    {
+     "name": "Borgo Paglianetto Petrara Verdicchio di Matelica",
+     "producer": "Borgo Paglianetto",
+     "vintage": null,
+     "item_code": null,
+     "price": 17.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Verdicchio",
+     "region": "Verdicchio di Matelica",
+     "country": "Italy"
+    },
+    {
+     "name": "Ca' di Pian Barbera d'Asti Superiore 2023",
+     "producer": null,
+     "vintage": "2023",
+     "item_code": null,
+     "price": null,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Barbera",
+     "region": "Barbera d'Asti",
+     "country": "Italy"
+    },
+    {
+     "name": "Paolo Conterno Riva del Bric Barolo 2018",
+     "producer": "Paolo Conterno",
+     "vintage": "2018",
+     "item_code": null,
+     "price": 39.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Barolo",
+     "country": "Italy"
+    },
+    {
+     "name": "G.D. Vajra Albe Barolo 2022",
+     "producer": "G.D. Vajra",
+     "vintage": "2022",
+     "item_code": null,
+     "price": 42.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Barolo",
+     "country": "Italy"
+    },
+    {
+     "name": "Cantina Andriano Pinot Noir 2024",
+     "producer": "Cantina Andriano",
+     "vintage": "2024",
+     "item_code": null,
+     "price": 24.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Pinot Noir",
+     "region": "Alto Adige",
+     "country": "Italy"
+    },
+    {
+     "name": "Riff Pinot Grigio",
+     "producer": "Riff",
+     "vintage": null,
+     "item_code": null,
+     "price": 11.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Pinot Grigio",
+     "region": "Delle Venezie",
+     "country": "Italy"
+    },
+    {
+     "name": "Cora Pinot Grigio 2025",
+     "producer": "Cora",
+     "vintage": "2025",
+     "item_code": null,
+     "price": 8.99,
+     "was_price": 10.99,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      },
+      {
+       "text": "Sale",
+       "kind": "sale"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "white",
+     "variety": "Pinot Grigio",
+     "region": "Abruzzo",
+     "country": "Italy"
+    },
+    {
+     "name": "Marziano Abbona San Luigi Dogliani 2023",
+     "producer": "Marziano Abbona",
+     "vintage": "2023",
+     "item_code": null,
+     "price": 19.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": "Dogliani",
+     "country": "Italy"
+    },
+    {
+     "name": "G.D. Vajra Dolcetto d'Alba 2023",
+     "producer": "G.D. Vajra",
+     "vintage": "2023",
+     "item_code": null,
+     "price": 19.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Dolcetto",
+     "region": "Dolcetto d'Alba",
+     "country": "Italy"
+    },
+    {
+     "name": "G.D. Vajra Barbera d'Alba 2023",
+     "producer": "G.D. Vajra",
+     "vintage": "2023",
+     "item_code": null,
+     "price": 24.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Barbera",
+     "region": "Barbera d'Alba",
+     "country": "Italy"
+    },
+    {
+     "name": "G.D. Vajra Langhe Nebbiolo 2023",
+     "producer": "G.D. Vajra",
+     "vintage": "2023",
+     "item_code": null,
+     "price": 24.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Nebbiolo",
+     "region": "Langhe",
+     "country": "Italy"
+    },
+    {
+     "name": "Allegrini Palazzo della Torre",
+     "producer": "Allegrini",
+     "vintage": null,
+     "item_code": null,
+     "price": 17.99,
+     "was_price": 19.99,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Sale",
+       "kind": "sale"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": null,
+     "country": "Italy"
+    },
+    {
+     "name": "Voûlet Antico Gioco",
+     "producer": null,
+     "vintage": null,
+     "item_code": null,
+     "price": 13.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": null,
+     "region": null,
+     "country": "Italy"
+    },
+    {
+     "name": "Michele Chiarlo Le Orme Barbera d'Asti",
+     "producer": "Michele Chiarlo",
+     "vintage": null,
+     "item_code": null,
+     "price": 17.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Barbera",
+     "region": "Barbera d'Asti",
+     "country": "Italy"
+    },
+    {
+     "name": "Picco Maccario Lavignone Barbera d'Asti 2024",
+     "producer": "Picco Maccario",
+     "vintage": "2024",
+     "item_code": null,
+     "price": 14.99,
+     "was_price": 16.99,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      },
+      {
+       "text": "Sale",
+       "kind": "sale"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Barbera",
+     "region": "Barbera d'Asti",
+     "country": "Italy"
+    },
+    {
+     "name": "Villa Sparina Piemonte Barbera 2024",
+     "producer": "Villa Sparina",
+     "vintage": "2024",
+     "item_code": null,
+     "price": 16.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [
+      {
+       "text": "Premium Collection",
+       "kind": "label"
+      }
+     ],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Barbera",
+     "region": "Piemonte",
+     "country": "Italy"
+    },
+    {
+     "name": "Malvirà San Michele Barbera d'Alba Superiore",
+     "producer": "Malvirà",
+     "vintage": null,
+     "item_code": null,
+     "price": 19.99,
+     "was_price": null,
+     "quoted_price": null,
+     "unit_price": null,
+     "labels": [],
+     "size": null,
+     "section": null,
+     "color": "red",
+     "variety": "Barbera",
+     "region": "Barbera d'Alba",
+     "country": "Italy"
+    }
+   ],
+   "seconds": 31.344,
+   "usage": {
+    "in": 7325,
+    "out": 5923
+   },
+   "cost": 0.07388,
+   "model": "claude-sonnet-5-6",
+   "error": null,
+   "images": [
+    {
+     "w": 1659,
+     "h": 2212,
+     "tokens": 4740
+    }
+   ]
+  }
+ },
+ "model": "claude-sonnet-5-6"
+}

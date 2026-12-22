@@ -1,0 +1,100 @@
+{
+ "setup": "A1",
+ "keyFile": "key-corrected.json",
+ "bySize": {
+  "2576px": {
+   "right": 26,
+   "tag not in the photo": 26,
+   "tag too small to read": 3,
+   "not read": 44,
+   "paired with wrong wine": 14,
+   "left blank": 66,
+   "misread": 8
+  },
+  "1280px": {
+   "right": 9,
+   "tag not in the photo": 27,
+   "tag too small to read": 0,
+   "not read": 24,
+   "paired with wrong wine": 2,
+   "left blank": 18,
+   "misread": 0
+  },
+  "1024px": {
+   "right": 0,
+   "tag not in the photo": 42,
+   "tag too small to read": 0,
+   "not read": 1,
+   "paired with wrong wine": 0,
+   "left blank": 0,
+   "misread": 0
+  }
+ },
+ "all": {
+  "right": 35,
+  "tag not in the photo": 95,
+  "tag too small to read": 3,
+  "not read": 69,
+  "paired with wrong wine": 16,
+  "left blank": 84,
+  "misread": 8
+ },
+ "examples": {
+  "right": [],
+  "tag not in the photo": [
+   "IMG_5608: Domaine de la Rémejeanne Les Terrasses Côtes du Rhône",
+   "IMG_5608: Produttori del Barbaresco",
+   "IMG_5608: Château Mont-Redon Châteauneuf-du-Pape 2022 — read \"Château Mont-Redon Cabernet du Roy\" $25.99",
+   "IMG_5608: Borgo Scopeto (partial label)",
+   "IMG_5607: Unidentified wine (partial bottle at left edge)",
+   "IMG_5607: Unidentified Burgundy (label partly reads 'Chablis ... Champréal'?)",
+   "IMG_5607: Unknown wine (tag only)",
+   "IMG_5607: Unidentified white (label ends '...Village')"
+  ],
+  "tag too small to read": [
+   "IMG_5608: Poggio... Sangiovese",
+   "IMG_5611: Elizabeth Spencer Cabernet Sauvignon Napa — read \"Bravo Cabernet Sauvignon\" no price",
+   "IMG_5612: Ferrari-Carano Chardonnay 2023 — read \"Ferrari-Carano Chardonnay\" no price"
+  ],
+  "not read": [
+   "IMG_5608: Barton & Guestier Vouvray $19.99",
+   "IMG_5608: Catherine & Pierre Breton Trinch! Bourgueil $39.99",
+   "IMG_5608: Marchesi di Barolo Barolo $56.99",
+   "IMG_5608: Château Greysac Médoc Cru Bourgeois Supérieur 2019 $28.99",
+   "IMG_5608: Montepulciano d'Abruzzo (tag wording, unclear) $11.99",
+   "IMG_5608: Mary Taylor Beaujolais-Villages $18.99",
+   "IMG_5608: E. Guigal Côtes du Rhône 2022 $22.99",
+   "IMG_5608: Fresh & Wild Cinsault $15.99"
+  ],
+  "paired with wrong wine": [
+   "IMG_5608: Abbotts & Delaunay Pinot Noir $17.19 — read \"Pinot Noir\" $18.99",
+   "IMG_5608: La Croquante Brouilly $38.59 — read \"Croquante\" $17.99",
+   "IMG_5608: Araldica Albera Barbera d'Asti $18.49 — read \"Araldica\" $18.99",
+   "IMG_5608: Château Saint Julian Bordeaux Supérieur 2020 $19.99 — read \"Saint Rajan\" $16.99",
+   "IMG_5608: Le Jaja de Jau Syrah $12.49 — read \"La Joie de Jau Syrah\" $15.99",
+   "IMG_5608: Ruffino Riserva Ducale Chianti Classico Riserva 2022 $24.99 — read \"Ruffino Chianti\" $16.99",
+   "IMG_5608: Carpineto Dogajolo Toscana $13.99 — read \"Toscane\" $25.99",
+   "IMG_5608: Château Pigoudet La Chapelle $44.99 — read \"Côteau\" $14.99"
+  ],
+  "left blank": [
+   "IMG_5608: Umberto Cesari Sangiovese Riserva $25.99 — read \"Sangiovese Riserva\" no price",
+   "IMG_5608: Salcheto Chianti $14.99 — read \"DaVinci Chianti\" no price",
+   "IMG_5608: Valentina Passalacqua Ca 40.08 Rosso Puglia 2020 $23.99 — read \"Ca Rosé\" no price",
+   "IMG_5611: Oberon Cabernet Sauvignon Napa County 2023 $27.99 — read \"Oberon Cabernet Sauvignon\" no price",
+   "IMG_5611: Napa Cellars Cabernet Sauvignon 2023 $30.99 — read \"Napa Cabernet Sauvignon\" no price",
+   "IMG_5611: Beringer Knights Valley Cabernet Sauvignon 2022 $29.99 — read \"Miloura Cabernet Sauvignon\" no price",
+   "IMG_5611: Hess Collection Allomi Napa Valley Cabernet Sauvignon 2023 $39.99 — read \"Hess Cabernet Sauvignon\" no price",
+   "IMG_5611: Honig Napa Valley Cabernet Sauvignon $59.99 — read \"Honig Cabernet Sauvignon\" no price"
+  ],
+  "misread": [
+   "IMG_5608: Domaine Rolet Arbois Poulsard Vieilles Vignes 2022 $27.99 — read \"Domaine Rolet\" $37.99",
+   "IMG_5608: Domaine Laurent Chardigny Bourgogne Pinot Noir 2024 $17.99 — read \"Bourgogne Pinot Noir\" $111.99",
+   "IMG_5608: La Lastra Vernaccia di San Gimignano 2022 $24.99 — read \"La Lastra\" $41.99",
+   "IMG_5608: The Little Sheep Pinot Noir $10.99 — read \"Bourgogne Pinot Noir\" $105.99",
+   "IMG_5612: LOLA Pinot Noir $20.49 — read \"Lola Pinot Noir\" $10.49",
+   "IMG_5614: RouteStock Sonoma Coast Pinot Noir 2024 / 2023 $25.49 — read \"RouteStock Pinot Noir\" $55.49",
+   "IMG_5614: Rodney Strong Russian River Valley Pinot Noir 2024 $19.99 — read \"Rodney Strong Pinot Noir Russian River Valley\" $49.99",
+   "IMG_5614: Pavette Pinot Noir $15.49 — read \"Daou Pinot Noir\" $13.49"
+  ]
+ }
+}

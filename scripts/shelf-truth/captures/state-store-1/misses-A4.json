@@ -1,0 +1,566 @@
+{
+ "setup": "A4",
+ "keyFile": "key-corrected.json",
+ "bySize": {
+  "over 2,000px": {
+   "right": 179,
+   "tag not in the photo": 45,
+   "tag unreadable": 5,
+   "not read": 3,
+   "regular price taken": 0,
+   "quoted price taken": 0,
+   "paired with wrong wine": 0,
+   "left blank": 0,
+   "misread": 1
+  }
+ },
+ "byLayout": {
+  "shelves": {
+   "right": 167,
+   "tag not in the photo": 43,
+   "tag unreadable": 4,
+   "not read": 2,
+   "regular price taken": 0,
+   "quoted price taken": 0,
+   "paired with wrong wine": 0,
+   "left blank": 0,
+   "misread": 1
+  },
+  "floor displays": {
+   "right": 12,
+   "tag not in the photo": 2,
+   "tag unreadable": 1,
+   "not read": 1,
+   "regular price taken": 0,
+   "quoted price taken": 0,
+   "paired with wrong wine": 0,
+   "left blank": 0,
+   "misread": 0
+  }
+ },
+ "all": {
+  "right": 179,
+  "tag not in the photo": 45,
+  "tag unreadable": 5,
+  "not read": 3,
+  "regular price taken": 0,
+  "quoted price taken": 0,
+  "paired with wrong wine": 0,
+  "left blank": 0,
+  "misread": 1
+ },
+ "examples": {
+  "right": [],
+  "tag not in the photo": [
+   "IMG_5630: Ruinart (white second-skin case) — read \"Ruinart Rosé\" no price",
+   "IMG_5630: Lancelot-Courtois Brut Blanc de Blancs Grand Cru à Cramant — read \"Lancelot-Courtois Brut Blanc de Blancs à Cramant Grand Cru\" no price",
+   "IMG_5630: A. Margaine Le Brut Premier Cru — read \"A. Margaine Le Brut Premier Cru\" no price",
+   "IMG_5628: Adega Cooperativa Vidigueira Conde da Vidigueira Reserva — read \"Conde da Vidigueira Reserva\" no price",
+   "IMG_5631: Unknown wine (white label, cut off at left edge)",
+   "IMG_5631: Unidentified wine (labels not visible)",
+   "IMG_5632: La Spinetta Ca' di Pian Barbera d'Asti Superiore 2023 — read \"La Spinetta Ca' di Pian Barbera d'Asti Superiore 2023\" no price",
+   "IMG_5632: Marziano Abbona San Luigi Dogliani 2025 — read \"Marziano Abbona San Luigi Dogliani 2025\" no price"
+  ],
+  "tag unreadable": [
+   "IMG_5628: Pepe Mendoza Casa Agrícola La Viña de Ma... 2022 — read \"Pepe Mendoza La Viña de Maderas 2022\" no price",
+   "IMG_5632: Borgo Paglianetto Petrara Verdicchio di Matelica — read \"Borgo Paglianetto Petrara Verdicchio di Matelica\" no price",
+   "IMG_5636: Unidentified wine (tag cut off)",
+   "IMG_5641: Montecillo Reserva Rioja 2021 — read \"Montecillo Rioja Reserva 2021\" no price",
+   "IMG_5644: Cantina Andriano (unidentified wine, label cut off)"
+  ],
+  "not read": [
+   "IMG_5638: Casa Canevel Prosecco Rosé $13.99",
+   "IMG_5643: Clos Marsalette Pessac-Léognan Rouge 2021 $37.99",
+   "IMG_5644: Voület Antichi Giochi Piemontesi $13.99"
+  ],
+  "regular price taken": [],
+  "quoted price taken": [],
+  "paired with wrong wine": [],
+  "left blank": [],
+  "misread": [
+   "IMG_5641: Paxis Red Blend 2021 $10.39 — read \"Paxis Red Blend\" $10.19"
+  ]
+ },
+ "list": [
+  {
+   "id": "IMG_5630-1.1",
+   "cause": "tag not in the photo",
+   "key": "Ruinart (white second-skin case)",
+   "price": null,
+   "read": {
+    "name": "Ruinart Rosé",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5630-2.1",
+   "cause": "tag not in the photo",
+   "key": "Lancelot-Courtois Brut Blanc de Blancs Grand Cru à Cramant",
+   "price": null,
+   "read": {
+    "name": "Lancelot-Courtois Brut Blanc de Blancs à Cramant Grand Cru",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5630-2.2",
+   "cause": "tag not in the photo",
+   "key": "A. Margaine Le Brut Premier Cru",
+   "price": null,
+   "read": {
+    "name": "A. Margaine Le Brut Premier Cru",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5628-1.1",
+   "cause": "tag not in the photo",
+   "key": "Adega Cooperativa Vidigueira Conde da Vidigueira Reserva",
+   "price": null,
+   "read": {
+    "name": "Conde da Vidigueira Reserva",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5628-1.4",
+   "cause": "tag unreadable",
+   "key": "Pepe Mendoza Casa Agrícola La Viña de Ma... 2022",
+   "price": null,
+   "read": {
+    "name": "Pepe Mendoza La Viña de Maderas 2022",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5631-1.1",
+   "cause": "tag not in the photo",
+   "key": "Unknown wine (white label, cut off at left edge)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5631-2.1",
+   "cause": "tag not in the photo",
+   "key": "Unidentified wine (labels not visible)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5632-2.1",
+   "cause": "tag unreadable",
+   "key": "Borgo Paglianetto Petrara Verdicchio di Matelica",
+   "price": null,
+   "read": {
+    "name": "Borgo Paglianetto Petrara Verdicchio di Matelica",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5632-2.2",
+   "cause": "tag not in the photo",
+   "key": "La Spinetta Ca' di Pian Barbera d'Asti Superiore 2023",
+   "price": null,
+   "read": {
+    "name": "La Spinetta Ca' di Pian Barbera d'Asti Superiore 2023",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5632-3.1",
+   "cause": "tag not in the photo",
+   "key": "Marziano Abbona San Luigi Dogliani 2025",
+   "price": null,
+   "read": {
+    "name": "Marziano Abbona San Luigi Dogliani 2025",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5634-3.5",
+   "cause": "tag not in the photo",
+   "key": "Ogier Châteauneuf-du-Pape 2022",
+   "price": null,
+   "read": {
+    "name": "Ogier Châteauneuf-du-Pape",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5634-5.5",
+   "cause": "tag not in the photo",
+   "key": "Domaine de Cristia Côtes du Rhône 2023",
+   "price": null,
+   "read": {
+    "name": "Cristia Côtes du Rhône",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5635-1.1",
+   "cause": "tag not in the photo",
+   "key": "Unknown wine (partial bottle at left edge)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5636-1.1",
+   "cause": "tag not in the photo",
+   "key": "Château Recougne Bordeaux Supérieur 2022",
+   "price": null,
+   "read": {
+    "name": "Château Recougne Bordeaux Supérieur 2022",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5636-2.1",
+   "cause": "tag not in the photo",
+   "key": "Louis Jadot Mâcon-Villages Chardonnay 2025",
+   "price": null,
+   "read": {
+    "name": "Louis Jadot Mâcon-Villages Chardonnay 2025",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5636-2.2",
+   "cause": "tag unreadable",
+   "key": "Unidentified wine (tag cut off)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5636-2.3",
+   "cause": "tag not in the photo",
+   "key": "Louis Jadot Chardonnay Bourgogne 2025",
+   "price": null,
+   "read": {
+    "name": "Louis Jadot Chardonnay Bourgogne 2025",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5636-2.4",
+   "cause": "tag not in the photo",
+   "key": "Louis Jadot Pouilly-Fuissé 2024",
+   "price": null,
+   "read": {
+    "name": "Louis Jadot Pouilly-Fuissé 2024",
+    "price": 37.99
+   }
+  },
+  {
+   "id": "IMG_5637-1.1",
+   "cause": "tag not in the photo",
+   "key": "Black Elephant Vintners Two Dogs, a Peacock & a Horse Sauvignon Blanc 2025",
+   "price": null,
+   "read": {
+    "name": "Black Elephant Vintners Two Dogs, a Peacock & a Horse Sauvignon Blanc 2025",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5637-3.1",
+   "cause": "tag not in the photo",
+   "key": "Farrington Sauvignon Blanc 2025",
+   "price": null,
+   "read": {
+    "name": "Farrington Sauvignon Blanc 2025",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5637-3.2",
+   "cause": "tag not in the photo",
+   "key": "Painted Wolf (The Den?)",
+   "price": null,
+   "read": {
+    "name": "Painted Wolf",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5637-3.3",
+   "cause": "tag not in the photo",
+   "key": "Black Pearl",
+   "price": null,
+   "read": {
+    "name": "Black Pearl",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5637-3.4",
+   "cause": "tag not in the photo",
+   "key": "The Beachhouse Sauvignon Blanc 2025",
+   "price": null,
+   "read": {
+    "name": "The Beachhouse Sauvignon Blanc 2025",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5638-1.6",
+   "cause": "not read",
+   "key": "Casa Canevel Prosecco Rosé",
+   "price": 13.99,
+   "read": null
+  },
+  {
+   "id": "IMG_5640-4.1",
+   "cause": "tag not in the photo",
+   "key": "Coucou",
+   "price": null,
+   "read": {
+    "name": "Coucou",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5639-1.1",
+   "cause": "tag not in the photo",
+   "key": "Conde Valdemar Rosé Rioja",
+   "price": null,
+   "read": {
+    "name": "Conde Valdemar Rose",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5641-1.1",
+   "cause": "tag not in the photo",
+   "key": "Mitravelas Red on Black Nemea",
+   "price": null,
+   "read": {
+    "name": "Red on Black",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5641-1.2",
+   "cause": "tag not in the photo",
+   "key": "Solar de Becquer Reserva 2015",
+   "price": null,
+   "read": {
+    "name": "Solar de Becquer Reserva 2015",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5641-2.1",
+   "cause": "tag unreadable",
+   "key": "Montecillo Reserva Rioja 2021",
+   "price": null,
+   "read": {
+    "name": "Montecillo Rioja Reserva 2021",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5641-3.1",
+   "cause": "tag not in the photo",
+   "key": "Ontañón Crianza Rioja 2021",
+   "price": null,
+   "read": {
+    "name": "Ontañón Crianza 2021",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5641-4.5",
+   "cause": "misread",
+   "key": "Paxis Red Blend 2021",
+   "price": 10.39,
+   "read": {
+    "name": "Paxis Red Blend",
+    "price": 10.19
+   }
+  },
+  {
+   "id": "IMG_5642-1.1",
+   "cause": "tag not in the photo",
+   "key": "Single Vineyard Tempranillo 2022 (producer unreadable, 'V' label)",
+   "price": null,
+   "read": {
+    "name": "Volver Single Vineyard Tempranillo 2022",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5642-3.1",
+   "cause": "tag not in the photo",
+   "key": "Ramón Bilbao Verdejo 2022",
+   "price": null,
+   "read": {
+    "name": "Ramón Bilbao Verdejo 2022",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5642-4.1",
+   "cause": "tag not in the photo",
+   "key": "La Maldita Garnacha Rioja 2024",
+   "price": null,
+   "read": {
+    "name": "La Maldita Garnacha Rioja 2024",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5642-4.4",
+   "cause": "tag not in the photo",
+   "key": "Abadía de San Campio Albariño",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5643-1.1",
+   "cause": "tag not in the photo",
+   "key": "Minuty Côtes de Provence 2025",
+   "price": null,
+   "read": {
+    "name": "M de Minuty",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5643-1.8",
+   "cause": "tag not in the photo",
+   "key": "Unidentified wine (cut by right edge)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5643-2.1",
+   "cause": "tag not in the photo",
+   "key": "Rosé, Côtes de Provence (producer unreadable)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5643-2.10",
+   "cause": "tag not in the photo",
+   "key": "Unidentified wine (right edge)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5643-3.1",
+   "cause": "tag not in the photo",
+   "key": "Whispering Angel rosé (label partly read)",
+   "price": null,
+   "read": {
+    "name": "Whispering Angel Rosé",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5643-3.9",
+   "cause": "tag not in the photo",
+   "key": "Unknown wine 'CLO...'",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5643-3.10",
+   "cause": "not read",
+   "key": "Clos Marsalette Pessac-Léognan Rouge 2021",
+   "price": 37.99,
+   "read": null
+  },
+  {
+   "id": "IMG_5643-4.1",
+   "cause": "tag not in the photo",
+   "key": "E. Guigal Côtes du Rhône Rosé",
+   "price": null,
+   "read": {
+    "name": "E. Guigal Côtes du Rhône Rosé",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5643-5.1",
+   "cause": "tag not in the photo",
+   "key": "Unidentified wine (gold neck drawing)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5643-5.2",
+   "cause": "tag not in the photo",
+   "key": "Unidentified wine",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5643-5.3",
+   "cause": "tag not in the photo",
+   "key": "Unidentified wine (dark bottle, black screwcap)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5643-5.4",
+   "cause": "tag not in the photo",
+   "key": "Unidentified white wine (blue capsule, white label)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5643-5.5",
+   "cause": "tag not in the photo",
+   "key": "Unidentified wine with 'B' label (green bottle)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5643-added.1",
+   "cause": "tag not in the photo",
+   "key": "Château Thieuley Génération III Bordeaux Rouge 2022",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5644-1.1",
+   "cause": "tag not in the photo",
+   "key": "Unknown wine (orange/white label, partly visible)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5644-3.1",
+   "cause": "tag not in the photo",
+   "key": "Pra Staforte Soave Classico 2022",
+   "price": null,
+   "read": {
+    "name": "Prà Staforte Soave Classico 2022",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5644-3.5",
+   "cause": "tag not in the photo",
+   "key": "Ca' di Pian Barbera d'Asti Superiore 2023",
+   "price": null,
+   "read": {
+    "name": "Ca' di Pian Barbera d'Asti Superiore 2023",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5644-3.9",
+   "cause": "tag unreadable",
+   "key": "Cantina Andriano (unidentified wine, label cut off)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5644-5.2",
+   "cause": "not read",
+   "key": "Voület Antichi Giochi Piemontesi",
+   "price": 13.99,
+   "read": null
+  }
+ ]
+}
