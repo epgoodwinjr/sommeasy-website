@@ -1,0 +1,788 @@
+{
+ "distinctWines": 205,
+ "repeated": 26,
+ "summary": {
+  "A3": {
+   "compared": 22,
+   "closeRight": 20,
+   "wideRight": 21,
+   "eitherRight": 21,
+   "displayRight": 6,
+   "displayOf": 6,
+   "shelfRight": 6,
+   "shelfOf": 6
+  },
+  "A3b": {
+   "compared": 22,
+   "closeRight": 21,
+   "wideRight": 17,
+   "eitherRight": 22,
+   "displayRight": 6,
+   "displayOf": 6,
+   "shelfRight": 6,
+   "shelfOf": 6
+  },
+  "A4": {
+   "compared": 22,
+   "closeRight": 22,
+   "wideRight": 21,
+   "eitherRight": 22,
+   "displayRight": 6,
+   "displayOf": 6,
+   "shelfRight": 6,
+   "shelfOf": 6
+  }
+ },
+ "wines": [
+  {
+   "name": "Mirafiore Barolo 2022",
+   "views": [
+    {
+     "photo": "IMG_5629",
+     "layout": "floor displays",
+     "winesInPhoto": 2,
+     "tag": true,
+     "price": 32.99,
+     "item_code": null,
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    },
+    {
+     "photo": "IMG_5634",
+     "layout": "shelves",
+     "winesInPhoto": 22,
+     "tag": true,
+     "price": 32.99,
+     "item_code": null,
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    }
+   ],
+   "keyDisagrees": false
+  },
+  {
+   "name": "Cascina Chicco Barolo Rocche di Castelletto 2021",
+   "views": [
+    {
+     "photo": "IMG_5629",
+     "layout": "floor displays",
+     "winesInPhoto": 2,
+     "tag": true,
+     "price": 39.99,
+     "item_code": "100067108",
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    },
+    {
+     "photo": "IMG_5634",
+     "layout": "shelves",
+     "winesInPhoto": 22,
+     "tag": true,
+     "price": 39.99,
+     "item_code": null,
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    }
+   ],
+   "keyDisagrees": false
+  },
+  {
+   "name": "Conde Valdemar Reserva 2018",
+   "views": [
+    {
+     "photo": "IMG_5628",
+     "layout": "floor displays",
+     "winesInPhoto": 4,
+     "tag": true,
+     "price": 19.99,
+     "item_code": "100049989",
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    },
+    {
+     "photo": "IMG_5634",
+     "layout": "shelves",
+     "winesInPhoto": 22,
+     "tag": true,
+     "price": 19.99,
+     "item_code": null,
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    }
+   ],
+   "keyDisagrees": false
+  },
+  {
+   "name": "Hermanos Hernáiz El Jardín de La Emperatriz Tinto 2021",
+   "views": [
+    {
+     "photo": "IMG_5628",
+     "layout": "floor displays",
+     "winesInPhoto": 4,
+     "tag": true,
+     "price": 13.99,
+     "item_code": "100053332",
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    },
+    {
+     "photo": "IMG_5634",
+     "layout": "shelves",
+     "winesInPhoto": 22,
+     "tag": true,
+     "price": 13.99,
+     "item_code": null,
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    }
+   ],
+   "keyDisagrees": false
+  },
+  {
+   "name": "Pepe Mendoza Casa Agrícola La Viña de Ma... 2022",
+   "views": [
+    {
+     "photo": "IMG_5628",
+     "layout": "floor displays",
+     "winesInPhoto": 4,
+     "tag": true,
+     "price": null,
+     "item_code": "100053313",
+     "A3": "wrong",
+     "A3b": "wrong",
+     "A4": "blank"
+    },
+    {
+     "photo": "IMG_5635",
+     "layout": "shelves",
+     "winesInPhoto": 16,
+     "tag": true,
+     "price": 14.99,
+     "item_code": null,
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    }
+   ],
+   "keyDisagrees": false
+  },
+  {
+   "name": "GD Vajra Albe Barolo 2022",
+   "views": [
+    {
+     "photo": "IMG_5631",
+     "layout": "shelves",
+     "winesInPhoto": 4,
+     "tag": true,
+     "price": 42.99,
+     "item_code": "100066212",
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    },
+    {
+     "photo": "IMG_5632",
+     "layout": "shelves",
+     "winesInPhoto": 22,
+     "tag": true,
+     "price": 42.99,
+     "item_code": "100066212",
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    },
+    {
+     "photo": "IMG_5644",
+     "layout": "shelves",
+     "winesInPhoto": 34,
+     "tag": true,
+     "price": 42.99,
+     "item_code": null,
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    }
+   ],
+   "keyDisagrees": false
+  },
+  {
+   "name": "Cantina Andriano Pinot Noir",
+   "views": [
+    {
+     "photo": "IMG_5631",
+     "layout": "shelves",
+     "winesInPhoto": 4,
+     "tag": true,
+     "price": 24.99,
+     "item_code": "100069071",
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    },
+    {
+     "photo": "IMG_5632",
+     "layout": "shelves",
+     "winesInPhoto": 22,
+     "tag": true,
+     "price": 24.99,
+     "item_code": null,
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    },
+    {
+     "photo": "IMG_5644",
+     "layout": "shelves",
+     "winesInPhoto": 34,
+     "tag": true,
+     "price": 24.99,
+     "item_code": null,
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    }
+   ],
+   "keyDisagrees": false
+  },
+  {
+   "name": "Domenico Clerico Barolo del Comune di Monforte d'Alba 2021",
+   "views": [
+    {
+     "photo": "IMG_5632",
+     "layout": "shelves",
+     "winesInPhoto": 22,
+     "tag": true,
+     "price": 54.99,
+     "item_code": null,
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    },
+    {
+     "photo": "IMG_5644",
+     "layout": "shelves",
+     "winesInPhoto": 34,
+     "tag": true,
+     "price": 54.99,
+     "item_code": null,
+     "A3": "right",
+     "A3b": "wrong",
+     "A4": "right"
+    }
+   ],
+   "keyDisagrees": false
+  },
+  {
+   "name": "Bruno Rocca Barbaresco Currà 2022",
+   "views": [
+    {
+     "photo": "IMG_5632",
+     "layout": "shelves",
+     "winesInPhoto": 22,
+     "tag": true,
+     "price": 74.99,
+     "item_code": null,
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    },
+    {
+     "photo": "IMG_5644",
+     "layout": "shelves",
+     "winesInPhoto": 34,
+     "tag": true,
+     "price": 74.99,
+     "item_code": null,
+     "A3": "right",
+     "A3b": "not read",
+     "A4": "right"
+    }
+   ],
+   "keyDisagrees": false
+  },
+  {
+   "name": "Bruno Rocca Barbaresco Rabajà 2022",
+   "views": [
+    {
+     "photo": "IMG_5632",
+     "layout": "shelves",
+     "winesInPhoto": 22,
+     "tag": true,
+     "price": 74.99,
+     "item_code": null,
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    },
+    {
+     "photo": "IMG_5644",
+     "layout": "shelves",
+     "winesInPhoto": 34,
+     "tag": true,
+     "price": 74.99,
+     "item_code": null,
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    }
+   ],
+   "keyDisagrees": false
+  },
+  {
+   "name": "Masi Riserva Costasera Amarone della Valpolicella Classico Riserva 2019",
+   "views": [
+    {
+     "photo": "IMG_5632",
+     "layout": "shelves",
+     "winesInPhoto": 22,
+     "tag": true,
+     "price": 99.99,
+     "item_code": null,
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    },
+    {
+     "photo": "IMG_5644",
+     "layout": "shelves",
+     "winesInPhoto": 34,
+     "tag": true,
+     "price": 99.99,
+     "item_code": null,
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    }
+   ],
+   "keyDisagrees": false
+  },
+  {
+   "name": "Borgo Paglianetto Petrara Verdicchio di Matelica",
+   "views": [
+    {
+     "photo": "IMG_5632",
+     "layout": "shelves",
+     "winesInPhoto": 22,
+     "tag": true,
+     "price": null,
+     "item_code": null,
+     "A3": "blank",
+     "A3b": "blank",
+     "A4": "blank"
+    },
+    {
+     "photo": "IMG_5644",
+     "layout": "shelves",
+     "winesInPhoto": 34,
+     "tag": true,
+     "price": 17.99,
+     "item_code": null,
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    }
+   ],
+   "keyDisagrees": false
+  },
+  {
+   "name": "La Spinetta Ca' di Pian Barbera d'Asti Superiore 2023",
+   "views": [
+    {
+     "photo": "IMG_5632",
+     "layout": "shelves",
+     "winesInPhoto": 22,
+     "tag": false,
+     "price": null,
+     "item_code": null,
+     "A3": "blank",
+     "A3b": "blank",
+     "A4": "blank"
+    },
+    {
+     "photo": "IMG_5644",
+     "layout": "shelves",
+     "winesInPhoto": 34,
+     "tag": false,
+     "price": null,
+     "item_code": null,
+     "A3": "wrong",
+     "A3b": "wrong",
+     "A4": "blank"
+    }
+   ],
+   "keyDisagrees": false
+  },
+  {
+   "name": "Paolo Conterno Riva del Bric Barolo 2018",
+   "views": [
+    {
+     "photo": "IMG_5632",
+     "layout": "shelves",
+     "winesInPhoto": 22,
+     "tag": true,
+     "price": 39.99,
+     "item_code": "100069712",
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    },
+    {
+     "photo": "IMG_5644",
+     "layout": "shelves",
+     "winesInPhoto": 34,
+     "tag": true,
+     "price": 39.99,
+     "item_code": null,
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    }
+   ],
+   "keyDisagrees": false
+  },
+  {
+   "name": "Marziano Abbona San Luigi Dogliani 2025",
+   "views": [
+    {
+     "photo": "IMG_5632",
+     "layout": "shelves",
+     "winesInPhoto": 22,
+     "tag": false,
+     "price": null,
+     "item_code": null,
+     "A3": "blank",
+     "A3b": "blank",
+     "A4": "blank"
+    },
+    {
+     "photo": "IMG_5644",
+     "layout": "shelves",
+     "winesInPhoto": 34,
+     "tag": true,
+     "price": 19.99,
+     "item_code": null,
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    }
+   ],
+   "keyDisagrees": false
+  },
+  {
+   "name": "G.D. Vajra Dolcetto d'Alba 2025",
+   "views": [
+    {
+     "photo": "IMG_5632",
+     "layout": "shelves",
+     "winesInPhoto": 22,
+     "tag": true,
+     "price": 19.99,
+     "item_code": "100066219",
+     "A3": "right",
+     "A3b": "wrong",
+     "A4": "right"
+    },
+    {
+     "photo": "IMG_5644",
+     "layout": "shelves",
+     "winesInPhoto": 34,
+     "tag": true,
+     "price": 19.99,
+     "item_code": null,
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    }
+   ],
+   "keyDisagrees": false
+  },
+  {
+   "name": "G.D. Vajra Barbera d'Alba 2025",
+   "views": [
+    {
+     "photo": "IMG_5632",
+     "layout": "shelves",
+     "winesInPhoto": 22,
+     "tag": true,
+     "price": 24.99,
+     "item_code": "100066226",
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    },
+    {
+     "photo": "IMG_5644",
+     "layout": "shelves",
+     "winesInPhoto": 34,
+     "tag": true,
+     "price": 24.99,
+     "item_code": null,
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    }
+   ],
+   "keyDisagrees": false
+  },
+  {
+   "name": "G.D. Vajra Langhe Nebbiolo 2025",
+   "views": [
+    {
+     "photo": "IMG_5632",
+     "layout": "shelves",
+     "winesInPhoto": 22,
+     "tag": true,
+     "price": 24.99,
+     "item_code": "100066214",
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    },
+    {
+     "photo": "IMG_5644",
+     "layout": "shelves",
+     "winesInPhoto": 34,
+     "tag": true,
+     "price": 24.99,
+     "item_code": null,
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    }
+   ],
+   "keyDisagrees": false
+  },
+  {
+   "name": "Allegrini Palazzo della Torre Veronese 2023",
+   "views": [
+    {
+     "photo": "IMG_5632",
+     "layout": "shelves",
+     "winesInPhoto": 22,
+     "tag": true,
+     "price": 17.99,
+     "item_code": "100063804",
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    },
+    {
+     "photo": "IMG_5644",
+     "layout": "shelves",
+     "winesInPhoto": 34,
+     "tag": true,
+     "price": 17.99,
+     "item_code": null,
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    }
+   ],
+   "keyDisagrees": false
+  },
+  {
+   "name": "Antichi Giochi Piemontesi Voület Casorzo",
+   "views": [
+    {
+     "photo": "IMG_5632",
+     "layout": "shelves",
+     "winesInPhoto": 22,
+     "tag": true,
+     "price": 13.99,
+     "item_code": "35434",
+     "A3": "blank",
+     "A3b": "right",
+     "A4": "right"
+    },
+    {
+     "photo": "IMG_5644",
+     "layout": "shelves",
+     "winesInPhoto": 34,
+     "tag": true,
+     "price": 13.99,
+     "item_code": null,
+     "A3": "blank",
+     "A3b": "not read",
+     "A4": "not read"
+    }
+   ],
+   "keyDisagrees": false
+  },
+  {
+   "name": "Michele Chiarlo Le Orme Barbera d'Asti",
+   "views": [
+    {
+     "photo": "IMG_5632",
+     "layout": "shelves",
+     "winesInPhoto": 22,
+     "tag": true,
+     "price": 17.99,
+     "item_code": "100013003",
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    },
+    {
+     "photo": "IMG_5644",
+     "layout": "shelves",
+     "winesInPhoto": 34,
+     "tag": true,
+     "price": 17.99,
+     "item_code": null,
+     "A3": "right",
+     "A3b": "blank",
+     "A4": "right"
+    }
+   ],
+   "keyDisagrees": false
+  },
+  {
+   "name": "Pico Maccario Lavignone Barbera d'Asti 2024",
+   "views": [
+    {
+     "photo": "IMG_5632",
+     "layout": "shelves",
+     "winesInPhoto": 22,
+     "tag": true,
+     "price": 14.99,
+     "item_code": "100067196",
+     "A3": "wrong",
+     "A3b": "right",
+     "A4": "right"
+    },
+    {
+     "photo": "IMG_5644",
+     "layout": "shelves",
+     "winesInPhoto": 34,
+     "tag": true,
+     "price": 14.99,
+     "item_code": null,
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    }
+   ],
+   "keyDisagrees": false
+  },
+  {
+   "name": "Villa Sparina Piemonte Barbera 2024",
+   "views": [
+    {
+     "photo": "IMG_5632",
+     "layout": "shelves",
+     "winesInPhoto": 22,
+     "tag": true,
+     "price": 16.99,
+     "item_code": "100066381",
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    },
+    {
+     "photo": "IMG_5644",
+     "layout": "shelves",
+     "winesInPhoto": 34,
+     "tag": true,
+     "price": 16.99,
+     "item_code": null,
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    }
+   ],
+   "keyDisagrees": false
+  },
+  {
+   "name": "Malvirà San Michele Barbera d'Alba Superiore 2020",
+   "views": [
+    {
+     "photo": "IMG_5632",
+     "layout": "shelves",
+     "winesInPhoto": 22,
+     "tag": true,
+     "price": 19.99,
+     "item_code": "100063999",
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    },
+    {
+     "photo": "IMG_5644",
+     "layout": "shelves",
+     "winesInPhoto": 34,
+     "tag": true,
+     "price": 19.99,
+     "item_code": null,
+     "A3": "right",
+     "A3b": "blank",
+     "A4": "right"
+    }
+   ],
+   "keyDisagrees": false
+  },
+  {
+   "name": "Château Haut-Maurac Cru Bourgeois Médoc 2022",
+   "views": [
+    {
+     "photo": "IMG_5638",
+     "layout": "floor displays",
+     "winesInPhoto": 6,
+     "tag": true,
+     "price": 14.99,
+     "item_code": null,
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    },
+    {
+     "photo": "IMG_5634",
+     "layout": "shelves",
+     "winesInPhoto": 22,
+     "tag": true,
+     "price": 14.99,
+     "item_code": null,
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    }
+   ],
+   "keyDisagrees": false
+  },
+  {
+   "name": "Château Courac Blanc Laudun Côtes du Rhône Villages 2023",
+   "views": [
+    {
+     "photo": "IMG_5638",
+     "layout": "floor displays",
+     "winesInPhoto": 6,
+     "tag": true,
+     "price": 14.99,
+     "item_code": null,
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    },
+    {
+     "photo": "IMG_5635",
+     "layout": "shelves",
+     "winesInPhoto": 16,
+     "tag": true,
+     "price": 14.99,
+     "item_code": null,
+     "A3": "right",
+     "A3b": "right",
+     "A4": "right"
+    }
+   ],
+   "keyDisagrees": false
+  }
+ ]
+}

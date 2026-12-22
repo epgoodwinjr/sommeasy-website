@@ -36,10 +36,12 @@ export { Anthropic };
 export const PRICES = {
   "claude-sonnet-4-6": { input: 3, output: 15, source: "rateLimit.js" },
   "claude-sonnet-5-5": { input: 2, output: 10, source: "published price" },
+  "claude-sonnet-5-6": { input: 2, output: 10, source: "published price" },
   "claude-opus-5-5": { input: 4, output: 20, source: "published price" },
 };
 export function costUSD(model, usage) {
-  const p = PRICES[model] || PRICES["claude-sonnet-4-6"];
+  const p = PRICES[model];
+  if (!p) throw new Error(`no price for ${model} in PRICES`);
   const inTok = (usage.input_tokens || 0) + (usage.cache_read_input_tokens || 0) + (usage.cache_creation_input_tokens || 0);
   return (inTok * p.input + (usage.output_tokens || 0) * p.output) / 1e6;
 }
@@ -92,7 +94,8 @@ export async function call({ model, system, content, schema, maxTokens = 16000, 
   if (!res) return { label, model, seconds, error, usage: null, cost: 0, text: "", json: null };
   const text = res.content.filter((b) => b.type === "text").map((b) => b.text).join("");
   let json = null;
-  try { json = JSON.parse(text); } catch { /* recorded as text */ }
+  // A refusal or a reply that never matched the schema is not an answer
+  if (!["refusal", "schema_enforcement_failed"].includes(res.stop_reason)) try { json = JSON.parse(text); } catch { /* recorded as text */ }
   const usage = res.usage;
   return {
     label, model: res.model, seconds, error: null, stop_reason: res.stop_reason,

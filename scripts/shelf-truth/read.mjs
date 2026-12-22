@@ -1,6 +1,6 @@
 // Read every photo with one setup and keep what came back.
 //
-//   node scripts/shelf-truth/read.mjs <work-dir> <A1|A2|A3> [only]
+//   node scripts/shelf-truth/read.mjs <work-dir> <A1|A2|A3|A3b|A4> [only, comma-separated]
 //
 //   A1  today's scanner as production runs it: compress-a1.mjs's image
 //       (MatchList's compressImage: 1200px, quality 0.7) through the REAL
@@ -13,6 +13,10 @@
 //       at once; the halves merged.
 //   A3  the shelf brief on claude-sonnet-5-5 (high-resolution tier, ≤2576px,
 //       ≤4784 visual tokens), the whole photo, thinking off.
+//   A3b A3 with the round-two brief (SHELF_BRIEF_2).
+//   A4  the round-two brief on claude-sonnet-5-6: the same image limits and
+//       prices as 5.5 (docs, Dec 2026). Its thinking can't be turned off, so it
+//       runs at low effort, the nearest thing to A3's.
 //
 // Writes <work-dir>/reading-<setup>.json. Seconds are wall time per photo (for
 // A2, the slower of the two halves). Only api.anthropic.com is contacted.
@@ -20,11 +24,11 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { REPO, call, imageJobs, b64, pool, resizedSize, TIERS, costUSD, visualTokens } from "./lib.mjs";
-import { SHELF_BRIEF, SHELF_SCHEMA } from "./brief.mjs";
+import { SHELF_BRIEF, SHELF_SCHEMA, SHELF_BRIEF_2, SHELF_SCHEMA_2 } from "./brief.mjs";
 import { mergeReadings } from "./match.mjs";
 
 const [work, setup, only] = process.argv.slice(2);
-if (!work || !["A1", "A2", "A3"].includes(setup)) { console.error("usage: node read.mjs <work-dir> <A1|A2|A3> [only]"); process.exit(1); }
+if (!work || !["A1", "A2", "A3", "A3b", "A4"].includes(setup)) { console.error("usage: node read.mjs <work-dir> <A1|A2|A3|A3b|A4> [only]"); process.exit(1); }
 const { photos } = JSON.parse(readFileSync(join(work, "photos.json"), "utf8"));
 const { CLAUDE_MODEL } = await import(new URL("src/lib/anthropicConfig.js", REPO).href);
 const dir = join(work, `img-${setup}`);
@@ -102,14 +106,20 @@ async function readA2(photo) {
   };
 }
 
-async function readA3(photo) {
-  const model = "claude-sonnet-5-5";
+// The whole photo in one call
+const WHOLE = {
+  A3: { model: "claude-sonnet-5-5", brief: SHELF_BRIEF, schema: SHELF_SCHEMA, maxTokens: 12000, thinking: { type: "between_tools" } },
+  A3b: { model: "claude-sonnet-5-5", brief: SHELF_BRIEF_2, schema: SHELF_SCHEMA_2, maxTokens: 16000, thinking: { type: "between_tools" } },
+  A4: { model: "claude-sonnet-5-6", brief: SHELF_BRIEF_2, schema: SHELF_SCHEMA_2, maxTokens: 24000, effort: "low" },
+};
+async function readWhole(photo) {
+  const { model, brief, schema, ...options } = WHOLE[setup];
   const [w, h] = resizedSize(photo.width, photo.height, TIERS.high);
   const path = join(dir, `${photo.stem}.jpg`);
   imageJobs([{ src: join(work, "clean", `${photo.stem}.jpg`), dst: path, size: [w, h], quality: 90 }]);
   const r = await call({
-    model, schema: SHELF_SCHEMA, maxTokens: 12000, thinking: { type: "between_tools" }, label: photo.stem,
-    content: [{ type: "image", source: { type: "base64", media_type: "image/jpeg", data: b64(path) } }, { type: "text", text: SHELF_BRIEF }],
+    model, schema, ...options, label: photo.stem,
+    content: [{ type: "image", source: { type: "base64", media_type: "image/jpeg", data: b64(path) } }, { type: "text", text: brief }],
   });
   return {
     page_kind: r.json?.page_kind || null, wines: r.json?.wines || [], seconds: r.seconds, usage: r.usage, cost: r.cost, model: r.model,
@@ -117,8 +127,9 @@ async function readA3(photo) {
   };
 }
 
-const reader = { A1: readA1, A2: readA2, A3: readA3 }[setup];
-const todo = photos.filter((p) => !only || p.stem.includes(only));
+const reader = { A1: readA1, A2: readA2 }[setup] || readWhole;
+const wanted = (only || "").split(",").filter(Boolean);
+const todo = photos.filter((p) => !wanted.length || wanted.some((o) => p.stem.includes(o)));
 // A1 one at a time (the fetch capture is ordered); the others three at once
 const results = await pool(todo, setup === "A1" ? 1 : 3, async (p) => {
   const r = await reader(p);
@@ -129,7 +140,7 @@ const results = await pool(todo, setup === "A1" ? 1 : 3, async (p) => {
 const file = join(work, `reading-${setup}.json`);
 let out = { setup, photos: {} };
 try { out = JSON.parse(readFileSync(file, "utf8")); } catch { /* first run */ }
-out.model = setup === "A3" ? "claude-sonnet-5-5" : CLAUDE_MODEL;
+out.model = WHOLE[setup]?.model || CLAUDE_MODEL;
 for (const [stem, r] of results) out.photos[stem] = r;
 writeFileSync(file, JSON.stringify(out, null, 1) + "\n");
 const all = Object.values(out.photos);

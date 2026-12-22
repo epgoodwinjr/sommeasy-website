@@ -2,39 +2,60 @@
  "setup": "A3",
  "keyFile": "key-corrected.json",
  "bySize": {
-  "2576px": {
+  "over 2,000px": {
    "right": 131,
    "tag not in the photo": 26,
-   "tag too small to read": 3,
+   "tag unreadable": 3,
    "not read": 11,
+   "regular price taken": 0,
+   "quoted price taken": 0,
    "paired with wrong wine": 10,
    "left blank": 6,
    "misread": 0
   },
-  "1280px": {
+  "1,200–2,000px": {
    "right": 23,
    "tag not in the photo": 27,
-   "tag too small to read": 0,
+   "tag unreadable": 0,
    "not read": 9,
+   "regular price taken": 0,
+   "quoted price taken": 0,
    "paired with wrong wine": 4,
    "left blank": 13,
    "misread": 4
   },
-  "1024px": {
+  "under 1,200px": {
    "right": 0,
    "tag not in the photo": 42,
-   "tag too small to read": 0,
+   "tag unreadable": 0,
    "not read": 1,
+   "regular price taken": 0,
+   "quoted price taken": 0,
    "paired with wrong wine": 0,
    "left blank": 0,
    "misread": 0
   }
  },
+ "byLayout": {
+  "shelves": {
+   "right": 154,
+   "tag not in the photo": 95,
+   "tag unreadable": 3,
+   "not read": 21,
+   "regular price taken": 0,
+   "quoted price taken": 0,
+   "paired with wrong wine": 14,
+   "left blank": 19,
+   "misread": 4
+  }
+ },
  "all": {
   "right": 154,
   "tag not in the photo": 95,
-  "tag too small to read": 3,
+  "tag unreadable": 3,
   "not read": 21,
+  "regular price taken": 0,
+  "quoted price taken": 0,
   "paired with wrong wine": 14,
   "left blank": 19,
   "misread": 4
@@ -51,7 +72,7 @@
    "IMG_5607: Unknown wine (tag only)",
    "IMG_5607: Unidentified white (label ends '...Village')"
   ],
-  "tag too small to read": [
+  "tag unreadable": [
    "IMG_5608: Poggio... Sangiovese",
    "IMG_5611: Elizabeth Spencer Cabernet Sauvignon Napa",
    "IMG_5612: Ferrari-Carano Chardonnay 2023 — read \"Ferrari-Carano Chardonnay 2023\" no price"
@@ -66,6 +87,8 @@
    "IMG_5611: Unknown Cabernet Sauvignon (bottles with partly hidden white labels) $24.99",
    "IMG_5615: Curator (red blend) $10.99"
   ],
+  "regular price taken": [],
+  "quoted price taken": [],
   "paired with wrong wine": [
    "IMG_5608: Araldica Albera Barbera d'Asti $18.49 — read \"Araldica Barbera d'Asti\" $18.99",
    "IMG_5607: Mary Taylor Anjou Blanc $17.99 — read \"Anjou Blanc\" $10.99",
@@ -92,5 +115,1339 @@
    "IMG_5615: Grayson Cellars $11.99 — read \"Rayson\" $11.95",
    "IMG_5615: ...n the Table Shiraz $16.99 — read \"Farm to Table Shiraz\" $16.95"
   ]
- }
+ },
+ "list": [
+  {
+   "id": "IMG_5608-1.1",
+   "cause": "left blank",
+   "key": "Barton & Guestier Vouvray",
+   "price": 19.99,
+   "read": {
+    "name": "Barton & Guestier Vouvray",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5608-1.5",
+   "cause": "tag not in the photo",
+   "key": "Domaine de la Rémejeanne Les Terrasses Côtes du Rhône",
+   "price": null,
+   "read": {
+    "name": "Domaine Remejeanne Les Terrasses Côtes du Rhône",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5608-1.7",
+   "cause": "tag not in the photo",
+   "key": "Produttori del Barbaresco",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5608-2.6",
+   "cause": "tag not in the photo",
+   "key": "Château Mont-Redon Châteauneuf-du-Pape 2022",
+   "price": null,
+   "read": {
+    "name": "Château Mont-Redon Châteauneuf-du-Pape 2022",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5608-2.10",
+   "cause": "tag not in the photo",
+   "key": "Borgo Scopeto (partial label)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5608-3.7",
+   "cause": "paired with wrong wine",
+   "key": "Araldica Albera Barbera d'Asti",
+   "price": 18.49,
+   "read": {
+    "name": "Araldica Barbera d'Asti",
+    "price": 18.99
+   }
+  },
+  {
+   "id": "IMG_5608-3.9",
+   "cause": "tag unreadable",
+   "key": "Poggio... Sangiovese",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5608-added.1",
+   "cause": "not read",
+   "key": "Chiara Condello Romagna Sangiovese Predappio",
+   "price": 24.99,
+   "read": null
+  },
+  {
+   "id": "IMG_5608-added.2",
+   "cause": "not read",
+   "key": "M. Chapoutier Belleruche Côtes du Rhône",
+   "price": 17.99,
+   "read": null
+  },
+  {
+   "id": "IMG_5607-1.1",
+   "cause": "tag not in the photo",
+   "key": "Unidentified wine (partial bottle at left edge)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5607-1.2",
+   "cause": "tag not in the photo",
+   "key": "Unidentified Burgundy (label partly reads 'Chablis ... Champréal'?)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5607-1.3",
+   "cause": "not read",
+   "key": "Laroche Chablis",
+   "price": 34.99,
+   "read": null
+  },
+  {
+   "id": "IMG_5607-2.7",
+   "cause": "tag not in the photo",
+   "key": "Unknown wine (tag only)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5607-3.1",
+   "cause": "tag not in the photo",
+   "key": "Unidentified white (label ends '...Village')",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5607-3.7",
+   "cause": "tag not in the photo",
+   "key": "Unidentified wine (right fixture)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5607-4.1",
+   "cause": "tag not in the photo",
+   "key": "J. de Villebois Pouilly-Fumé 2024",
+   "price": null,
+   "read": {
+    "name": "Pouilly-Fumé",
+    "price": 17.99
+   }
+  },
+  {
+   "id": "IMG_5607-4.2",
+   "cause": "paired with wrong wine",
+   "key": "Mary Taylor Anjou Blanc",
+   "price": 17.99,
+   "read": {
+    "name": "Anjou Blanc",
+    "price": 10.99
+   }
+  },
+  {
+   "id": "IMG_5607-4.3",
+   "cause": "not read",
+   "key": "Unidentified wine ($10.99 tag)",
+   "price": 10.99,
+   "read": null
+  },
+  {
+   "id": "IMG_5607-4.7",
+   "cause": "not read",
+   "key": "Côtes du Rhône Villages (producer unreadable)",
+   "price": 18.99,
+   "read": null
+  },
+  {
+   "id": "IMG_5611-1.1",
+   "cause": "left blank",
+   "key": "Oberon Cabernet Sauvignon Napa County 2023",
+   "price": 27.99,
+   "read": {
+    "name": "Oberon Napa County Cabernet Sauvignon 2022",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5611-1.2",
+   "cause": "tag not in the photo",
+   "key": "DAOU Cabernet Sauvignon Paso Robles 2022",
+   "price": null,
+   "read": {
+    "name": "Daou Cabernet Sauvignon Paso Robles 2022",
+    "price": 27.99
+   }
+  },
+  {
+   "id": "IMG_5611-1.8",
+   "cause": "tag unreadable",
+   "key": "Elizabeth Spencer Cabernet Sauvignon Napa",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5611-2.1",
+   "cause": "tag not in the photo",
+   "key": "Josh Cellars Reserve North Coast Cabernet Sauvignon",
+   "price": null,
+   "read": {
+    "name": "Josh Cellars Reserve North Coast Cabernet Sauvignon",
+    "price": 21.99
+   }
+  },
+  {
+   "id": "IMG_5611-2.2",
+   "cause": "left blank",
+   "key": "Cabernet Sauvignon Alexander Valley",
+   "price": 21.99,
+   "read": {
+    "name": "Michael David Cabernet Sauvignon",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5611-2.3",
+   "cause": "tag not in the photo",
+   "key": "CAMP Cabernet Sauvignon 2022 North Coast",
+   "price": null,
+   "read": {
+    "name": "Camp Cabernet Sauvignon North Coast",
+    "price": 22.99
+   }
+  },
+  {
+   "id": "IMG_5611-2.4",
+   "cause": "not read",
+   "key": "Ancient Peaks Cabernet Sauvignon Paso Robles",
+   "price": 22.99,
+   "read": null
+  },
+  {
+   "id": "IMG_5611-2.10",
+   "cause": "not read",
+   "key": "Unknown Cabernet Sauvignon (bottles with partly hidden white labels)",
+   "price": 24.99,
+   "read": null
+  },
+  {
+   "id": "IMG_5611-2.11",
+   "cause": "paired with wrong wine",
+   "key": "SIMI Cabernet Sauvignon",
+   "price": 19.99,
+   "read": {
+    "name": "Simi Cabernet Sauvignon",
+    "price": 24.99
+   }
+  },
+  {
+   "id": "IMG_5611-2.12",
+   "cause": "tag not in the photo",
+   "key": "Unknown Cabernet Sauvignon (label partly reads '...AGELS')",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5611-3.1",
+   "cause": "tag not in the photo",
+   "key": "Farm to Table (Fowles) Cabernet Sauvignon 2022",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5611-3.10",
+   "cause": "tag not in the photo",
+   "key": "Unknown wine (label partly visible, starts 'J...')",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5611-4.8",
+   "cause": "paired with wrong wine",
+   "key": "Alamos Cabernet Sauvignon",
+   "price": 14.99,
+   "read": {
+    "name": "Alamos Cabernet Sauvignon",
+    "price": 11.99
+   }
+  },
+  {
+   "id": "IMG_5611-4.9",
+   "cause": "paired with wrong wine",
+   "key": "Emiliana Natura Cabernet Sauvignon",
+   "price": 11.99,
+   "read": {
+    "name": "Natura Cabernet Sauvignon",
+    "price": 13.99
+   }
+  },
+  {
+   "id": "IMG_5611-4.10",
+   "cause": "left blank",
+   "key": "Rough Day Cabernet",
+   "price": 13.99,
+   "read": {
+    "name": "Rough Day Cabernet Sauvignon",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5612-1.1",
+   "cause": "tag not in the photo",
+   "key": "Frank Family Vineyards Carneros Pinot Noir 2021",
+   "price": null,
+   "read": {
+    "name": "Frank Family Vineyards Pinot Noir",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5612-1.7",
+   "cause": "tag unreadable",
+   "key": "Ferrari-Carano Chardonnay 2023",
+   "price": null,
+   "read": {
+    "name": "Ferrari-Carano Chardonnay 2023",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5612-4.1",
+   "cause": "tag not in the photo",
+   "key": "The Pinot Project Pinot Noir",
+   "price": null,
+   "read": {
+    "name": "The Pinot Project Pinot Noir",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5612-4.2",
+   "cause": "tag not in the photo",
+   "key": "Hahn Pinot Noir California",
+   "price": null,
+   "read": {
+    "name": "Hahn Pinot Noir",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5612-4.3",
+   "cause": "tag not in the photo",
+   "key": "Mark West Black Pinot Noir Central Coast",
+   "price": null,
+   "read": {
+    "name": "Mark West Black Pinot Noir",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5612-4.4",
+   "cause": "tag not in the photo",
+   "key": "Unidentified wine with rainbow geometric label",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5612-4.5",
+   "cause": "tag not in the photo",
+   "key": "Bacchus Ginger's Cuvée Pinot Noir California",
+   "price": null,
+   "read": {
+    "name": "Bacchus Pinot Noir Ginger's Cuvée",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5612-4.6",
+   "cause": "tag not in the photo",
+   "key": "Toad Hollow Pinot Noir",
+   "price": null,
+   "read": {
+    "name": "Toad Hollow Pinot Noir",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5612-4.7",
+   "cause": "tag not in the photo",
+   "key": "Ramsay Pinot Noir 2021",
+   "price": null,
+   "read": {
+    "name": "Ramsay Pinot Noir 2021",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5612-4.8",
+   "cause": "tag not in the photo",
+   "key": "Castle Rock Winery Chardonnay Central Coast",
+   "price": null,
+   "read": {
+    "name": "Castle Rock Chardonnay Central Coast",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5612-4.9",
+   "cause": "tag not in the photo",
+   "key": "Cupcake Vineyards Chardonnay Monterey County",
+   "price": null,
+   "read": {
+    "name": "Cupcake Chardonnay",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5612-4.10",
+   "cause": "tag not in the photo",
+   "key": "Unidentified white wine (label begins 'H...')",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5614-2.1",
+   "cause": "tag not in the photo",
+   "key": "Erath Oregon Pinot Noir 2023",
+   "price": null,
+   "read": {
+    "name": "Erath Oregon Pinot Noir 2023",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5614-4.2",
+   "cause": "paired with wrong wine",
+   "key": "Mark West Pinot Noir California 2024",
+   "price": 12.99,
+   "read": {
+    "name": "Mark West Pinot Noir 2024",
+    "price": 11.99
+   }
+  },
+  {
+   "id": "IMG_5614-4.3",
+   "cause": "paired with wrong wine",
+   "key": "Emiliana Natura Pinot Noir",
+   "price": 11.99,
+   "read": {
+    "name": "Natura Pinot Noir",
+    "price": 10.99
+   }
+  },
+  {
+   "id": "IMG_5614-4.4",
+   "cause": "paired with wrong wine",
+   "key": "Alias Pinot Noir 2024",
+   "price": 10.99,
+   "read": {
+    "name": "Alias Pinot Noir",
+    "price": 11.99
+   }
+  },
+  {
+   "id": "IMG_5614-4.5",
+   "cause": "left blank",
+   "key": "Angeline Vineyards Pinot Noir California",
+   "price": 11.99,
+   "read": {
+    "name": "Angeline Pinot Noir",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5615-1.1",
+   "cause": "left blank",
+   "key": "Decoy (Merlot?)",
+   "price": 15.99,
+   "read": {
+    "name": "Decoy Merlot",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5615-1.2",
+   "cause": "left blank",
+   "key": "Duckhorn Napa Valley (Merlot?)",
+   "price": 21.99,
+   "read": {
+    "name": "Duckhorn Merlot",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5615-1.3",
+   "cause": "paired with wrong wine",
+   "key": "Ancient Peaks Zinfandel",
+   "price": 22.49,
+   "read": {
+    "name": "Ancient Peaks Zinfandel",
+    "price": 21.99
+   }
+  },
+  {
+   "id": "IMG_5615-1.4",
+   "cause": "paired with wrong wine",
+   "key": "Rabble (Zinfandel?)",
+   "price": 34.99,
+   "read": {
+    "name": "Rabble Zinfandel",
+    "price": 22.49
+   }
+  },
+  {
+   "id": "IMG_5615-1.5",
+   "cause": "paired with wrong wine",
+   "key": "Seghesio Zinfandel",
+   "price": 27.99,
+   "read": {
+    "name": "Zinfandel Old Vine",
+    "price": 24.99
+   }
+  },
+  {
+   "id": "IMG_5615-1.6",
+   "cause": "tag not in the photo",
+   "key": "Crunchy Roastie",
+   "price": null,
+   "read": {
+    "name": "Crunchy Roastie",
+    "price": 27.99
+   }
+  },
+  {
+   "id": "IMG_5615-1.7",
+   "cause": "tag not in the photo",
+   "key": "Canyon ... Syrah (Vineyard designate)",
+   "price": null,
+   "read": {
+    "name": "Syrah",
+    "price": 15.79
+   }
+  },
+  {
+   "id": "IMG_5615-2.2",
+   "cause": "tag not in the photo",
+   "key": "Unidentified wine with green capsule and round green/red label",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5615-2.4",
+   "cause": "tag not in the photo",
+   "key": "Syrah (producer unreadable, white label)",
+   "price": null,
+   "read": {
+    "name": "Syrah",
+    "price": 24.99
+   }
+  },
+  {
+   "id": "IMG_5615-3.1",
+   "cause": "tag not in the photo",
+   "key": "...Terra (leftmost bottle, label partly cut)",
+   "price": null,
+   "read": {
+    "name": "Terra Merlot",
+    "price": 18.99
+   }
+  },
+  {
+   "id": "IMG_5615-3.2",
+   "cause": "misread",
+   "key": "Castle Rock Merlot",
+   "price": 18.99,
+   "read": {
+    "name": "Castle Rock Merlot",
+    "price": 23.99
+   }
+  },
+  {
+   "id": "IMG_5615-3.3",
+   "cause": "misread",
+   "key": "Bata Cap (bird label; name as read, uncertain)",
+   "price": 22.99,
+   "read": {
+    "name": "Gaia Cap",
+    "price": 18.49
+   }
+  },
+  {
+   "id": "IMG_5615-3.4",
+   "cause": "left blank",
+   "key": "Josh Cellars Merlot",
+   "price": 18.69,
+   "read": {
+    "name": "Josh Merlot",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5615-3.7",
+   "cause": "not read",
+   "key": "Curator (red blend)",
+   "price": 10.99,
+   "read": null
+  },
+  {
+   "id": "IMG_5615-4.1",
+   "cause": "left blank",
+   "key": "The Velvet Devil",
+   "price": 11.29,
+   "read": {
+    "name": "Velvet Devil Merlot",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5615-4.2",
+   "cause": "left blank",
+   "key": "Bogle Vineyards",
+   "price": 12.99,
+   "read": {
+    "name": "Bogle",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5615-4.3",
+   "cause": "misread",
+   "key": "Grayson Cellars",
+   "price": 11.99,
+   "read": {
+    "name": "Rayson",
+    "price": 11.95
+   }
+  },
+  {
+   "id": "IMG_5615-4.4",
+   "cause": "misread",
+   "key": "...n the Table Shiraz",
+   "price": 16.99,
+   "read": {
+    "name": "Farm to Table Shiraz",
+    "price": 16.95
+   }
+  },
+  {
+   "id": "IMG_5615-4.5",
+   "cause": "not read",
+   "key": "Bogle Vineyards",
+   "price": 13.99,
+   "read": null
+  },
+  {
+   "id": "IMG_5615-4.6",
+   "cause": "tag not in the photo",
+   "key": "Boom Boom",
+   "price": null,
+   "read": {
+    "name": "Boom Boom",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5615-4.7",
+   "cause": "tag not in the photo",
+   "key": "19 Crimes",
+   "price": null,
+   "read": {
+    "name": "19 Crimes",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5615-4.8",
+   "cause": "tag not in the photo",
+   "key": "Natura",
+   "price": null,
+   "read": {
+    "name": "Natura",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5616-1.1",
+   "cause": "tag not in the photo",
+   "key": "Unidentified blue-bottle rosé (left edge)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5616-1.2",
+   "cause": "tag not in the photo",
+   "key": "Gassier rosé",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5616-1.3",
+   "cause": "tag not in the photo",
+   "key": "Unidentified rosé (dark bottles, red capsules)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5616-1.4",
+   "cause": "tag not in the photo",
+   "key": "Decoy Rosé",
+   "price": null,
+   "read": {
+    "name": "Decoy Rosé",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5616-1.5",
+   "cause": "tag not in the photo",
+   "key": "M. Minuty rosé",
+   "price": null,
+   "read": {
+    "name": "Minuty Rosé",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5616-1.6",
+   "cause": "tag not in the photo",
+   "key": "Unidentified rosé with gold crest (possibly Whispering Angel)",
+   "price": null,
+   "read": {
+    "name": "Whispering Angel",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5616-1.7",
+   "cause": "tag not in the photo",
+   "key": "Unidentified rosé with floral label",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5616-1.8",
+   "cause": "tag not in the photo",
+   "key": "Unidentified rosé with orange 'Fresh & ...' label",
+   "price": null,
+   "read": {
+    "name": "Fresh Rosé",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5616-1.9",
+   "cause": "tag not in the photo",
+   "key": "Unidentified rosé in floral-printed bottles with checkered caps",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5616-1.10",
+   "cause": "tag not in the photo",
+   "key": "Unidentified sparkling rosé with gold foil (script label)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5616-1.11",
+   "cause": "tag not in the photo",
+   "key": "Unidentified sparkling rosé with pink foil",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5616-2.1",
+   "cause": "tag not in the photo",
+   "key": "Boutique rosé (producer unreadable)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5616-2.2",
+   "cause": "tag not in the photo",
+   "key": "Unknown rosé with red cross label",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5616-2.3",
+   "cause": "tag not in the photo",
+   "key": "Unknown rosé, clear bottle with embossed medallion",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5616-2.4",
+   "cause": "tag not in the photo",
+   "key": "Give You Bunches rosé",
+   "price": null,
+   "read": {
+    "name": "Love You Bunches Rosé",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5616-2.5",
+   "cause": "tag not in the photo",
+   "key": "Avaline Rosé",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5616-2.6",
+   "cause": "tag not in the photo",
+   "key": "The Pinot Project Rosé",
+   "price": null,
+   "read": {
+    "name": "The Pinot Project Rosé",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5616-2.7",
+   "cause": "tag not in the photo",
+   "key": "Unknown rosé with blue/white label",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5616-2.8",
+   "cause": "tag not in the photo",
+   "key": "Unknown rosé with yellow round label (animal head)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5616-2.9",
+   "cause": "tag not in the photo",
+   "key": "Ruffino sparkling rosé",
+   "price": null,
+   "read": {
+    "name": "Ruffino Rosé",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5616-2.10",
+   "cause": "tag not in the photo",
+   "key": "Unknown dark bottle with yellow label",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5616-3.1",
+   "cause": "tag not in the photo",
+   "key": "Unidentified Provence rosé (label reads '...ENCE')",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5616-3.2",
+   "cause": "tag not in the photo",
+   "key": "Unidentified rosé (white label, tall bottle)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5616-3.3",
+   "cause": "tag not in the photo",
+   "key": "Summer Water rosé (label reads '...ER WATER')",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5616-3.4",
+   "cause": "tag not in the photo",
+   "key": "Unidentified rosé (white label with emblem)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5616-3.5",
+   "cause": "tag not in the photo",
+   "key": "Unidentified rosé ('Bib...' colorful label)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5616-3.6",
+   "cause": "tag not in the photo",
+   "key": "Unidentified rosé (oval illustrated label, clear bottle)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5616-3.7",
+   "cause": "tag not in the photo",
+   "key": "Unidentified rosé (yellow capsule, palm-tree label)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5616-3.8",
+   "cause": "tag not in the photo",
+   "key": "Unidentified rosé ('Farm ...' label)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5616-3.9",
+   "cause": "tag not in the photo",
+   "key": "La Marca Prosecco Rosé",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5616-3.10",
+   "cause": "not read",
+   "key": "Unidentified sparkling rosé (gold foil, floral label)",
+   "price": 25.99,
+   "read": null
+  },
+  {
+   "id": "IMG_5616-3.11",
+   "cause": "tag not in the photo",
+   "key": "Unidentified bottle at right edge",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5616-4.1",
+   "cause": "tag not in the photo",
+   "key": "Lapos Citrus",
+   "price": null,
+   "read": {
+    "name": "Lapos Citrus",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5616-4.2",
+   "cause": "tag not in the photo",
+   "key": "Vinho Verde rosé (rooster label)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5616-4.3",
+   "cause": "tag not in the photo",
+   "key": "Unknown rosé (label ending '...cato')",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5616-4.4",
+   "cause": "tag not in the photo",
+   "key": "Unknown rosé (white label, clear bottle)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5616-4.5",
+   "cause": "tag not in the photo",
+   "key": "Unknown rosé (label possibly 'Matua'/'Natura')",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5616-4.6",
+   "cause": "tag not in the photo",
+   "key": "Josh rosé",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5616-4.7",
+   "cause": "tag not in the photo",
+   "key": "Unknown rosé (rainbow label)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5616-4.8",
+   "cause": "tag not in the photo",
+   "key": "Unknown rosé (pink/white label)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5616-4.9",
+   "cause": "tag not in the photo",
+   "key": "Bonterra Rosé",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5616-4.10",
+   "cause": "tag not in the photo",
+   "key": "Unknown sparkling rosé (dark bottle, white label)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5616-4.11",
+   "cause": "tag not in the photo",
+   "key": "Biutiful sparkling rosé",
+   "price": null,
+   "read": {
+    "name": "Blutiful Rosé",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5617-1.1",
+   "cause": "tag not in the photo",
+   "key": "Rémi Larroque Gaillacoise Pétillant Naturel",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5617-1.10",
+   "cause": "left blank",
+   "key": "Taittinger Brut La Française",
+   "price": 64.99,
+   "read": {
+    "name": "Taittinger Brut La Française",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5617-2.1",
+   "cause": "tag not in the photo",
+   "key": "Crémant de Bourgogne (producer unreadable)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5617-2.2",
+   "cause": "not read",
+   "key": "Pizzolato Spumante Brut Rosé",
+   "price": 16.99,
+   "read": null
+  },
+  {
+   "id": "IMG_5617-2.8",
+   "cause": "not read",
+   "key": "Alma 4 Sparkling Chardonnay",
+   "price": 27.99,
+   "read": null
+  },
+  {
+   "id": "IMG_5617-3.4",
+   "cause": "not read",
+   "key": "Unknown wine (sold out) - $14.99 Great Price tag",
+   "price": 14.99,
+   "read": null
+  },
+  {
+   "id": "IMG_5617-3.6",
+   "cause": "not read",
+   "key": "Tapiz Sparkling Torrontés",
+   "price": 29.99,
+   "read": null
+  },
+  {
+   "id": "IMG_5617-3.9",
+   "cause": "not read",
+   "key": "Gruet (label cut off)",
+   "price": 19.99,
+   "read": null
+  },
+  {
+   "id": "IMG_5617-4.1",
+   "cause": "tag not in the photo",
+   "key": "Sofia (sparkling)",
+   "price": null,
+   "read": {
+    "name": "Tapia Tomate Sparkling",
+    "price": 29.09
+   }
+  },
+  {
+   "id": "IMG_5617-4.3",
+   "cause": "not read",
+   "key": "Cleto Chiarli Lambrusco",
+   "price": 18.99,
+   "read": null
+  },
+  {
+   "id": "IMG_5617-4.4",
+   "cause": "paired with wrong wine",
+   "key": "Wine Water Boutique Sauvignon Blanc Sparkling Water",
+   "price": 12.99,
+   "read": {
+    "name": "Lambrusco Boutique Sparkling White",
+    "price": 18.99
+   }
+  },
+  {
+   "id": "IMG_5617-4.8",
+   "cause": "tag not in the photo",
+   "key": "Tintero Moscato",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5617-4.11",
+   "cause": "paired with wrong wine",
+   "key": "Domaine Ste. Michelle Brut",
+   "price": 12.99,
+   "read": {
+    "name": "Michelle Brut",
+    "price": 16.99
+   }
+  },
+  {
+   "id": "IMG_5617-4.12",
+   "cause": "paired with wrong wine",
+   "key": "Korbel Brut California Champagne",
+   "price": 16.99,
+   "read": {
+    "name": "Korbel Brut",
+    "price": 22.99
+   }
+  },
+  {
+   "id": "IMG_5617-4.13",
+   "cause": "not read",
+   "key": "Kendall-Jackson Brut Cuvée",
+   "price": 22.99,
+   "read": null
+  },
+  {
+   "id": "IMG_5618-1.1",
+   "cause": "tag not in the photo",
+   "key": "Pierre Gimonnet & Fils Champagne",
+   "price": null,
+   "read": {
+    "name": "Pierre Gimonnet & Fils Champagne",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5618-1.2",
+   "cause": "tag not in the photo",
+   "key": "Taittinger Champagne",
+   "price": null,
+   "read": {
+    "name": "Taittinger Champagne",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5618-1.3",
+   "cause": "tag not in the photo",
+   "key": "Moët & Chandon Champagne",
+   "price": null,
+   "read": {
+    "name": "Moët & Chandon Champagne",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5618-1.4",
+   "cause": "tag not in the photo",
+   "key": "Bruno Paillard Champagne",
+   "price": null,
+   "read": {
+    "name": "Bruno Paillard Champagne",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5618-1.5",
+   "cause": "tag not in the photo",
+   "key": "Perrier-Jouët Grand Brut Champagne",
+   "price": null,
+   "read": {
+    "name": "Perrier-Jouët Grand Brut",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5618-1.6",
+   "cause": "tag not in the photo",
+   "key": "Domaine Carneros Brut",
+   "price": null,
+   "read": {
+    "name": "Domaine Carneros",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5618-1.7",
+   "cause": "tag not in the photo",
+   "key": "Schramsberg (sparkling)",
+   "price": null,
+   "read": {
+    "name": "Charme Sparkling",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5618-1.8",
+   "cause": "tag not in the photo",
+   "key": "Unidentified sparkling wine with colorful floral label",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5618-2.1",
+   "cause": "left blank",
+   "key": "Avinyó (sparkling)",
+   "price": 22.99,
+   "read": {
+    "name": "Avinyó Cava",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5618-2.2",
+   "cause": "left blank",
+   "key": "Lunetta Prosecco",
+   "price": 19.99,
+   "read": {
+    "name": "Lunetta Prosecco",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5618-2.3",
+   "cause": "left blank",
+   "key": "A. Margaine Champagne",
+   "price": 54.99,
+   "read": {
+    "name": "A. Margaine Champagne",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5618-2.4",
+   "cause": "left blank",
+   "key": "Mumm Napa Brut Prestige",
+   "price": 22.99,
+   "read": {
+    "name": "Mumm Napa Sparkling",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5618-2.5",
+   "cause": "tag not in the photo",
+   "key": "Roederer Estate Brut",
+   "price": null,
+   "read": {
+    "name": "Roederer Estate Brut",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5618-2.6",
+   "cause": "not read",
+   "key": "Unknown gold-foil sparkling wine",
+   "price": 22.99,
+   "read": null
+  },
+  {
+   "id": "IMG_5618-3.1",
+   "cause": "tag not in the photo",
+   "key": "Unidentified wine (white label, leftmost, partly cut off)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5618-3.2",
+   "cause": "left blank",
+   "key": "Mantis (sparkling, yellow label)",
+   "price": 24.99,
+   "read": {
+    "name": "Mantis Sparkling",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5618-3.3",
+   "cause": "left blank",
+   "key": "Do Epic Sh*t",
+   "price": 24.99,
+   "read": {
+    "name": "Do Epic Sh*t Sparkling",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5618-3.4",
+   "cause": "left blank",
+   "key": "Gruet Brut",
+   "price": 19.99,
+   "read": {
+    "name": "Gruet Brut",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5618-3.5",
+   "cause": "tag not in the photo",
+   "key": "Unidentified sparkling (black label with portrait)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5618-3.6",
+   "cause": "tag not in the photo",
+   "key": "Korbel",
+   "price": null,
+   "read": {
+    "name": "Korbel Brut",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5618-4.1",
+   "cause": "tag not in the photo",
+   "key": "Domaine Ste. Michelle (sparkling)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5618-4.2",
+   "cause": "left blank",
+   "key": "Korbel (sparkling)",
+   "price": 14.99,
+   "read": {
+    "name": "Fosh Sparkling",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5618-4.3",
+   "cause": "not read",
+   "key": "Unknown dark-bottle sparkling with gold crest label",
+   "price": 22.99,
+   "read": null
+  },
+  {
+   "id": "IMG_5618-4.4",
+   "cause": "not read",
+   "key": "Unknown sparkling with blue foil and script label (possibly 'Fiocchi')",
+   "price": 22.99,
+   "read": null
+  },
+  {
+   "id": "IMG_5618-4.5",
+   "cause": "not read",
+   "key": "Gruet (sparkling)",
+   "price": 26.99,
+   "read": null
+  }
+ ]
 }

@@ -1,0 +1,406 @@
+{
+ "setup": "A4",
+ "keyFile": "key-corrected.json",
+ "bySize": {
+  "over 2,000px": {
+   "right": 151,
+   "tag not in the photo": 26,
+   "tag unreadable": 3,
+   "not read": 4,
+   "regular price taken": 0,
+   "quoted price taken": 0,
+   "paired with wrong wine": 0,
+   "left blank": 3,
+   "misread": 0
+  }
+ },
+ "byLayout": {
+  "shelves": {
+   "right": 151,
+   "tag not in the photo": 26,
+   "tag unreadable": 3,
+   "not read": 4,
+   "regular price taken": 0,
+   "quoted price taken": 0,
+   "paired with wrong wine": 0,
+   "left blank": 3,
+   "misread": 0
+  }
+ },
+ "all": {
+  "right": 151,
+  "tag not in the photo": 26,
+  "tag unreadable": 3,
+  "not read": 4,
+  "regular price taken": 0,
+  "quoted price taken": 0,
+  "paired with wrong wine": 0,
+  "left blank": 3,
+  "misread": 0
+ },
+ "examples": {
+  "right": [],
+  "tag not in the photo": [
+   "IMG_5608: Domaine de la Rémejeanne Les Terrasses Côtes du Rhône — read \"Domaine La Réméjeanne Les Terrasses Côtes du Rhône\" no price",
+   "IMG_5608: Produttori del Barbaresco — read \"Produttori del Barbaresco Barbaresco\" no price",
+   "IMG_5608: Château Mont-Redon Châteauneuf-du-Pape 2022 — read \"Château Mont-Redon Châteauneuf-du-Pape 2022\" no price",
+   "IMG_5608: Borgo Scopeto (partial label) — read \"Borgo Scopeto Chianti\" no price",
+   "IMG_5611: DAOU Cabernet Sauvignon Paso Robles 2022 — read \"DAOU Cabernet Sauvignon Paso Robles 2022\" $27.99",
+   "IMG_5611: Josh Cellars Reserve North Coast Cabernet Sauvignon — read \"Josh Reserve North Coast Cabernet Sauvignon\" no price",
+   "IMG_5611: CAMP Cabernet Sauvignon 2022 North Coast — read \"Camp Cabernet Sauvignon North Coast\" $21.99",
+   "IMG_5611: Unknown Cabernet Sauvignon (label partly reads '...AGELS')"
+  ],
+  "tag unreadable": [
+   "IMG_5608: Poggio... Sangiovese — read \"Poggio Sangiovese Toscana\" no price",
+   "IMG_5611: Elizabeth Spencer Cabernet Sauvignon Napa — read \"Elizabeth Spencer Cabernet Sauvignon Napa Valley\" no price",
+   "IMG_5612: Ferrari-Carano Chardonnay 2023 — read \"Ferrari-Carano Chardonnay 2023\" no price"
+  ],
+  "not read": [
+   "IMG_5608: Chiara Condello Romagna Sangiovese Predappio $24.99",
+   "IMG_5611: Unknown Cabernet Sauvignon (bottles with partly hidden white labels) $24.99",
+   "IMG_5617: Bioxult Naken Sparkling White $16.99",
+   "IMG_5617: Unknown wine (sold out) - $14.99 Great Price tag $14.99"
+  ],
+  "regular price taken": [],
+  "quoted price taken": [],
+  "paired with wrong wine": [],
+  "left blank": [
+   "IMG_5611: Oberon Cabernet Sauvignon Napa County 2023 $27.99 — read \"Oberon Cabernet Sauvignon 2023\" no price",
+   "IMG_5611: Cabernet Sauvignon Alexander Valley $21.99 — read \"Angels & Cowboys Cabernet Sauvignon\" no price",
+   "IMG_5617: Tapiz Sparkling Torrontés $29.99 — read \"Tapiz Torrontés Sparkling\" no price"
+  ],
+  "misread": []
+ },
+ "list": [
+  {
+   "id": "IMG_5608-1.5",
+   "cause": "tag not in the photo",
+   "key": "Domaine de la Rémejeanne Les Terrasses Côtes du Rhône",
+   "price": null,
+   "read": {
+    "name": "Domaine La Réméjeanne Les Terrasses Côtes du Rhône",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5608-1.7",
+   "cause": "tag not in the photo",
+   "key": "Produttori del Barbaresco",
+   "price": null,
+   "read": {
+    "name": "Produttori del Barbaresco Barbaresco",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5608-2.6",
+   "cause": "tag not in the photo",
+   "key": "Château Mont-Redon Châteauneuf-du-Pape 2022",
+   "price": null,
+   "read": {
+    "name": "Château Mont-Redon Châteauneuf-du-Pape 2022",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5608-2.10",
+   "cause": "tag not in the photo",
+   "key": "Borgo Scopeto (partial label)",
+   "price": null,
+   "read": {
+    "name": "Borgo Scopeto Chianti",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5608-3.9",
+   "cause": "tag unreadable",
+   "key": "Poggio... Sangiovese",
+   "price": null,
+   "read": {
+    "name": "Poggio Sangiovese Toscana",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5608-added.1",
+   "cause": "not read",
+   "key": "Chiara Condello Romagna Sangiovese Predappio",
+   "price": 24.99,
+   "read": null
+  },
+  {
+   "id": "IMG_5611-1.1",
+   "cause": "left blank",
+   "key": "Oberon Cabernet Sauvignon Napa County 2023",
+   "price": 27.99,
+   "read": {
+    "name": "Oberon Cabernet Sauvignon 2023",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5611-1.2",
+   "cause": "tag not in the photo",
+   "key": "DAOU Cabernet Sauvignon Paso Robles 2022",
+   "price": null,
+   "read": {
+    "name": "DAOU Cabernet Sauvignon Paso Robles 2022",
+    "price": 27.99
+   }
+  },
+  {
+   "id": "IMG_5611-1.8",
+   "cause": "tag unreadable",
+   "key": "Elizabeth Spencer Cabernet Sauvignon Napa",
+   "price": null,
+   "read": {
+    "name": "Elizabeth Spencer Cabernet Sauvignon Napa Valley",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5611-2.1",
+   "cause": "tag not in the photo",
+   "key": "Josh Cellars Reserve North Coast Cabernet Sauvignon",
+   "price": null,
+   "read": {
+    "name": "Josh Reserve North Coast Cabernet Sauvignon",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5611-2.2",
+   "cause": "left blank",
+   "key": "Cabernet Sauvignon Alexander Valley",
+   "price": 21.99,
+   "read": {
+    "name": "Angels & Cowboys Cabernet Sauvignon",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5611-2.3",
+   "cause": "tag not in the photo",
+   "key": "CAMP Cabernet Sauvignon 2022 North Coast",
+   "price": null,
+   "read": {
+    "name": "Camp Cabernet Sauvignon North Coast",
+    "price": 21.99
+   }
+  },
+  {
+   "id": "IMG_5611-2.10",
+   "cause": "not read",
+   "key": "Unknown Cabernet Sauvignon (bottles with partly hidden white labels)",
+   "price": 24.99,
+   "read": null
+  },
+  {
+   "id": "IMG_5611-2.12",
+   "cause": "tag not in the photo",
+   "key": "Unknown Cabernet Sauvignon (label partly reads '...AGELS')",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5611-3.1",
+   "cause": "tag not in the photo",
+   "key": "Farm to Table (Fowles) Cabernet Sauvignon 2022",
+   "price": null,
+   "read": {
+    "name": "Farm to Table Cabernet Sauvignon 2022",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5611-3.10",
+   "cause": "tag not in the photo",
+   "key": "Unknown wine (label partly visible, starts 'J...')",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5612-1.1",
+   "cause": "tag not in the photo",
+   "key": "Frank Family Vineyards Carneros Pinot Noir 2021",
+   "price": null,
+   "read": {
+    "name": "Frank Family Vineyards Pinot Noir 2023",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5612-1.7",
+   "cause": "tag unreadable",
+   "key": "Ferrari-Carano Chardonnay 2023",
+   "price": null,
+   "read": {
+    "name": "Ferrari-Carano Chardonnay 2023",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5612-4.1",
+   "cause": "tag not in the photo",
+   "key": "The Pinot Project Pinot Noir",
+   "price": null,
+   "read": {
+    "name": "The Not Project Pinot Noir",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5612-4.2",
+   "cause": "tag not in the photo",
+   "key": "Hahn Pinot Noir California",
+   "price": null,
+   "read": {
+    "name": "Hahn Pinot Noir California 2023",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5612-4.3",
+   "cause": "tag not in the photo",
+   "key": "Mark West Black Pinot Noir Central Coast",
+   "price": null,
+   "read": {
+    "name": "Mark West Black Pinot Noir",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5612-4.4",
+   "cause": "tag not in the photo",
+   "key": "Unidentified wine with rainbow geometric label",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5612-4.5",
+   "cause": "tag not in the photo",
+   "key": "Bacchus Ginger's Cuvée Pinot Noir California",
+   "price": null,
+   "read": {
+    "name": "Bacchus Ginger's Cuvée Pinot Noir 2022",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5612-4.6",
+   "cause": "tag not in the photo",
+   "key": "Toad Hollow Pinot Noir",
+   "price": null,
+   "read": {
+    "name": "Toad Hollow Pinot Noir",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5612-4.7",
+   "cause": "tag not in the photo",
+   "key": "Ramsay Pinot Noir 2021",
+   "price": null,
+   "read": {
+    "name": "Ramsay Pinot Noir 2021",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5612-4.8",
+   "cause": "tag not in the photo",
+   "key": "Castle Rock Winery Chardonnay Central Coast",
+   "price": null,
+   "read": {
+    "name": "Castle Rock Chardonnay Central Coast",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5612-4.9",
+   "cause": "tag not in the photo",
+   "key": "Cupcake Vineyards Chardonnay Monterey County",
+   "price": null,
+   "read": {
+    "name": "Cupcake Vineyards Chardonnay 2022",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5612-4.10",
+   "cause": "tag not in the photo",
+   "key": "Unidentified white wine (label begins 'H...')",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5614-2.1",
+   "cause": "tag not in the photo",
+   "key": "Erath Oregon Pinot Noir 2023",
+   "price": null,
+   "read": {
+    "name": "Erath Oregon Pinot Noir 2023",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5617-1.1",
+   "cause": "tag not in the photo",
+   "key": "Rémi Larroque Gaillacoise Pétillant Naturel",
+   "price": null,
+   "read": {
+    "name": "Rémi Larroque Gaillacoise Pétillant Naturel",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5617-2.1",
+   "cause": "tag not in the photo",
+   "key": "Crémant de Bourgogne (producer unreadable)",
+   "price": null,
+   "read": null
+  },
+  {
+   "id": "IMG_5617-2.3",
+   "cause": "not read",
+   "key": "Bioxult Naken Sparkling White",
+   "price": 16.99,
+   "read": null
+  },
+  {
+   "id": "IMG_5617-3.4",
+   "cause": "not read",
+   "key": "Unknown wine (sold out) - $14.99 Great Price tag",
+   "price": 14.99,
+   "read": null
+  },
+  {
+   "id": "IMG_5617-3.6",
+   "cause": "left blank",
+   "key": "Tapiz Sparkling Torrontés",
+   "price": 29.99,
+   "read": {
+    "name": "Tapiz Torrontés Sparkling",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5617-4.1",
+   "cause": "tag not in the photo",
+   "key": "Sofia (sparkling)",
+   "price": null,
+   "read": {
+    "name": "Sofia Brut Rosé",
+    "price": null
+   }
+  },
+  {
+   "id": "IMG_5617-4.8",
+   "cause": "tag not in the photo",
+   "key": "Tintero Moscato",
+   "price": null,
+   "read": null
+  }
+ ]
+}

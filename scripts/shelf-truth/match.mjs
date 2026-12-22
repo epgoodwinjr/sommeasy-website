@@ -36,6 +36,18 @@ export function nameSim(a, b) {
   return hit / small.length;
 }
 
+// A store's item code, with leading zeros dropped: a strip prints 000084580
+// where a card prints 84580
+export const codeKey = (c) => String(c ?? "").replace(/\D/g, "").replace(/^0+/, "") || null;
+export const sameCode = (a, b) => codeKey(a) != null && codeKey(a) === codeKey(b);
+
+// Photos grouped by size (the reader sees every photo over about 1,676 × 2,235
+// px resized to that) and by layout
+export const sizeGroup = (longEdge) => (longEdge >= 2000 ? "over 2,000px" : longEdge >= 1200 ? "1,200–2,000px" : "under 1,200px");
+export const layoutGroup = (keyPhoto) => (keyPhoto.layout === "floor_display" ? "floor displays" : "shelves");
+// Its tag shows in the photo, readable or not
+export const tagged = (w) => w.price != null || Boolean(w.tag_text);
+
 const wineText = (w) => [w.producer, w.name].filter(Boolean).join(" ");
 
 // Share of the LONGER name's words the shorter one has: high only when the

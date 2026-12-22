@@ -2,7 +2,10 @@
 // mark right / wrong (with the fix) / not on the shelf, and to add the wines
 // the key missed. "Save corrections" downloads a JSON that score.mjs reads.
 //
-//   node scripts/shelf-truth/checksheet.mjs <work-dir> <photo-dir> <out.html> [first stems, comma-separated]
+//   node scripts/shelf-truth/checksheet.mjs <work-dir> <photo-dir> <out.html> <name> [first stems, comma-separated]
+//
+// <name> is the run's neutral name (grocery-1, state-store-1): it keeps one
+// run's marks apart from another's in the browser and names the download.
 //
 // The page is local: it shows the original photos by a relative path from
 // <out.html>, keeps work in progress in the browser's localStorage, and
@@ -11,8 +14,8 @@
 import { readFileSync, writeFileSync, readdirSync } from "node:fs";
 import { dirname, join, relative } from "node:path";
 
-const [work, photoDir, outFile, firstArg] = process.argv.slice(2);
-if (!outFile) { console.error("usage: node checksheet.mjs <work-dir> <photo-dir> <out.html> [first]"); process.exit(1); }
+const [work, photoDir, outFile, name, firstArg] = process.argv.slice(2);
+if (!/^[a-z][a-z0-9]*(-[a-z0-9]+)+$/.test(name || "")) { console.error("usage: node checksheet.mjs <work-dir> <photo-dir> <out.html> <name, e.g. state-store-1> [first]"); process.exit(1); }
 const key = JSON.parse(readFileSync(join(work, "key.json"), "utf8"));
 const first = (firstArg || "").split(",").filter(Boolean);
 const files = readdirSync(photoDir);
@@ -26,9 +29,9 @@ const photos = stems.map((stem) => {
   return {
     stem, asked: first.some((f) => stem.includes(f)),
     src: relative(dirname(outFile), join(photoDir, file)).split("/").map(encodeURIComponent).join("/"),
-    rails: p.rails,
+    rails: p.rails, floor: p.layout === "floor_display",
     wines: p.wines.map((w) => ({
-      id: w.id, row: w.row, x: w.x, name: w.name, tag: w.tag_text, price: w.price, unit: w.unit_price_text || (w.unit_price != null ? `$${w.unit_price}` : null),
+      id: w.id, row: w.row, x: w.x, y: w.y ?? null, code: w.item_code || null, quoted: w.quoted_price ?? null, name: w.name, tag: w.tag_text, price: w.price, unit: w.unit_price_text || (w.unit_price != null ? `$${w.unit_price}` : null),
       labels: w.labels.map((l) => `${l.text}${l.kind === "sale" ? " (sale)" : ""}`).join(", "),
       sale: w.was_price != null ? `was $${w.was_price}` : null, size: w.size, section: w.section, facings: w.facings,
       confidence: w.confidence, note: w.note,
@@ -71,7 +74,7 @@ h2 .tag { font:600 12px -apple-system, sans-serif; background:var(--burgundy); c
 .marks button.on[data-m=right] { background:#2e7d32; color:#fff; border-color:#2e7d32; }
 .marks button.on[data-m=wrong] { background:#c77700; color:#fff; border-color:#c77700; }
 .marks button.on[data-m=gone] { background:var(--burgundy); color:#fff; border-color:var(--burgundy); }
-.fix { display:none; grid-template-columns:1fr 110px 110px; gap:6px; margin-top:8px; }
+.fix { display:none; grid-template-columns:repeat(4, 1fr); gap:6px; margin-top:8px; }
 .row.wrong .fix, .row.added .fix { display:grid; }
 .fix input { font:16px inherit; padding:6px 8px; border:1px solid #bbb; border-radius:4px; width:100%; }
 .fix .wide { grid-column:1 / -1; }
@@ -83,13 +86,14 @@ h2 .tag { font:600 12px -apple-system, sans-serif; background:var(--burgundy); c
 <header><h1>Shelf check sheet — answer key</h1><span class="count" id="count"></span><button id="save">Save corrections</button></header>
 <div class="intro">
 <p>Each photo sits beside the wines the answer key read from it. Hover or tap a wine to ring where its tag is. Mark every row:</p>
-<p><b>Right</b> — name and price match the shelf. <b>Wrong</b> — fix what's off in the boxes (leave a box empty to keep the key's value). <b>Not on shelf</b> — the key invented it, or it's a duplicate. Then <b>Add a wine the key missed</b> for any tag it skipped.</p>
+<p><b>Right</b> — name, price, regular price, quoted price and item code all match the tags. <b>Wrong</b> — fix what's off in the boxes (leave a box empty to keep the key's value; type <b>none</b> when there should be no value). <b>Not on shelf</b> — the key invented it, or it's a duplicate. Then <b>Add a wine the key missed</b> for any tag it skipped.</p>
 <p>The two photos asked for come first. Your marks are kept in this browser as you go; <b>Save corrections</b> downloads them as one file. Click a photo to open it full size.</p>
 </div>
 <main id="main"></main>
 <script>
 const PHOTOS = ${JSON.stringify(photos)};
-const STORE = "shelf-truth-checksheet-grocery-1";
+const NAME = ${JSON.stringify(name)};
+const STORE = "shelf-truth-checksheet-" + NAME;
 const state = JSON.parse(localStorage.getItem(STORE) || '{"marks":{},"fixes":{},"added":{}}');
 const persist = () => { localStorage.setItem(STORE, JSON.stringify(state)); count(); };
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[c]));
@@ -99,21 +103,25 @@ function count() {
   const done = asked.filter((w) => state.marks[w.id]).length;
   document.getElementById("count").textContent = done + " of " + asked.length + " rows marked on the asked photos";
 }
+// The prices and the code a tag can carry beside the price you pay
+const extra = (k, v) => [["was", "Regular price (on sale)"], ["quoted", "Quoted at"], ["code", "Item code"]]
+  .map(([f, label]) => '<input data-' + k + '="' + f + '" placeholder="' + label + '" value="' + esc(v[f]) + '">').join("");
 function rowHtml(p, w) {
   const m = state.marks[w.id] || "", f = state.fixes[w.id] || {};
-  return '<div class="row ' + m + '" data-id="' + w.id + '" data-x="' + w.x + '" data-y="' + (p.rails[w.row - 1] ?? 0.97) + '">' +
+  return '<div class="row ' + m + '" data-id="' + w.id + '" data-x="' + w.x + '" data-y="' + (w.y ?? p.rails[w.row - 1] ?? 0.97) + '">' +
     '<div class="top"><span class="name">' + esc(w.name) + '</span><span class="price">' + money(w.price) + '</span></div>' +
-    '<div class="meta">row ' + w.row + ' · ' + w.facings + ' facing' + (w.facings === 1 ? "" : "s") +
+    (w.sale || w.quoted != null || w.code ? '<div class="meta">' + [w.sale && 'on sale, <b>' + esc(w.sale) + '</b>', w.quoted != null && 'quoted at <b>$' + w.quoted + '</b>', w.code && 'code <b>' + esc(w.code) + '</b>'].filter(Boolean).join(' · ') + '</div>' : '') +
+    '<div class="meta">' + (p.floor ? 'floor display' : 'row ' + w.row) + ' · ' + w.facings + ' facing' + (w.facings === 1 ? "" : "s") +
     (w.unit ? ' · unit <b>' + esc(w.unit) + '</b>' : '') + (w.labels ? ' · <b>' + esc(w.labels) + '</b>' : '') +
-    (w.sale ? ' · ' + esc(w.sale) : '') + (w.size ? ' · ' + esc(w.size) : '') + (w.section ? ' · sign ' + esc(w.section) : '') +
+    (w.size ? ' · ' + esc(w.size) : '') + (w.section ? ' · sign ' + esc(w.section) : '') +
     ' · <span class="conf-' + w.confidence + '">' + w.confidence + '</span></div>' +
     (w.tag ? '<div class="meta">tag: ' + esc(w.tag) + '</div>' : '') + (w.note ? '<div class="meta">note: ' + esc(w.note) + '</div>' : '') +
     '<div class="marks"><button data-m="right" class="' + (m === "right" ? "on" : "") + '">Right</button><button data-m="wrong" class="' + (m === "wrong" ? "on" : "") + '">Wrong</button><button data-m="gone" class="' + (m === "gone" ? "on" : "") + '">Not on shelf</button></div>' +
-    '<div class="fix"><input data-f="name" placeholder="Name as the tag/label shows it" value="' + esc(f.name) + '"><input data-f="price" inputmode="decimal" placeholder="Price" value="' + esc(f.price) + '"><input data-f="unit" placeholder="Unit price" value="' + esc(f.unit) + '"><input class="wide" data-f="labels" placeholder="Labels, comma-separated (e.g. Great Price)" value="' + esc(f.labels) + '"><input class="wide" data-f="note" placeholder="Note" value="' + esc(f.note) + '"></div></div>';
+    '<div class="fix"><input class="wide" data-f="name" placeholder="Name as the tag/label shows it" value="' + esc(f.name) + '"><input data-f="price" inputmode="decimal" placeholder="Price" value="' + esc(f.price) + '"><input data-f="unit" placeholder="Unit price" value="' + esc(f.unit) + '">' + extra('f', f) + '<input class="wide" data-f="labels" placeholder="Labels, comma-separated (e.g. Premium Collection)" value="' + esc(f.labels) + '"><input class="wide" data-f="note" placeholder="Note" value="' + esc(f.note) + '"></div></div>';
 }
 function addedHtml(stem, a, i) {
   return '<div class="row added" data-stem="' + stem + '" data-i="' + i + '"><div class="top"><span class="name">A wine the key missed</span></div>' +
-    '<div class="fix"><input data-a="name" placeholder="Name as the tag/label shows it" value="' + esc(a.name) + '"><input data-a="price" inputmode="decimal" placeholder="Price" value="' + esc(a.price) + '"><input data-a="unit" placeholder="Unit price" value="' + esc(a.unit) + '"><input class="wide" data-a="labels" placeholder="Labels, comma-separated" value="' + esc(a.labels) + '"><input class="wide" data-a="note" placeholder="Where it is (row, left to right)" value="' + esc(a.note) + '"></div></div>';
+    '<div class="fix"><input class="wide" data-a="name" placeholder="Name as the tag/label shows it" value="' + esc(a.name) + '"><input data-a="price" inputmode="decimal" placeholder="Price" value="' + esc(a.price) + '"><input data-a="unit" placeholder="Unit price" value="' + esc(a.unit) + '">' + extra('a', a) + '<input class="wide" data-a="labels" placeholder="Labels, comma-separated" value="' + esc(a.labels) + '"><input class="wide" data-a="note" placeholder="Where it is (row, left to right)" value="' + esc(a.note) + '"></div></div>';
 }
 function render() {
   document.getElementById("main").innerHTML = PHOTOS.map((p) =>
@@ -151,10 +159,10 @@ document.addEventListener("mouseover", (e) => { const r = e.target.closest(".row
 document.addEventListener("mouseout", (e) => { const r = e.target.closest(".row"); if (r) ring(r, false); });
 document.addEventListener("focusin", (e) => { const r = e.target.closest(".row"); if (r) ring(r, true); });
 document.getElementById("save").addEventListener("click", () => {
-  const out = { sheet: "grocery-1", savedAt: new Date().toISOString(), marks: state.marks, fixes: state.fixes, added: state.added };
+  const out = { sheet: NAME, savedAt: new Date().toISOString(), marks: state.marks, fixes: state.fixes, added: state.added };
   const a = document.createElement("a");
   a.href = URL.createObjectURL(new Blob([JSON.stringify(out, null, 1)], { type: "application/json" }));
-  a.download = "shelf-truth-corrections-grocery-1.json"; a.click();
+  a.download = "shelf-truth-corrections-" + NAME + ".json"; a.click();
 });
 render();
 </script></body></html>
