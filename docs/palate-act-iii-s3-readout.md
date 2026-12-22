@@ -25,13 +25,13 @@ For Cowork's independent post-review (code + DB) before Session 4. Base: `main` 
 
 | Account | Before | After |
 |---|---|---|
-| blairfg@gmail.com | The Italy Faithful | **The Italian Faithful** |
+| user B | The Italy Faithful | **The Italian Faithful** |
 | edward.goodwin@fticonsulting.com | The Stellenbosch Loyalist | (unchanged — region anchor) |
 | epgoodwin@gmail.com (Ed) | The Stellenbosch Loyalist | (unchanged — region anchor) |
 | epgoodwin+e2e@gmail.com | The South Africa Curator | **The South African Curator** |
 | epgoodwin+local@gmail.com | The France Purist | **The French Purist** |
 | epgoodwin+prod@gmail.com | The France Purist | **The French Purist** |
-| inbuilt.wit_05@icloud.com | The Bordeaux Regular | (unchanged — region anchor) |
+| user C | The Bordeaux Regular | (unchanged — region anchor) |
 
 Every row was recomposed locally with the real engine before the update; the only strand field that moved was the title, so only `archetype` was written. (The e2e row's stored epithet still carries the S2-documented drift — "red & white" from the refine-uncheck spec's last save — deliberately not touched here; it reconverges on the next quiz save or milestone recompose.) Done BEFORE the milestone wiring, so the regeneration could never masquerade as a celebrated shift.
 

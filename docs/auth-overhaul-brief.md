@@ -23,7 +23,7 @@ A real user (Ed's wife) tried to use the product on July 29. Cowork traced every
 
 **Net state:** her account `33430bb8-5b71-4106-b717-27b93aed7c60` exists, email confirmed, `last_sign_in_at = NULL`, zero rows in `wine_profiles` / `dna_accumulation` / `wine_interactions`. The funnel converted a motivated user into a locked-out one at every single gate. Every defect below was confirmed against the extracted repo at commit `192f738`.
 
-**Account rules for this initiative:** Ed's account (`c35e574d…`, CLAUDE.md line ~93) remains off-limits to automation. Account `33430bb8-5b71-4106-b717-27b93aed7c60` (`nicolanaartjie@hotmail.com`) is likewise **off-limits** — never sign in as it, modify it, or delete it. Use the dedicated e2e account or fresh `epgoodwin+e2e-*@gmail.com` addresses.
+**Account rules for this initiative:** Ed's account (`c35e574d…`, CLAUDE.md line ~93) remains off-limits to automation. Account `33430bb8-5b71-4106-b717-27b93aed7c60` (user A) is likewise **off-limits** — never sign in as it, modify it, or delete it. Use the dedicated e2e account or fresh `epgoodwin+e2e-*@gmail.com` addresses.
 
 ---
 

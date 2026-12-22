@@ -41,13 +41,13 @@ No timeline events written (a migration is not rating evidence). `narrative_upda
 
 | Account | Before | After |
 |---|---|---|
-| blairfg@gmail.com | The Instinctive Palate 🌿 | **The Italy Faithful** 🧬 — "Italy-anchored · Old World-rooted" |
+| user B | The Instinctive Palate 🌿 | **The Italy Faithful** 🧬 — "Italy-anchored · Old World-rooted" |
 | edward.goodwin@fticonsulting.com | The Grand Palate 👑 | **The Stellenbosch Loyalist** 🧬 — "Stellenbosch-centered · red-leaning · estate-loyal" |
 | epgoodwin@gmail.com (Ed) | The Grand Palate 👑 | **The Stellenbosch Loyalist** 🧬 — "Stellenbosch-centered · red-leaning · estate-loyal" |
 | epgoodwin+e2e@gmail.com | The Purist 🎯 | **The South Africa Curator** 🧬 — "South Africa-anchored · white-leaning" |
 | epgoodwin+local@gmail.com | The Curious Palate 💡 | **The France Purist** 🧬 — "France-anchored · red-leaning" |
 | epgoodwin+prod@gmail.com | The Curious Palate 💡 | **The France Purist** 🧬 — "France-anchored · red-leaning" |
-| inbuilt.wit_05@icloud.com | **The Rising Palate 🌱 (the fossil)** | **The Bordeaux Regular** 🧬 — "Bordeaux-centered · red-leaning · Old World-rooted" |
+| user C | **The Rising Palate 🌱 (the fossil)** | **The Bordeaux Regular** 🧬 — "Bordeaux-centered · red-leaning · Old World-rooted" |
 
 The fossil's stored narrative contained the exact banned deferral copy ("your profile will grow richer and your recommendations will get sharper") — this migration erased its last trace from production, by construction. Full before-narratives were captured pre-update (available in the session transcript; the before-titles/emoji above are the load-bearing record). All narratives are now composed seeds; the Somm re-evolves them on the next stale /palate visit.
 
