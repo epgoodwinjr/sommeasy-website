@@ -110,7 +110,7 @@ import { BottleLogPage, RecommendPage } from "./fixtures/sommeasy-page";
 
 const HEADLINE = "Never guess at a wine list again.";
 // The Welcome demo's Somm note (WelcomeDemo.js — sample content)
-const DEMO_NOTE = "“Sea-cooled Chardonnay with your kind of nerve. White Burgundy that moved somewhere sunnier.”";
+const DEMO_NOTE = "“You loved Kumeu River’s Maté’s Vineyard, which is cut from the same cloth, so this is familiar territory with a Cape address.”";
 
 /** Counts what motion did, from before the first script runs. */
 async function watchMotion(page: Page) {
@@ -370,7 +370,7 @@ test.describe("The front door — motion on", () => {
     // Ready, and off-screen: it has not started, and shows nothing
     await expect(demo).toHaveAttribute("data-state", "idle", { timeout: 10_000 });
     await expect(demo).not.toContainText("By the bottle");
-    await expect(demo).not.toContainText("Newton Johnson Chardonnay");
+    await expect(demo).not.toContainText("Hamilton Russell Chardonnay");
     await page.evaluate(() => document.fonts.ready);
     const idle = await demoFrame(page);
 
@@ -379,13 +379,13 @@ test.describe("The front door — motion on", () => {
     await expect(demo).toHaveAttribute("data-state", "playing", { timeout: 10_000 });
     await expect(demo).toContainText("By the bottle");
     const reading = await demoFrame(page);
-    await expect(demo).toContainText("Newton Johnson Chardonnay", { timeout: 15_000 });
+    await expect(demo).toContainText("Hamilton Russell Chardonnay", { timeout: 15_000 });
     await expect(demo).toContainText("Three bottles, three kinds of yes.");
     // The Somm's note settles as its own words
     const note = page.getByTestId("welcome-demo-note");
     await expect.poll(() => note.evaluate((el) => el.querySelectorAll("[data-word]").length), { timeout: 15_000 })
       .toBe(0);
-    await expect(note).toHaveText("“Sea-cooled Chardonnay with your kind of nerve. White Burgundy that moved somewhere sunnier.”");
+    await expect(note).toHaveText("“You loved Kumeu River’s Maté’s Vineyard, which is cut from the same cloth, so this is familiar territory with a Cape address.”");
     const picked = await demoFrame(page);
 
     // The frame is fixed — the same height, in the same place, before the
@@ -578,7 +578,7 @@ test.describe("The front door — reduced motion", () => {
     await page.goto("/");
     const demo = page.getByTestId("welcome-demo");
     await expect(demo).toHaveAttribute("data-state", "still", { timeout: 15_000 });
-    await expect(demo).toContainText("Newton Johnson Chardonnay");
+    await expect(demo).toContainText("Hamilton Russell Chardonnay");
     await expect(demo).toContainText("Three bottles, three kinds of yes.");
     await expect(demo).not.toContainText("By the bottle");
     // The same tight frame as with motion on: the picks are its tallest
